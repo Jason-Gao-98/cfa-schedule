@@ -40,9 +40,20 @@
 
       <article class="cl-item">
         <div class="cl-head">
-          <span class="cl-ver">v1.9.20</span>
+          <span class="cl-ver">v1.9.21</span>
           <span class="cl-date">2026-11-29</span>
           <span class="cl-badge">最新</span>
+        </div>
+        <ul class="cl-list">
+          <li><b>按月查看日历跳转修复</b>：日历格子点击定位原按「日号」全局匹配日期分组，跨月存在同日号分组时可能误跳到其他月份（如点 1 月 9 日跳到 12 月 9 日分组）；现改为按完整日期精确匹配，与日期速选小日历行为一致。</li>
+          <li><b>1 月排片说明</b>：1 月 8—10 日北京小西天排有塔可夫斯基专题共 7 场（1 月片单文章尚未发布，接口已上架），故按月查看 1 月日历中 8/9/10 日显示有排片属正常数据。</li>
+        </ul>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-head">
+          <span class="cl-ver">v1.9.20</span>
+          <span class="cl-date">2026-11-29</span>
         </div>
         <ul class="cl-list">
           <li><b>12 月票价全量补录</b>：依据北京 12 月片单《放映预告｜年末精彩呈现，12月片单来啦》（2026-11-25）与江南 12 月片单《江南分馆12月片单｜年度重磅好戏 压轴登场》（2026-11-24）的观影日历长图逐格转录，新增 200 条票价（北京 115 场 + 江南 92 场 + 1 月初塔可夫斯基 6 场，扣除此前已录 13 条）。12 月全部 207 场现存档场次均有票价，含 1 月 2—3 日塔可夫斯基专题 6 场；两张日历原图已归档至 scripts/sources/2026-12-beijing 与 2026-12-jiangnan 备查。</li>
