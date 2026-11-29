@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "count": 208,
+ "count": 207,
  "records": [
   {
    "playTime": "2026-12-01 18:30:00",
@@ -799,20 +799,6 @@
    ],
    "movieId": "dad530f33831f094d517000709140dd1%3Ac2zavZ88yYZ3tVYVlwA5iw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/06/ec1c1202506031501534305.jpeg"
-  },
-  {
-   "playTime": "2026-12-08 19:30:00",
-   "cinema": "江南分馆影院",
-   "hall": "4号厅",
-   "name": "这时对，那时错",
-   "en": "",
-   "year": "2015",
-   "min": 120,
-   "formats": [],
-   "movieId": "",
-   "poster": "",
-   "extra": true,
-   "note": ""
   },
   {
    "playTime": "2026-12-09 18:30:00",
