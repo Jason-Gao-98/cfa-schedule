@@ -626,7 +626,7 @@ function renderCalendar(records) {
     var cls = 'cal-cell';
     if (cnt > 0) cls += ' has'; else cls += ' empty-day';
     if (isThisMonth && d === now.getDate()) cls += ' today';
-    html += '<div class="' + cls + '" data-day="' + d + '">' +
+    html += '<div class="' + cls + '" data-day="' + d + '" data-date="' + y + '-' + pad2(m) + '-' + pad2(d) + '">' +
               '<div><div class="cal-day">' + d + '</div>' +
               '<div class="cal-wk">' + ['一','二','三','四','五','六','日'][wkIdx] + '</div></div>' +
               '<span class="cal-count">' + (cnt > 0 ? cnt + ' 场' : '—') + '</span>' +
@@ -636,7 +636,7 @@ function renderCalendar(records) {
 
   Array.prototype.forEach.call($('calendar').querySelectorAll('.cal-cell.has'), function (cell) {
     cell.addEventListener('click', function () {
-      var target = document.querySelector('.day-group[data-day="' + cell.dataset.day + '"]');
+      var target = document.getElementById('day-' + cell.dataset.date);
       if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       else {
         var notice = $('notice');
