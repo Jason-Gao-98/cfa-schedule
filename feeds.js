@@ -72,6 +72,12 @@ window.FEEDS = {
       searchHint: '中国电影资料馆江南分馆',
       articles: [
         {
+          title: '江南分馆12月片单｜年度重磅好戏 压轴登场',
+          date: '2026-11-24',
+          url: 'https://mp.weixin.qq.com/s/aBsImwa7Tkmjxi0ApDDkjg',
+          summary: '江南分馆 12 月月度片单，含白杨逝世30周年、双面怀尔德、塔可夫斯基专题、瓦伊达百年特展与全月观影日历'
+        },
+        {
           title: '江南分馆11月片单｜百年辉煌，戏梦重逢',
           date: '2026-10-28',
           url: 'https://mp.weixin.qq.com/s/i7FuuAAv7jPVUjAKAZQKMA',
