@@ -40,9 +40,19 @@
 
       <article class="cl-item">
         <div class="cl-head">
-          <span class="cl-ver">v1.9.21</span>
+          <span class="cl-ver">v1.9.22</span>
           <span class="cl-date">2026-11-29</span>
           <span class="cl-badge">最新</span>
+        </div>
+        <ul class="cl-list">
+          <li><b>按月查看跨月数据污染修复（根因）</b>：切换月份过快时（如 12 月加载未完成就连点下月），上一个月的加载回调会把存档错误合并进新月份的缓存，导致新月份日历几乎每天"显示有排片"、列表混入上月日期分组、点击日历跳到上月。现改为加载回调始终写入启动时的当月缓存，不再受切换影响。</li>
+        </ul>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-head">
+          <span class="cl-ver">v1.9.21</span>
+          <span class="cl-date">2026-11-29</span>
         </div>
         <ul class="cl-list">
           <li><b>按月查看日历跳转修复</b>：日历格子点击定位原按「日号」全局匹配日期分组，跨月存在同日号分组时可能误跳到其他月份（如点 1 月 9 日跳到 12 月 9 日分组）；现改为按完整日期精确匹配，与日期速选小日历行为一致。</li>
