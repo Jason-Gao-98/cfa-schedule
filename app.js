@@ -1235,8 +1235,8 @@ function loadMonth(force) {
     var k = cacheKey();
     if (!state.archives.hasOwnProperty(k)) {
       loadArchive(k).then(function (arch) {
-        var c = getCache();
-        if (arch && arch.length && !c.archiveAdded) c.archiveAdded = mergeArchive(c, arch);
+        // 用闭包 cache（本函数启动时的当月），避免异步期间用户切月导致跨月污染
+        if (arch && arch.length && !cache.archiveAdded) cache.archiveAdded = mergeArchive(cache, arch);
         render();
         applyAnchor();
       });
@@ -1278,9 +1278,9 @@ function loadMonth(force) {
   }).then(function () {
     return archP;
   }).then(function (arch) {
-    var cache2 = getCache();
-    if (arch && arch.length) cache2.archiveAdded = mergeArchive(cache2, arch);
-    cache2.done = true;
+    // 用闭包 cache（本函数启动时的当月），避免异步期间用户切月导致跨月 mergeArchive 污染
+    if (arch && arch.length) cache.archiveAdded = mergeArchive(cache, arch);
+    cache.done = true;
     finishLoad();
   })['catch'](failLoad);
 }
