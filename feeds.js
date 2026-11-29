@@ -51,6 +51,13 @@ window.FEEDS = {
       searchHint: '中国电影资料馆',
       articles: [
         {
+          title: '放映预告｜年末精彩呈现，12月片单来啦',
+          date: '2026-11-25',
+          url: 'https://mp.weixin.qq.com/s/5jJXjhWr6KF0VfgtFxhCHw',
+          summary: '北京 12 月月度片单',
+          pinned: true
+        },
+        {
           title: '放映预告 | 冬日渐近，11月片单热烈呈现！',
           date: '2026-10-27',
           url: 'https://mp.weixin.qq.com/s/LwUN3fxv3QZYPIEjkeRPhg',
