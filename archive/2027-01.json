@@ -1,0 +1,197 @@
+{
+ "month": "2027-01",
+ "count": 13,
+ "records": [
+  {
+   "playTime": "2027-01-02 12:30:00",
+   "cinema": "江南分馆影院",
+   "hall": "1号厅",
+   "name": "安德烈·塔可夫斯基短片集",
+   "en": "Collection of Short Films by Andrei Tarkovsky",
+   "year": "1956-1960",
+   "min": 112,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "bb35ce5b42e731d4601622fad6dd65d0%3AtUdEBnrxTLZuab3IW9aznw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/3042420261110163422722.jpeg",
+   "price": 60
+  },
+  {
+   "playTime": "2027-01-02 15:00:00",
+   "cinema": "江南分馆影院",
+   "hall": "1号厅",
+   "name": "伊万的童年",
+   "en": "Ivan's Childhood",
+   "year": "1962",
+   "min": 95,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "f80eeaa84e65e1e8ba77fe447f8e660b%3A415RmOy6TDSdbYQGpvVXIw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/0e02e35b42cf44778686f79767419a71.jpg",
+   "price": 60
+  },
+  {
+   "playTime": "2027-01-02 17:30:00",
+   "cinema": "江南分馆影院",
+   "hall": "1号厅",
+   "name": "安德烈·卢布廖夫 加长版",
+   "en": "Andrei Rublev",
+   "year": "1966",
+   "min": 206,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "4aaf726974ec0bc3c435d6b435364633%3AA235ImwRWnv1qgRfJZGaBw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/cd507202611101546091054.jpeg"
+  },
+  {
+   "playTime": "2027-01-03 12:30:00",
+   "cinema": "江南分馆影院",
+   "hall": "1号厅",
+   "name": "飞向太空",
+   "en": "Solaris",
+   "year": "1972",
+   "min": 167,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "0c7e7352f80f9323c65f5cd554fe97db%3AaKZ84biq9ByzeJUkoPg%2BMQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/4981ef897c4743fc8ca3dc58220ae31e.jpg",
+   "price": 80
+  },
+  {
+   "playTime": "2027-01-03 15:45:00",
+   "cinema": "江南分馆影院",
+   "hall": "1号厅",
+   "name": "镜子",
+   "en": "The Mirror",
+   "year": "1975",
+   "min": 106,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "168e76d830abbd9982b980e999113b0f%3AV4CTeqwfZ440PGjOI3E8Ww%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b2ac3fddac8b49428360ebc22ce08a06.jpg",
+   "price": 70
+  },
+  {
+   "playTime": "2027-01-03 18:10:00",
+   "cinema": "江南分馆影院",
+   "hall": "1号厅",
+   "name": "潜行者",
+   "en": "Stalker",
+   "year": "1979",
+   "min": 162,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "1953cbd3680054b3b98b82338891cbbc%3AFDs3bIfVTaay99Rsl%2B2zyg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/8d117202608100931016075.jpeg",
+   "price": 80
+  },
+  {
+   "playTime": "2027-01-08 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "乡愁",
+   "en": "Nostalghia",
+   "year": "1983",
+   "min": 126,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "fa08f3ccd828ffe34e1c9636331d0ae3%3Am%2FpjR2UWN2eUvo452w19aw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c9327dac4abd4f17a6ca18bd6b52d06b.jpg"
+  },
+  {
+   "playTime": "2027-01-09 13:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "伊万的童年",
+   "en": "Ivan's Childhood",
+   "year": "1962",
+   "min": 95,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "55c800bde1456b25b0f86469b380978d%3AX1HwRDOl4Pc03wXSaPncFw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/0e02e35b42cf44778686f79767419a71.jpg"
+  },
+  {
+   "playTime": "2027-01-09 15:40:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "飞向太空",
+   "en": "Solaris",
+   "year": "1972",
+   "min": 167,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "8a4984857ff3fd496d7db50de8c62ed0%3AOvlO8rn%2B1FEpaxadFwyb5Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/4981ef897c4743fc8ca3dc58220ae31e.jpg"
+  },
+  {
+   "playTime": "2027-01-09 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "潜行者",
+   "en": "Stalker",
+   "year": "1979",
+   "min": 162,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "75ada6696928111e713720b54bd24742%3A%2F%2FF3cOjDTSozfOe8v9y9yA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/8d117202608100931016075.jpeg"
+  },
+  {
+   "playTime": "2027-01-10 13:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "安德烈·塔可夫斯基短片集",
+   "en": "Collection of Short Films by Andrei Tarkovsky",
+   "year": "1956-1960",
+   "min": 112,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "f29cc8763a21eb3791bf6486fbbef055%3A9EwqwznrUHwimpMGHd2pOQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/3042420261110163422722.jpeg"
+  },
+  {
+   "playTime": "2027-01-10 16:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "镜子",
+   "en": "The Mirror",
+   "year": "1975",
+   "min": 106,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "bd4a81e5cd55449d8ed4dac8a62a0be3%3A8pOKaQxtwWyELAXTGNsoqg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b2ac3fddac8b49428360ebc22ce08a06.jpg"
+  },
+  {
+   "playTime": "2027-01-10 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "安德烈·卢布廖夫 加长版",
+   "en": "Andrei Rublev",
+   "year": "1966",
+   "min": 206,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "80c4b4ec6c970ecea6c6eeda4a4d9ec3%3AknN%2FgweSRDwnWagFi16lqA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/cd507202611101546091054.jpeg"
+  }
+ ],
+ "generatedAt": "2026-12-01T07:28:04.243Z"
+}
