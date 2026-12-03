@@ -40,9 +40,19 @@
 
       <article class="cl-item">
         <div class="cl-head">
+          <span class="cl-ver">v1.9.23</span>
+          <span class="cl-date">2026-12-03</span>
+          <span class="cl-badge">最新</span>
+        </div>
+        <ul class="cl-list">
+          <li><b>上座率座位图排号修复</b>：过道行不再占用排号。此前含过道的影厅（如江南分馆 1 号厅）把过道显示为「5排」，导致总排数多出一排；现按真正有座位的行连续编号，总排数与影厅实际排数一致（15 排）。</li>
+        </ul>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-head">
           <span class="cl-ver">v1.9.22</span>
           <span class="cl-date">2026-11-29</span>
-          <span class="cl-badge">最新</span>
         </div>
         <ul class="cl-list">
           <li><b>按月查看跨月数据污染修复（根因）</b>：切换月份过快时（如 12 月加载未完成就连点下月），上一个月的加载回调会把存档错误合并进新月份的缓存，导致新月份日历几乎每天"显示有排片"、列表混入上月日期分组、点击日历跳到上月。现改为加载回调始终写入启动时的当月缓存，不再受切换影响。</li>
