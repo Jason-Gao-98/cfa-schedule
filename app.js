@@ -2390,9 +2390,11 @@ function fitSeatMap(center) {
   if (!mask || !wrap || !rows || mask.hidden) return;
   var box = mask.querySelector('.seat-modal');
   if (!box) return;
+  var screen = box.querySelector('.seat-screen');
 
   rows.style.zoom = '';
   box.style.width = '';
+  if (screen) screen.style.width = '';
 
   var natural = 0;
   Array.prototype.forEach.call(rows.querySelectorAll('.seat-row'), function (r) {
@@ -2409,6 +2411,11 @@ function fitSeatMap(center) {
     var k = avail / natural;
     rows.style.zoom = (k < 0.5 ? 0.5 : k).toFixed(3);
   }
+
+  /* 银幕与座位图同宽居中：seat-map 是块级容器（宽度=可视区），而座位行超宽会溢出，
+     银幕按可视区居中就会与滚动后的座位错位；改为按座位行实际渲染宽度设置银幕宽度，
+     两者左缘一致、中心自然对齐（含缩放后的宽度）。 */
+  if (screen) screen.style.width = Math.round(rows.getBoundingClientRect().width) + 'px';
 
   // 打开时默认水平居中（仅首次渲染触发；用户手动滚动、窗口缩放的 resize 调用不打断）
   if (center) {
