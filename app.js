@@ -2330,9 +2330,25 @@ function renderSeatRows(seats) {
 
   function isPlace(s) { return s.state === 'sold' || s.state === 'free' || s.state === 'unknown'; }
 
+  /* 过道行（整排无真实座位）不占排号：数字排号的影厅在存在过道行时，
+     按真正有座位的行连续编号（1→N），避免把过道显示成「5排」导致总排数多一排
+     （如江南分馆1号厅实际 15 排，接口矩阵把过道算作一行后变成 16 行）。 */
+  var hasEmptyRow = rowKeys.some(function (k) { return !rows[k].some(isPlace); });
+  var renumber = allNum && hasEmptyRow;
+  var rowNo = 0;
+  var labelOf = {};
+  rowKeys.forEach(function (k) {
+    if (rows[k].some(isPlace)) {
+      rowNo++;
+      labelOf[k] = renumber ? rowNo + '排' : (/^\d+$/.test(k) ? k + '排' : k);
+    } else {
+      labelOf[k] = '';   // 过道行两侧不显示排号
+    }
+  });
+
   $('seatRows').innerHTML = rowKeys.map(function (k) {
     var list = rows[k].slice().sort(function (a, b) { return a.col - b.col; });
-    var label = /^\d+$/.test(k) ? k + '排' : k;
+    var label = labelOf[k];
 
     // 该排里真正有座位的区间（去掉接口两侧的占位留白，按各厅实际座位数排布）
     var placeIdx = [];
