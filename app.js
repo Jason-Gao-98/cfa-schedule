@@ -2381,11 +2381,11 @@ function renderSeatRows(seats) {
 
   $('seatMap').hidden = false;
   $('seatLegend').hidden = false;
-  fitSeatMap();
+  fitSeatMap(true);   // 首次渲染后默认水平居中显示座位
 }
 
 /** 座位图自适应：弹窗宽度贴合座位图（小厅小窗、大厅大窗），整排超宽时再整体缩放 */
-function fitSeatMap() {
+function fitSeatMap(center) {
   var mask = $('seatModal'), wrap = $('seatScroll'), rows = $('seatRows');
   if (!mask || !wrap || !rows || mask.hidden) return;
   var box = mask.querySelector('.seat-modal');
@@ -2408,6 +2408,12 @@ function fitSeatMap() {
   if (natural > avail) {
     var k = avail / natural;
     rows.style.zoom = (k < 0.5 ? 0.5 : k).toFixed(3);
+  }
+
+  // 打开时默认水平居中（仅首次渲染触发；用户手动滚动、窗口缩放的 resize 调用不打断）
+  if (center) {
+    var over = wrap.scrollWidth - wrap.clientWidth;
+    if (over > 0) wrap.scrollLeft = Math.round(over / 2);
   }
 }
 
@@ -2837,7 +2843,7 @@ $('dayList').addEventListener('error', function (e) {
   }
 }, true);
 $('seatClose').addEventListener('click', closeSeat);
-window.addEventListener('resize', fitSeatMap);
+window.addEventListener('resize', function () { fitSeatMap(); });   // 缩放窗口不重新居中，避免打断手动滚动
 $('seatModal').addEventListener('click', function (e) {
   if (e.target === this) closeSeat();
 });
