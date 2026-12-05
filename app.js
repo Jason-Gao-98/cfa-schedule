@@ -2765,6 +2765,10 @@ $('scopeSwitch').addEventListener('click', function (e) {
   state.scope = btn.dataset.scope;
   state.dayFallbackFrom = '';
   state.dayArchiveOnly = false;
+  // 切换查询类型时清空搜索内容，避免带着旧关键词进入新视图
+  clearTimeout(searchTimer);
+  state.query = '';
+  $('searchBox').value = '';
   if (state.scope === 'month') {
     // 「按月查看」定位到当天排片：切回本月，渲染完成后滚到今天的日期分组
     var n = cstNow();
