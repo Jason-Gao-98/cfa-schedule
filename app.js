@@ -228,7 +228,7 @@ function weekdayOf(ds) {
 
 /* ---------- 状态 ---------- */
 var state = {
-  scope: 'day',       // 'day'=当日排片（默认） | 'all'=全部排片（跨月） | 'month'=单月
+  scope: 'day',       // 'day'=当日排片（默认） | 'month'=按月查看 | 'all'=资料库（全部已保存排片，跨月）
   day: '',            // 当日的 'YYYY-MM-DD'（scope=day 时使用）
   year: cstNow().getFullYear(),
   month: cstNow().getMonth() + 1,
@@ -459,8 +459,8 @@ function renderMonthLabel() {
   }
 
   if (state.scope === 'all') {
-    // 全部排片模式没有月份切换：保留标题、隐藏左右箭头
-    $('monthText').textContent = '全部排片';
+    // 资料库模式没有月份切换：保留标题、隐藏左右箭头
+    $('monthText').textContent = '资料库';
     $('thisMonth').hidden = true;
     $('monthNavWrap').hidden = false;
     $('prevMonth').hidden = true;
@@ -537,11 +537,11 @@ function renderNotice() {
     if (state.allEmpty && !loading) {
       el.hidden = false;
       el.className = 'notice';
-      el.textContent = '暂未查到未来排片。资料馆官方接口仅提供从今天起约两个月的排片，更早的已过期、更远的尚未发布。';
+      el.textContent = '暂未查到任何排片。官方接口仅提供从今天起约两个月的排片，历史场次以站内每日自动保存的存档为准。';
     } else if (archShown && !loading) {
       el.hidden = false;
       el.className = 'notice';
-      el.textContent = '其中已放映的场次来自站内每日自动保存的历史存档。';
+      el.textContent = '资料库包含官方接口已发布的排片与站内每日自动保存的历史存档（含已放映场次）。';
     } else {
       el.hidden = true;
     }
@@ -1176,7 +1176,7 @@ function failLoad(err) {
 function loadMonth(force) {
   var cache = getCache();
   if (!force && cache.done) {
-    // 已加载过该月：若还没接过存档（例如先在「全部排片」里加载过），补拉一次再渲染
+    // 已加载过该月：若还没接过存档（例如先在「资料库」里加载过），补拉一次再渲染
     var k = cacheKey();
     if (!state.archives.hasOwnProperty(k)) {
       loadArchive(k).then(function (arch) {
@@ -1228,28 +1228,45 @@ function loadMonth(force) {
   })['catch'](failLoad);
 }
 
-/** 加载从今天起、接口已发布的全部排片（跨月） */
+/** 站内每日存档的最早月份（此前没有存档文件，资料库历史数据从这里开始） */
+var ARCHIVE_START = { y: 2026, m: 10 };
+
+/** 加载资料库：站内已保存的全部排片（历史存档 + 接口已发布的场次，跨月） */
 function loadAll(force) {
   loading = true;
   state.allEmpty = false;
   $('refreshBtn').disabled = true;
   $('progressText').textContent = '正在获取排片…';
 
-  var firstKey = Object.keys(state.cache).sort()[0];
-  if (!firstKey || !state.cache[firstKey].amountFetched) renderSkeleton();
+  var curC = state.cache[cstNow().getFullYear() + '-' + pad2(cstNow().getMonth() + 1)];
+  if (!curC || !curC.amountFetched) renderSkeleton();
 
-  // 覆盖窗口：从今天所在月起最多 6 个月（接口实际只发布约 2 个月，其余自动为空）
   var now = cstNow();
+
+  // 接口窗口：从今天所在月起最多 6 个月（接口实际只发布约 2 个月，其余自动为空）
   var months = [], y = now.getFullYear(), m = now.getMonth() + 1;
   for (var i = 0; i < 6; i++) {
     months.push({ y: y, m: m });
     m++; if (m > 12) { m = 1; y++; }
   }
 
+  // 历史月份（最早存档月～今天所在月之前）：接口已剔除这些场次，只并入站内存档
+  var hist = [];
+  y = ARCHIVE_START.y; m = ARCHIVE_START.m;
+  while (y < now.getFullYear() || (y === now.getFullYear() && m < now.getMonth() + 1)) {
+    hist.push({ y: y, m: m });
+    m++; if (m > 12) { m = 1; y++; }
+  }
+  hist.forEach(function (mm) {
+    var c = monthCache(mm.y, mm.m);
+    if (force) c.days = {};
+    c.done = true;
+  });
+
   // 存档与接口并行拉取：已放映的场次接口不再返回，靠存档补全
-  // （每日任务只保存当月+下月，更远的月份没有存档文件，直接跳过避免 404）
-  var archPs = months.map(function (mm, i) {
-    if (i > 1) return Promise.resolve(null);
+  // （每日任务只保存当月+下月，历史月份用既往存档；更远的未来月份没有存档文件，跳过避免 404）
+  var archMonths = hist.concat(months.slice(0, 2));
+  var archPs = archMonths.map(function (mm) {
     return loadArchive(mm.y + '-' + pad2(mm.m));
   });
 
@@ -1301,7 +1318,7 @@ function loadAll(force) {
   }).then(function () {
     // 合并历史存档：补回接口已剔除的已放映场次，并标记「已放映」
     return Promise.all(archPs).then(function (archList) {
-      months.forEach(function (mm, i) {
+      archMonths.forEach(function (mm, i) {
         var c = state.cache[mm.y + '-' + pad2(mm.m)];
         var arch = archList && archList[i];
         if (c && arch && arch.length) c.archiveAdded = mergeArchive(c, arch);
@@ -2726,7 +2743,7 @@ $('refreshBtn').addEventListener('click', function () {
   load(true);
 });
 
-/* 查询范围切换：当日排片 / 全部排片 / 按月查看 */
+/* 查询范围切换：当日排片 / 按月查看 / 资料库 */
 $('scopeSwitch').addEventListener('click', function (e) {
   var btn = e.target.closest('.tab');
   if (!btn || btn.dataset.scope === state.scope) return;
@@ -2736,7 +2753,7 @@ $('scopeSwitch').addEventListener('click', function (e) {
   state.scope = btn.dataset.scope;
   state.dayFallbackFrom = '';
   state.dayArchiveOnly = false;
-  // 「全部排片」「当日排片」停在顶部，不自动定位到今天；「按月查看」恢复切换前的滚动位置
+  // 「资料库」「当日排片」停在顶部，不自动定位到今天；「按月查看」恢复切换前的滚动位置
   state.keepScrollY = state.scope === 'month' ? (window.pageYOffset || 0) : -1;
   if (state.scope === 'day' && !state.day) setDay(todayStr());
   renderMonthLabel();
