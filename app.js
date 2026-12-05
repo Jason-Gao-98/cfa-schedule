@@ -899,11 +899,14 @@ function posterBlock(mi, db, dbUrl) {
 function renderList(records) {
   seatRecs = records;
   if (!records.length) {
-    // 加载中保持骨架屏，避免「先闪空列表再填充」的跳动
-    if (loading) return;
+    // 资料库未输入查询条件时直接显示查询引导（加载中也一样），不闪骨架屏
+    var idle = state.scope === 'all' && !state.query;
+    if (loading && !idle) return;
     $('dayList').innerHTML = '<div class="empty"><span class="big">◎</span>' +
       (state.query ? '没有匹配「' + esc(state.query) + '」的排片。'
-                   : (state.scope === 'day' ? '这一天没有排片记录。' : '当前条件下没有排片记录。')) + '</div>';
+                   : (state.scope === 'day' ? '这一天没有排片记录。'
+                     : (idle ? '在上方搜索框输入片名（中 / 英文），即可查询资料库中已保存的全部排片（含已放映场次）。'
+                             : '当前条件下没有排片记录。'))) + '</div>';
     return;
   }
   var groups = {};
@@ -1085,7 +1088,11 @@ function renderSkeleton() {
 function render() {
   renderMonthLabel();
   var records = visibleRecords();
-  renderStats(records);
+  // 资料库未输入查询关键词前不带出排片明细：统计留空，列表只显示查询引导
+  var libIdle = state.scope === 'all' && !state.query;
+  if (libIdle) records = [];
+  if (libIdle) $('stats').innerHTML = '';
+  else renderStats(records);
   renderNotice();
   if (state.scope === 'month') renderCalendar(records);
   renderList(records);
