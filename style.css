@@ -631,6 +631,8 @@ body.modal-open{overflow:hidden}
 .back-top:hover{transform:translateY(-2px);box-shadow:0 14px 32px rgba(20,24,40,.22)}
 .back-top:active{transform:translateY(0)}
 .back-top svg{width:20px;height:20px}
+/* 日期小日历出现时向左让位，避开右下角叠层遮挡 */
+.back-top.is-shifted{right:84px}
 
 .plan-modal{
   width:min(760px, calc(100vw - 40px));max-width:none;max-height:90vh;
@@ -945,6 +947,7 @@ body.modal-open{overflow:hidden}
   /* 浮动入口下移并给底部留白，避免遮挡最后一张卡片 */
   .plan-fab{right:14px;bottom:calc(14px + env(safe-area-inset-bottom));min-height:46px;padding:11px 16px}
   .back-top{right:16px;bottom:calc(72px + env(safe-area-inset-bottom));width:40px;height:40px}
+  .back-top.is-shifted{right:72px}
   main.wrap{padding-bottom:78px}
   .site-footer{padding-bottom:calc(24px + env(safe-area-inset-bottom))}
 
