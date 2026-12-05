@@ -740,8 +740,9 @@ var backTopEl = $('backTop');
 function updateBackTop() {
   if (!backTopEl) return;
   var y = window.pageYOffset || document.documentElement.scrollTop || 0;
-  // 日期小日历显示时让位，避免右下角叠层遮挡
-  backTopEl.hidden = y <= 400 || !$('miniCal').hidden;
+  // 日期小日历出现时按钮向左让位（不整只隐藏），保证滚动后随时可回到顶部
+  backTopEl.hidden = y <= 400;
+  backTopEl.classList.toggle('is-shifted', !$('miniCal').hidden);
 }
 if (backTopEl) {
   backTopEl.addEventListener('click', function () {
