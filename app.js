@@ -232,7 +232,7 @@ var state = {
   day: '',            // 当日的 'YYYY-MM-DD'（scope=day 时使用）
   year: cstNow().getFullYear(),
   month: cstNow().getMonth() + 1,
-  venue: 'all',
+  venue: 'jiangnan',  // 默认选中江南分馆（可切换全部影院/小西天/百子湾）
   query: '',
   cache: {},          // "2026-11" -> { amount:{}, days:{1:[..]}, done:bool }
   archives: {},       // "2026-11" -> 存档记录数组 | null（null=无存档）
@@ -2725,12 +2725,12 @@ $('searchBox').addEventListener('input', function () {
 
 /* 页头站名/方章：返回默认首页。
  * 已处于默认状态时只回到顶部，避免无谓重载；其余情况交给 <a href="./">
- * 正常导航，清掉 ?date= 等参数并按新页面恢复当日视图、今天、空搜索与全部影院。 */
+ * 正常导航，清掉 ?date= 等参数并按新页面恢复当日视图、今天、空搜索与默认影院筛选）。 */
 var brandHomeEl = $('brandHome');
 if (brandHomeEl) {
   brandHomeEl.addEventListener('click', function (e) {
     var isDefault = location.search === '' && state.scope === 'day' &&
-      (state.day || todayStr()) === todayStr() && state.venue === 'all' &&
+      (state.day || todayStr()) === todayStr() && state.venue === 'jiangnan' &&
       !state.query && !$('searchBox').value.trim();
     if (!isDefault) return;
     e.preventDefault();
