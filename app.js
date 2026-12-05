@@ -242,8 +242,6 @@ var state = {
   dayFallbackFrom: '', // 当天无场次时自动跳转的来源日期（用于提示）
   dayArchiveOnly: false, // 接口失败、仅存档可用时的提示标记
   dayArchived: 0,       // 当日从存档补入的已放映场次数
-  anchorPending: false, // 切换进「全部排片」后，等渲染完成再定位到今天
-  anchorFrom: '',       // 「全部排片」里今天无场次时，实际定位到的最近前向日期（用于提示）
   keepScrollY: -1       // 切到「按月查看」时记住当前滚动位置，渲染后原样恢复（不做跳转）
 };
 
@@ -536,12 +534,7 @@ function renderNotice() {
   if (state.scope === 'all') {
     var archShown = false;
     Object.keys(state.cache).forEach(function (k) { if (state.cache[k].archiveAdded) archShown = true; });
-    if (state.anchorFrom && !loading) {
-      // 今天在「全部排片」范围内无场次：已定位到最近的前向日期（只提示这一条）
-      el.hidden = false;
-      el.className = 'notice';
-      el.textContent = '今天已无场次，已为你定位到 ' + mdTextOf(state.anchorFrom) + '。';
-    } else if (state.allEmpty && !loading) {
+    if (state.allEmpty && !loading) {
       el.hidden = false;
       el.className = 'notice';
       el.textContent = '暂未查到未来排片。资料馆官方接口仅提供从今天起约两个月的排片，更早的已过期、更远的尚未发布。';
@@ -1092,9 +1085,6 @@ function renderSkeleton() {
 function render() {
   renderMonthLabel();
   var records = visibleRecords();
-  // 仅在切换进「全部排片」的这次定位渲染里计算兜底提示，之后的筛选重绘不再提示
-  state.anchorFrom = (state.scope === 'all' && !loading && state.anchorPending)
-    ? anchorFallbackDate(records) : '';
   renderStats(records);
   renderNotice();
   if (state.scope === 'month') renderCalendar(records);
@@ -1108,55 +1098,11 @@ function render() {
   }
 }
 
-/** 今天在「全部排片」里没有场次 → 返回最近的前向有排片日期；否则返回 '' */
-function anchorFallbackDate(records) {
-  var today = todayStr();
-  var ds = '';
-  for (var i = 0; i < records.length; i++) {
-    var d = records[i].playTime.slice(0, 10);
-    if (d === today) return '';
-    if (d > today && (!ds || d < ds)) ds = d;
-  }
-  return ds;
-}
-
-/* ---------- 定位到「今天」分组（全部排片 / 按月查看） ----------
- * 切换进入这两种视图后，等渲染完成再把今天所在的分组滚到吸顶头部下方，
- * 只在切换/首次加载时定位一次；用户手动滚动不会被打断。 */
-function anchorTarget() {
-  var today = todayStr();
-  var dates = [];
-  Array.prototype.forEach.call($('dayList').querySelectorAll('.day-group[id]'), function (g) {
-    dates.push(g.id.slice(4));   // id = 'day-YYYY-MM-DD'
-  });
-  if (dates.indexOf(today) >= 0) return { ds: today };
-  if (state.scope !== 'all') return null;   // 按月视图：本月不含今天则停在顶部
-  var first = '';
-  for (var i = 0; i < dates.length; i++) {
-    if (dates[i] > today && (!first || dates[i] < first)) first = dates[i];
-  }
-  return first ? { ds: first } : null;      // 全都无排片 → 停在顶部
-}
-
 /** 把某个日期分组滚到吸顶头部下方（绝对定位，偏移只由头部高度决定） */
 function scrollDayIntoView(el) {
   var hd = document.querySelector('.site-header');
   var hh = hd ? hd.getBoundingClientRect().height : 0;
   var off = ((hh > 0 && hh < 140) ? hh : 72) + 10;
-  var y = el.getBoundingClientRect().top + (window.pageYOffset || 0) - off;
-  window.scrollTo({ top: Math.max(0, y), behavior: reducedMotion() ? 'auto' : 'smooth' });
-}
-
-function applyAnchor() {
-  if (!state.anchorPending) return;
-  state.anchorPending = false;
-  var target = anchorTarget();
-  var el = target ? document.getElementById('day-' + target.ds) : null;
-  if (!el) { window.scrollTo({ top: 0, behavior: 'auto' }); return; }
-  var hd = document.querySelector('.site-header');
-  var hh = hd ? hd.getBoundingClientRect().height : 0;
-  var off = ((hh > 0 && hh < 140) ? hh : 72) + 10;
-  // 用绝对位置滚动（而非 scrollIntoView），偏移只由头部高度决定，定位更可预期
   var y = el.getBoundingClientRect().top + (window.pageYOffset || 0) - off;
   window.scrollTo({ top: Math.max(0, y), behavior: reducedMotion() ? 'auto' : 'smooth' });
 }
@@ -1216,7 +1162,6 @@ function loadDetails(tasks, onEach) {
 
 function failLoad(err) {
   loading = false;
-  state.anchorPending = false;
   $('refreshBtn').disabled = false;
   $('progressText').textContent = '';
   $('dayList').innerHTML = '<div class="empty"><span class="big">⚠</span>' +
@@ -1238,12 +1183,10 @@ function loadMonth(force) {
         // 用闭包 cache（本函数启动时的当月），避免异步期间用户切月导致跨月污染
         if (arch && arch.length && !cache.archiveAdded) cache.archiveAdded = mergeArchive(cache, arch);
         render();
-        applyAnchor();
       });
       return;
     }
     render();
-    applyAnchor();
     return;
   }
 
@@ -1489,7 +1432,6 @@ function finishLoad() {
   state.updatedAt = new Date().toLocaleTimeString('zh-CN', { hour12: false });
   $('updatedAt').textContent = '最近刷新：' + new Date().toLocaleString('zh-CN', { hour12: false });
   render();
-  applyAnchor();   // 跨月/按月视图：渲染完成后再定位到今天，避免中途跳动
 }
 
 /* =========================================================
@@ -2794,13 +2736,11 @@ $('scopeSwitch').addEventListener('click', function (e) {
   state.scope = btn.dataset.scope;
   state.dayFallbackFrom = '';
   state.dayArchiveOnly = false;
-  state.anchorFrom = '';
-  // 「全部排片」等渲染完成后定位到今天；「按月查看」不滚动，恢复切换前的滚动位置
-  state.anchorPending = state.scope === 'all';
+  // 「全部排片」「当日排片」停在顶部，不自动定位到今天；「按月查看」恢复切换前的滚动位置
   state.keepScrollY = state.scope === 'month' ? (window.pageYOffset || 0) : -1;
   if (state.scope === 'day' && !state.day) setDay(todayStr());
   renderMonthLabel();
-  if (state.scope === 'day') window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (state.scope !== 'month') window.scrollTo({ top: 0, behavior: 'smooth' });
   load(false);
 });
 
