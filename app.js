@@ -1089,20 +1089,93 @@ function renderSkeleton() {
 function render() {
   renderMonthLabel();
   var records = visibleRecords();
-  // 资料库未输入查询关键词前不带出排片明细：统计留空，列表只显示查询引导
+  // 资料库未输入查询关键词前不带出排片明细：统计留空，改为展示年度放映次数排行榜
   var libIdle = state.scope === 'all' && !state.query;
   if (libIdle) records = [];
   if (libIdle) $('stats').innerHTML = '';
   else renderStats(records);
   renderNotice();
   if (state.scope === 'month') renderCalendar(records);
-  renderList(records);
+  if (libIdle && !loading) renderRanking();
+  else renderList(records);
   updateMiniCal();
   // 「按月查看」切换完成后定位到当天的日期分组（仅在切换时触发一次，后续重渲染不跳）
   if (state.locateToday && !loading) {
     state.locateToday = false;
     if (state.scope === 'month') locateTodayGroup();
   }
+}
+
+/** 统计本年度各影片的放映场次（北京 + 江南合计，不受影院筛选影响） */
+function yearRanking() {
+  var year = cstNow().getFullYear();
+  var seen = {};
+  var films = {};
+  var from = '', to = '';
+  Object.keys(state.cache).forEach(function (key) {
+    var cache = state.cache[key];
+    Object.keys(cache.days).forEach(function (day) {
+      cache.days[day].forEach(function (rec) {
+        var pt = String(rec.playTime || '');
+        if (pt.slice(0, 4) !== String(year)) return;   // 只统计今年
+        var rk = recKey(rec);
+        if (seen[rk]) return;                          // 同一场次去重（接口 / 存档 / 补充场次）
+        seen[rk] = 1;
+        var mi = rec.movieInfo || {};
+        var name = String(mi.movieName || mi.englishName || '').replace(/\s+/g, ' ').trim();
+        if (!name) return;
+        var gk = name.toLowerCase() + '|' + (mi.movieTime || '');
+        var g = films[gk];
+        if (!g) g = films[gk] = { name: name, year: String(mi.movieTime || ''), count: 0, bj: 0, jn: 0 };
+        g.count++;
+        if (rec.cinemaInfo === '江南分馆影院') g.jn++; else g.bj++;
+        if (!from || pt < from) from = pt;
+        if (pt > to) to = pt;
+      });
+    });
+  });
+  var list = Object.keys(films).map(function (k) { return films[k]; })
+    .sort(function (a, b) { return b.count - a.count || a.name.localeCompare(b.name, 'zh'); })
+    .slice(0, 10);
+  return { list: list, from: from.slice(0, 10), to: to.slice(0, 10), year: year };
+}
+
+/** 资料库空闲态：渲染年度放映次数 TOP10 排行榜 */
+function renderRanking() {
+  var r = yearRanking();
+  if (!r.list.length) {
+    $('dayList').innerHTML = '<div class="empty"><span class="big">◎</span>资料库暂无 ' +
+      r.year + ' 年的场次记录，可能仍在加载。</div>';
+    return;
+  }
+  var max = r.list[0].count || 1;
+  var rows = r.list.map(function (f, i) {
+    var pct = Math.max(6, Math.round(f.count / max * 100));
+    var sub = [];
+    if (f.bj) sub.push('北京 ' + f.bj);
+    if (f.jn) sub.push('江南 ' + f.jn);
+    return '<li class="rank-row">' +
+      '<span class="rank-no' + (i < 3 ? ' is-top' : '') + '">' + (i + 1) + '</span>' +
+      '<div class="rank-main">' +
+        '<div class="rank-title">' + esc(f.name) +
+          (f.year ? '<span class="rank-year">' + esc(f.year) + '</span>' : '') + '</div>' +
+        '<div class="rank-bar"><i style="width:' + pct + '%"></i></div>' +
+      '</div>' +
+      '<div class="rank-meta"><b>' + f.count + '</b><span class="rank-unit">场</span>' +
+        '<span class="rank-sub">' + sub.join(' · ') + '</span></div>' +
+      '</li>';
+  }).join('');
+  $('dayList').innerHTML =
+    '<div class="rank-card">' +
+      '<div class="rank-head">' +
+        '<h3>' + r.year + ' 年放映次数 TOP10</h3>' +
+        '<span class="rank-hint">北京 + 江南合计 · 统计范围 ' +
+          mdTextOf(r.from) + ' ～ ' + mdTextOf(r.to) + '</span>' +
+      '</div>' +
+      '<ol class="rank-list">' + rows + '</ol>' +
+      '<p class="rank-foot">资料库仅保存本站上线以来的排片存档，更早月份暂无数据；' +
+        '在上方搜索框输入片名可查看该片的全部场次。</p>' +
+    '</div>';
 }
 
 /** 定位到当天的日期分组；当天无场次时兜底到最近的前向分组 */
