@@ -241,8 +241,7 @@ var state = {
   allEmpty: false,
   dayFallbackFrom: '', // 当天无场次时自动跳转的来源日期（用于提示）
   dayArchiveOnly: false, // 接口失败、仅存档可用时的提示标记
-  dayArchived: 0,       // 当日从存档补入的已放映场次数
-  locateToday: false    // 「按月查看」切换后等待渲染完成，定位到当天的日期分组
+  dayArchived: 0        // 当日从存档补入的已放映场次数
 };
 
 var VENUES = ['小西天艺术影院', '百子湾艺术影院', '江南分馆影院'];
@@ -1099,11 +1098,6 @@ function render() {
   if (libIdle && !loading) renderRanking();
   else renderList(records);
   updateMiniCal();
-  // 「按月查看」切换完成后定位到当天的日期分组（仅在切换时触发一次，后续重渲染不跳）
-  if (state.locateToday && !loading) {
-    state.locateToday = false;
-    if (state.scope === 'month') locateTodayGroup();
-  }
 }
 
 /** 统计本年度各影片的放映场次（北京 + 江南合计，不受影院筛选影响） */
@@ -1176,19 +1170,6 @@ function renderRanking() {
       '<p class="rank-foot">资料库仅保存本站上线以来的排片存档，更早月份暂无数据；' +
         '在上方搜索框输入片名可查看该片的全部场次。</p>' +
     '</div>';
-}
-
-/** 定位到当天的日期分组；当天无场次时兜底到最近的前向分组 */
-function locateTodayGroup() {
-  var key = 'day-' + todayStr();
-  var el = document.getElementById(key);
-  if (!el) {
-    var groups = $('dayList').querySelectorAll('.day-group[id]');
-    for (var i = 0; i < groups.length; i++) {
-      if (groups[i].id > key) { el = groups[i]; break; }
-    }
-  }
-  if (el) scrollDayIntoView(el);
 }
 
 /** 把某个日期分组滚到吸顶头部下方（绝对定位，偏移只由头部高度决定） */
@@ -2851,18 +2832,16 @@ $('scopeSwitch').addEventListener('click', function (e) {
   state.query = '';
   $('searchBox').value = '';
   if (state.scope === 'month') {
-    // 「按月查看」定位到当天排片：切回本月，渲染完成后滚到今天的日期分组
+    // 「按月查看」进入当月，但停在页面顶部（日历选择区），不自动定位到当天
     var n = cstNow();
     state.year = n.getFullYear();
     state.month = n.getMonth() + 1;
-    state.day = todayStr();
-    state.locateToday = true;
   } else if (state.scope === 'day' && !state.day) {
     setDay(todayStr());
   }
   renderMonthLabel();
-  // 「资料库」「当日排片」停在顶部，不自动定位到今天；「按月查看」由定位逻辑负责滚动
-  if (state.scope !== 'month') window.scrollTo({ top: 0, behavior: 'smooth' });
+  // 三种视图切换后都停在顶部，不自动滚动到今天的排片分组
+  window.scrollTo({ top: 0, behavior: 'smooth' });
   load(false);
 });
 
