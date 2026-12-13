@@ -371,14 +371,24 @@ function mergeArchive(cache, arch) {
     var key = a.playTime + '|' + a.cinema + '|' + (a.hall || '');
     for (var i = 0; i < list.length; i++) {
       if (list[i].playTime + '|' + list[i].cinemaInfo + '|' + (list[i].movieHall || '') === key) {
+        var cur = list[i];
         // 已存在（接口数据或先前并入的补充场次）：若确属过去的场次，补上「已放映」标记
-        if (a.playTime < nowStr && !list[i].archived) { list[i].archived = true; added++; }
+        if (a.playTime < nowStr && !cur.archived) { cur.archived = true; added++; }
         // 接口不返回票价：把存档里已备份的票价补到列表记录（只补不覆盖）
-        if (!(Number(list[i].price) > 0) && Number(a.price) > 0) {
-          list[i].price = a.price;
-          if (Number(a.priceMax) > 0) list[i].priceMax = a.priceMax;
-          if (a.priceNote) list[i].priceNote = a.priceNote;
+        if (!(Number(cur.price) > 0) && Number(a.price) > 0) {
+          cur.price = a.price;
+          if (Number(a.priceMax) > 0) cur.priceMax = a.priceMax;
+          if (a.priceNote) cur.priceNote = a.priceNote;
         }
+        // 官方存档信息比公众号补充场次更权威：补齐条目编号、海报、制式等（只补不覆盖）
+        var cm = cur.movieInfo || (cur.movieInfo = {});
+        if (!(cm.movieId || cur.movieId) && a.movieId) { cm.movieId = a.movieId; cur.movieId = a.movieId; }
+        if (!cm.movieTime && a.year) cm.movieTime = a.year;
+        if (!cm.movieMinute && a.min) cm.movieMinute = a.min;
+        if (!cm.englishName && a.en) cm.englishName = a.en;
+        if (!cm.pictureBig && a.poster) cm.pictureBig = a.poster;
+        if (!(cur.node && cur.node.length) && a.formats && a.formats.length) cur.node = a.formats.slice();
+        if (cur.extra && a.movieId) cur.extra = false;   // 官方已上架：按去重规则忽略补充标记
         return;
       }
     }
