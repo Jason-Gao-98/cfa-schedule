@@ -214,8 +214,11 @@ async function snapshotMonth(monthKey) {
   for (const r of oldRecords) if (r && r.playTime) merged.set(recKey(r), r);
   for (const r of fetched) {
     const prev = merged.get(recKey(r));
-    // 已有正式场次记录时不被公众号补充（extra）记录覆盖，正式数据字段更全
-    if (!prev || !(prev.extra && !r.extra)) merged.set(recKey(r), r);
+    /* 两条规则：
+     *  a) 已有正式记录时，不被公众号补充（extra）记录覆盖；
+     *  b) 已有补充记录而本次抓到官方记录时，以官方为准覆盖（补全 movieId / 海报 / 制式等），
+     *     否则官方上架后存档会一直停留在补充数据，前端拿不到「影片详情」编号。 */
+    if (!prev || !(!prev.extra && r.extra)) merged.set(recKey(r), r);
   }
   const retained = oldRecords.filter((r) => r && r.playTime && !fetchedKeys.has(recKey(r))).length;
 
