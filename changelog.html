@@ -40,9 +40,19 @@
 
       <article class="cl-item">
         <div class="cl-head">
-          <span class="cl-ver">v1.9.36</span>
+          <span class="cl-ver">v1.9.37</span>
           <span class="cl-date">2026-12-13</span>
           <span class="cl-badge">最新</span>
+        </div>
+        <ul class="cl-list">
+          <li><b>修复部分场次缺少影片详情</b>：当同一场次既在公众号补充列表、又已上架官方接口时，补充场次会先占位，导致官方记录（含条目编号、海报、制式、原名）被当作重复项丢弃，这些场次因而没有「影片详情」。现在合并存档时会用官方信息补齐条目编号等内容，并撤掉补充标记，详情链接恢复正常（如 12 月 13 日《宇宙探索编辑部》《薄荷糖》）。</li>
+        </ul>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-head">
+          <span class="cl-ver">v1.9.36</span>
+          <span class="cl-date">2026-12-13</span>
         </div>
         <ul class="cl-list">
           <li><b>已放映场次不再出现上座率入口</b>：此前公众号补充场次的已放映场次仍显示「上座率」按钮（普通场次已正确隐藏），点击也查不到座位；现在已放映场次一律只保留「影片详情」。</li>
