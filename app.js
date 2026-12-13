@@ -896,6 +896,27 @@ function posterBlock(mi, db, dbUrl) {
          esc(tip) + '">' + inner + '</a>';
 }
 
+/** 片名 → 官网 movieId 索引（补丁：公众号补充场次常缺 movieId，用同片名官方场次补齐） */
+function movieIdIndex() {
+  var idx = {};
+  Object.keys(state.cache).forEach(function (k) {
+    var cache = state.cache[k];
+    Object.keys(cache.days).forEach(function (d) {
+      cache.days[d].forEach(function (r) {
+        var mi = r.movieInfo || {};
+        var id = mi.movieId || r.movieId || '';
+        if (!id) return;
+        var nn = normName(mi.movieName || mi.englishName || '');
+        if (!nn) return;
+        var yk = nn + '|' + (mi.movieTime || '');
+        if (!idx[yk]) idx[yk] = id;
+        if (!idx[nn]) idx[nn] = id;
+      });
+    });
+  });
+  return idx;
+}
+
 function renderList(records) {
   seatRecs = records;
   if (!records.length) {
@@ -920,6 +941,9 @@ function renderList(records) {
   // data-i 指向 records 原数组下标，分组重排后仍能正确映射到上座率场次
   var idxOf = new Map();
   records.forEach(function (r, i) { idxOf.set(r, i); });
+
+  // 片名索引：补充场次常缺 movieId，用同片名的官方场次补出「影片详情」链接
+  var midIdx = movieIdIndex();
 
   var html = order.map(function (date) {
     var list = groups[date];
@@ -967,7 +991,12 @@ function renderList(records) {
       var nameUp = String(mi.movieName || '').toUpperCase();
       var fmtTags = titleFmt.filter(function (t) { return nameUp.indexOf(t.toUpperCase()) < 0; })
         .map(function (t) { return '<span class="fmt-title">' + esc(t) + '</span>'; }).join('');
-      var link = DETAIL_PAGE + (mi.movieId || r.movieId || '');
+      var mid = mi.movieId || r.movieId || '';
+      if (!mid) {
+        var nn = normName(mi.movieName || mi.englishName || '');
+        mid = (nn && (midIdx[nn + '|' + (mi.movieTime || '')] || midIdx[nn])) || '';
+      }
+      var link = DETAIL_PAGE + mid;
       var isExtra = !!r.extra;   // 公众号 / 淘票票渠道补充场次（APP 未上架，无详情页）
       // 连场第二场虽为补充场次，但可用前一场的合并场次查座位图，因此同样给上座率入口
       var chainPrev = isChainRec(r) ? chainPrevOf(r, records) : null;
@@ -981,16 +1010,18 @@ function renderList(records) {
       // 来源徽章不再视觉呈现，仅保留屏幕阅读器文本
       var extraSr = '<span class="sr-only">公众号补充场次（淘票票可购票）</span>';
       var side = '';
-      if (isExtra) {
+      if (r.archived) {
+        // 已放映场次不再提供上座率入口，只保留影片详情（无官网条目时不占位）
+        side = mid
+          ? '<a class="detail-link" href="' + link + '" target="_blank" rel="noopener">影片详情</a>'
+          : '';
+      } else if (isExtra) {
         // 补充场次没有详情页，但同样提供上座率入口，走既有 openSeat 链路；
         // 查不到排期时由既有分支文案说明（票务检索为空 / 无本场排期 / 登录失效等）
-        var chainTip = (chainPrev && !r.archived)
+        var chainTip = chainPrev
           ? ' title="连场：与前一场同一张票，座位图来自票务系统的合并场次"'
           : '';
         side = '<button type="button" class="occ-open" data-i="' + myIdx + '"' + chainTip + '>上座率</button>' + extraSr;
-      } else if (r.archived) {
-        // 已放映场次不再提供上座率入口
-        side = '<a class="detail-link" href="' + link + '" target="_blank" rel="noopener">影片详情</a>';
       } else {
         side = '<button type="button" class="occ-open" data-i="' + myIdx + '">上座率</button>' +
           '<a class="detail-link" href="' + link + '" target="_blank" rel="noopener">影片详情</a>';
