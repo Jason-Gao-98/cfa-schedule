@@ -40,9 +40,19 @@
 
       <article class="cl-item">
         <div class="cl-head">
-          <span class="cl-ver">v1.9.37</span>
+          <span class="cl-ver">v1.9.38</span>
           <span class="cl-date">2026-12-13</span>
           <span class="cl-badge">最新</span>
+        </div>
+        <ul class="cl-list">
+          <li><b>修复存档里的补充场次未升级为官方记录</b>：每日存档合并时方向写反了，同一场次先按公众号补充数据入库后，等官方接口上架也不再更新，导致存档长期缺少官方条目编号，前端拼不出「影片详情」（如 12 月 13 日《宇宙探索编辑部》《希望之旅》）。现改为官方记录可覆盖补充记录并补齐编号、海报、制式；同时回填了 12 月存档中这两场的数据。</li>
+        </ul>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-head">
+          <span class="cl-ver">v1.9.37</span>
+          <span class="cl-date">2026-12-13</span>
         </div>
         <ul class="cl-list">
           <li><b>修复部分场次缺少影片详情</b>：当同一场次既在公众号补充列表、又已上架官方接口时，补充场次会先占位，导致官方记录（含条目编号、海报、制式、原名）被当作重复项丢弃，这些场次因而没有「影片详情」。现在合并存档时会用官方信息补齐条目编号等内容，并撤掉补充标记，详情链接恢复正常（如 12 月 13 日《宇宙探索编辑部》《薄荷糖》）。</li>
