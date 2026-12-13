@@ -1390,14 +1390,14 @@
    "cinema": "江南分馆影院",
    "hall": "1号厅",
    "name": "宇宙探索编辑部",
-   "en": "",
-   "year": "2021",
+   "en": "Journey to the West",
+   "year": "2025",
    "min": 325,
-   "formats": [],
-   "movieId": "",
-   "poster": "",
-   "extra": true,
-   "note": "特别放映 · 加映《宇宙诞生时的碎片》",
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "4408ac65be389608ac998f6c848343f7%3AClyvUdzGiyZvp0c8rjhcpg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/2729c202605281108395490.jpeg",
    "price": 120
   },
   {
@@ -1451,15 +1451,15 @@
    "cinema": "江南分馆影院",
    "hall": "4号厅",
    "name": "希望之旅",
-   "en": "",
+   "en": "Journey of Hope",
    "year": "1990",
    "min": 110,
-   "formats": [],
-   "movieId": "",
-   "poster": "",
-   "price": 40,
-   "extra": true,
-   "note": ""
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "15da6b4f7645f8b95eddb6f520444279%3AfjE8ZW5%2F9C8z9a7caAq8HA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/89a2120261003192113613.jpeg",
+   "price": 40
   },
   {
    "playTime": "2026-12-13 14:40:00",
