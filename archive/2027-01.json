@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "count": 110,
+ "count": 210,
  "records": [
   {
    "playTime": "2027-01-01 13:00:00",
@@ -14,7 +14,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "d8abf0577e6ec9a79411a31cb16d8729%3AIKsZp8UaIDuMEWs4iLQOrw%3D%3D",
+   "movieId": "d634ec458effce8bf0d34d2b0135515d%3AdE%2BtgA8Tde23s6TLv8ZnUA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/d963a20261013210931816.jpeg"
   },
   {
@@ -28,7 +28,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "e945e232f77d005a715887a7e1086b53%3ARrX5rAu2RAKrTFJmp%2FZR%2Fw%3D%3D",
+   "movieId": "cb976b5e740645c7e4431c7b0148644d%3AHLBjT6ua3ttKLKO%2Fwtfxnw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/bfe9e7149c1b4056be486a261e91e710.jpg"
   },
   {
@@ -42,7 +42,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "c8dde15d547aa10161371ebd305e7f56%3AvAeTMlJ6w788745F9LLYtA%3D%3D",
+   "movieId": "9704376a6740748ad582b5f2e1c6fc23%3A8xjNl%2Fq2Wh44k7ZvISHRjw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/a8c20202612081644499497.jpeg"
   },
   {
@@ -57,7 +57,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "865fbb006a5e5b619340a277a1f24910%3AHL60JKM0ycGeUNpSreEhDQ%3D%3D",
+   "movieId": "79f3d5d1b905f4fda05b00e44c25a60c%3A0pMIo4ss36%2Fzh3ZEk%2BjLSw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/54a5d202605111628506945.jpeg"
   },
   {
@@ -71,7 +71,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "2495c2e4e96c390d1e791211802a218f%3ACUpCkrdJXmrnVjSNdmamJA%3D%3D",
+   "movieId": "8516999a4c82e9498012db8cf2700685%3AjdvOZ64X3Ty5ppRK6w6aJw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/2024/07/95b295d4873b4ed3b573b5d5a10be3b8.jpg"
   },
   {
@@ -86,7 +86,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "706617491ccf842c577b6749c66f97fa%3AgRXs1gRROeI3IdK0PiSX8w%3D%3D",
+   "movieId": "872a023e7c199c149354a0fad7a7c9f4%3A7X6lHOqdEqRnjQ7agY4PSw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/44bbc202507030951232530.jpeg"
   },
   {
@@ -101,7 +101,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "77972f810cdd656e8066091c669ed337%3An8k5nWNxCpNpUp9Sw9B9Kw%3D%3D",
+   "movieId": "4305091e85ed15235cae86a06875e767%3ALWPI2LZXWO1SRi%2F2mFqOGg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/2024/07/86d07b9ecbf244c5822a4f0cde846572.jpg"
   },
   {
@@ -115,7 +115,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "ff95a535553b52d8bd139b3fa468165f%3AFGt9iQXH%2BUq5KxmMC8ShWQ%3D%3D",
+   "movieId": "9dc5b0af556f6b7af6eafc45dc77893e%3Aeznoftde%2FRcdN3%2B1UCzISw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/3042420261110163422722.jpeg",
    "price": 60
   },
@@ -131,7 +131,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "d72d72212dffd2fc396d60250fc25d8b%3AICzOlizI0%2Bs9PQ5qpDHoBw%3D%3D",
+   "movieId": "29724c142d5f2efd77307e394589ac40%3AwrNa22oifb%2BtZ0oSjZWrjQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/3c927202507021702577210.jpeg"
   },
   {
@@ -145,7 +145,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "0378a75d066c478f278a3671456ec784%3AKtzU74AbPlrbrUSiaUnbYA%3D%3D",
+   "movieId": "1331c326f85dcd3dd86a3c546e0afb62%3ADIS28bNZxGIMkbO0ff%2Bo0Q%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/0e02e35b42cf44778686f79767419a71.jpg",
    "price": 60
   },
@@ -161,7 +161,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "e7ae6c35fbe4cd0ca6945d64232dcb94%3AfvgDAH90aMVGyiN1QH8%2Bug%3D%3D",
+   "movieId": "f05dab73ed5656b0e8fa56d5402e9145%3Av%2Fi8rAYeKvs%2FkZTYT%2BmCtw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/6c1a5202507031021012776.jpeg"
   },
   {
@@ -175,7 +175,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "4828d233dfbfc44e933e20c25ec6862d%3AkSM4KsxMUPFPwGpgI1Pdcg%3D%3D",
+   "movieId": "96a5de100500a08c96c0048bb820f2d8%3Agz4ER3OXN%2FcOKFbuQJJvlA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b76af202612160932288463.jpeg"
   },
   {
@@ -190,7 +190,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "60e9bc162ee26e7f6d2797ce71654d28%3APJyENi9M1WmWrtZG%2FuNRng%3D%3D",
+   "movieId": "0038c4b3f5021683f12c76b9af91ed5e%3ATZ1yKQpAncrCM2vfqHvS5g%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/cd507202611101546091054.jpeg"
   },
   {
@@ -205,8 +205,23 @@
     "DCP",
     "4K"
    ],
-   "movieId": "fc36ebcb5d3516e2ccf2025db0f03145%3A6UYFzaTF0RAbtUrMsUT%2FHA%3D%3D",
+   "movieId": "18041a5c813e52739b643f00b6051843%3A0tyPCJtzj7Ul7eP0KXtvCA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/0c0ff202605081641339600.jpeg"
+  },
+  {
+   "playTime": "2027-01-03 11:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "看得见风景的房间",
+   "en": "A Room with a View",
+   "year": "1985",
+   "min": 117,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "fe4113b7228f94b01f6f9584833dd220%3AmE87eeefEUQ5oEtsyf2eyw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/07/60afc202607061414514061.jpeg"
   },
   {
    "playTime": "2027-01-03 12:30:00",
@@ -219,7 +234,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "7af98a08fd9fdd85c771243cbfa3da97%3AmYxyNXIyRK2Y%2BbSQd%2BlbXA%3D%3D",
+   "movieId": "cd899d8e3d5b6f816f3b8b5e7a3c7038%3AnfjJvA%2BuzhPmfMU2r3Q1dQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/4981ef897c4743fc8ca3dc58220ae31e.jpg",
    "price": 80
   },
@@ -234,8 +249,51 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "c7f4ebcd918eb031c47fc244f52b7a48%3AWxS3JmxFbug7MlqEjSgL0g%3D%3D",
+   "movieId": "1a85538550a45c440a783faf8506fb02%3AS%2BWgJ%2BDVRjE83YIDfBd9oA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/1043d62ac86c451583f5c078b4c8c303.jpg"
+  },
+  {
+   "playTime": "2027-01-03 13:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "我们假期做了什么",
+   "en": "What We Did On Our Holiday",
+   "year": "2014",
+   "min": 95,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "c0334a258996546cc2e934176ec32dbd%3A2GBp9QdjlpUeTq2ifh6Fyg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/12/d0681202512161839531527.jpeg"
+  },
+  {
+   "playTime": "2027-01-03 13:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "归来",
+   "en": "Coming Home",
+   "year": "1934",
+   "min": 94,
+   "formats": [
+    "DCP",
+    "残片"
+   ],
+   "movieId": "989e0f802eccc2f95f8345ed5d42132a%3Arwitna%2B9NtAoyHFNqDWhSQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/05/4c3d9dfb2d3a4df59feecc08a13d1cc8.jpg"
+  },
+  {
+   "playTime": "2027-01-03 13:40:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "幸福的拉扎罗",
+   "en": "Happy as Lazzaro",
+   "year": "2018",
+   "min": 127,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "bb2b31bd149dd4224c79b75c090f2a05%3AiRwC00h%2FWDN28%2FfIVtTSYA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/7f98759ccf164abe8c72c903cd8853fc.webp"
   },
   {
    "playTime": "2027-01-03 15:20:00",
@@ -249,8 +307,22 @@
     "DCP",
     "4K"
    ],
-   "movieId": "71deefba407151b9f8767295a0d98955%3AsgwbaKRExXixrNtbIOG9sQ%3D%3D",
+   "movieId": "02932c79b55c1d38601a8f835aaf9787%3AK68kSe%2B8YUVfSXZXDuEDSQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/ec19f2420ecd4edbabba899517cbdbd0.jpg"
+  },
+  {
+   "playTime": "2027-01-03 15:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "亲密",
+   "en": "Close",
+   "year": "2022",
+   "min": 105,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "ff55e2b8b9e1ca9407760fb2b67ef051%3AcnO7sSpSanYd80VgE06vNA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/6d0efae46093452a8e1a0eb4865c01a2.png"
   },
   {
    "playTime": "2027-01-03 15:30:00",
@@ -264,7 +336,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "c0d3b49748879e939776618a594faa6b%3AD%2FQCHoH4ACazKXrCAivthg%3D%3D",
+   "movieId": "371288c743e2e512264d9f43ba0d8136%3AyZY4o1yPOLlK0nr2IO44jA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
   },
   {
@@ -278,9 +350,38 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "bb0cfba20390fd81bb925b72453b318b%3A0BUApSdG3jgRvdIZJhY1qw%3D%3D",
+   "movieId": "d22ff4e57f3f06f0ffccdf43ddc5ef41%3Aj1pmUKvSg%2FF%2Fq6VGKoD%2FHA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b2ac3fddac8b49428360ebc22ce08a06.jpg",
    "price": 70
+  },
+  {
+   "playTime": "2027-01-03 16:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "无处安放我的双眼",
+   "en": "Nowhere to Lay My Eyes",
+   "year": "2026",
+   "min": 72,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "c1891188ea0d356f95b4b2aa4159dcb5%3AcOQsFdzJ%2BNGFqCausJ7TNQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/4ecb2202612101314431501.jpeg"
+  },
+  {
+   "playTime": "2027-01-03 17:40:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "地下",
+   "en": "Underground",
+   "year": "1995",
+   "min": 170,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "04b929eada5c03c7f303bb2e7adee14e%3AVBlRkcHmRp3G4Z5Hg%2BO07w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/1cefce3d896a4781b53ae618409e2434.png"
   },
   {
    "playTime": "2027-01-03 18:10:00",
@@ -293,9 +394,24 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "608db2eaf9f1f002139b6263668a5d88%3AY15VDkSF%2FHzPrxRxF4%2BK6Q%3D%3D",
+   "movieId": "ffc31fa9b5e3b7b9158eae123aeeeaed%3AvlxHtDX%2Bg14UMMqFpZvMqg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/8d117202608100931016075.jpeg",
    "price": 80
+  },
+  {
+   "playTime": "2027-01-03 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "年轻气盛",
+   "en": "Youth",
+   "year": "2015",
+   "min": 119,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "9b3586e9186f52be12632e9bbe6d7352%3AfEeVducN1baHhgobPkBn8g%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/07/86d07b9ecbf244c5822a4f0cde846572.jpg"
   },
   {
    "playTime": "2027-01-03 18:30:00",
@@ -309,8 +425,78 @@
     "DCP",
     "4K"
    ],
-   "movieId": "0a542ea30cd4da455787ce4f6075c300%3AVDfec9eoH1srnKGZOB8ICg%3D%3D",
+   "movieId": "3a67a4b4735c3984f2448b5b1c2e9a7e%3AXPv4fRD%2FQn1Inoe1Y47%2FFQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/f71b8202603061402057660.jpeg"
+  },
+  {
+   "playTime": "2027-01-05 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "莎剧演员",
+   "en": "Shakespeare-Wallah",
+   "year": "1965",
+   "min": 120,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "9b5291341d17b1ea0c84b03687fc8474%3AUVzEyckilFM%2BePIG7Wxnfw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/f3b05202612142009046284.jpeg"
+  },
+  {
+   "playTime": "2027-01-05 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "李米的猜想",
+   "en": "The Equation of Love and Death",
+   "year": "2008",
+   "min": 96,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "69ff27b383038ff51af4001812100360%3Am6iXunZoZiXau2Ez%2BddyZw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/11/d1df3202411041136593621.jpeg"
+  },
+  {
+   "playTime": "2027-01-06 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "公主自传",
+   "en": "Autobiography of a Princess",
+   "year": "1975",
+   "min": 59,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "06648c4c4809fd5e26f122c072f018bc%3AzWNbt%2ByJhzqZIYCwze2Ynw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/9a246202612150940517929.jpeg"
+  },
+  {
+   "playTime": "2027-01-06 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "国风",
+   "en": "National Customs",
+   "year": "1935",
+   "min": 104,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "4576efc3a7ab017d025e9a89b007d959%3AbSFbNMgGUrzxdDFjWGE7aw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/cd559202608051436061832.jpeg"
+  },
+  {
+   "playTime": "2027-01-06 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "《十三陵水库畅想曲》特别放映",
+   "en": "Ballad of the Ming Tombs Reservoir",
+   "year": "1958-2026",
+   "min": 112,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "d1b2bb2cf1a4696070157355c60150cd%3Aqf8rj5NmJRnNp7znqI2QnQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/fbd32202612130842365836.jpeg"
   },
   {
    "playTime": "2027-01-06 19:00:00",
@@ -324,7 +510,7 @@
     "DCP",
     "残片"
    ],
-   "movieId": "ab59c94b2d007bed7b72f989e7392692%3A54hyO8CSyX7AmfbYi1X6wQ%3D%3D",
+   "movieId": "29bb73b7ee6f68d81053736b68a77202%3AZ9XwlIFbSU6DW5ON2sS6jQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/2024/05/4c3d9dfb2d3a4df59feecc08a13d1cc8.jpg"
   },
   {
@@ -338,8 +524,51 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "20016f51e9a06f3678c7012d1eede1ce%3A37JJbHajj3g25yy%2BYY2rtg%3D%3D",
+   "movieId": "e8913a65e96511185de7ce9d151ad94d%3AciKahOS%2BjA97S5LiBXd9YQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/4d4ec202612171538426885.jpeg"
+  },
+  {
+   "playTime": "2027-01-07 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "热与尘",
+   "en": "Heat and Dust",
+   "year": "1983",
+   "min": 133,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "504e7522bdd112409dde2fd452bb7bf9%3A9B3c1o8AFE6hsh%2BkG2rTdQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/35360202612151056079758.jpeg"
+  },
+  {
+   "playTime": "2027-01-07 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "影迷",
+   "en": "Camera Buff",
+   "year": "1979",
+   "min": 113,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "64a28a27a6387fe85efb2b09f1380313%3A4rbH%2BgL8uD3H6haGdJL7XQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/11/b9251202511041207584050.jpeg"
+  },
+  {
+   "playTime": "2027-01-07 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "诗",
+   "en": "Poetry",
+   "year": "2010",
+   "min": 139,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "e29b6d4301f227977e23e796a3d9a0e8%3A3hmJx3UrzdnGJoLog9E%2FNg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/846e02872e8b425c9ca753406731b60b.jpg"
   },
   {
    "playTime": "2027-01-07 19:00:00",
@@ -352,7 +581,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "4db0cf166791b9c8d143dbd6ec5f0a27%3AI8FvTBp5S6eIcllp8shIVw%3D%3D",
+   "movieId": "cfd003e3d728c212494c9e0b19213364%3Ana%2F%2BZPNu3T7NoNfd1Qj5sw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/654bcccfde1345fba2dd063743785dd1.jpg"
   },
   {
@@ -367,8 +596,22 @@
     "DCP",
     "4K"
    ],
-   "movieId": "ee20f86eb26a8a30445a861c3a142caf%3AZQLLC0pGUexCGv2lwtQYgQ%3D%3D",
+   "movieId": "eb267e4441e0ab2645e4a9ee230e0fc4%3APkrmk1wTX%2BBZRsl4VQRAYA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/54861202507291103478778.jpeg"
+  },
+  {
+   "playTime": "2027-01-08 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "霍华德庄园",
+   "en": "Howards End",
+   "year": "1992",
+   "min": 142,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "9b3e7b989f722b1b195986aa35f23092%3AF%2Ffrh1kkxPoIwE%2BH2PTGGQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f79fb3930d534b06b0908a6b1bcdc0b4.png"
   },
   {
    "playTime": "2027-01-08 19:00:00",
@@ -382,8 +625,22 @@
     "DCP",
     "4K"
    ],
-   "movieId": "b7eb8eae1264f13436cd4f1f1394c6b2%3AUjZKOHySEl9t%2FTuy0Oi7aQ%3D%3D",
+   "movieId": "836831038a76b02880b3776284b0ef08%3AJIMsupEh01CrRhJdlmlZdQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c9327dac4abd4f17a6ca18bd6b52d06b.jpg"
+  },
+  {
+   "playTime": "2027-01-08 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "亲密",
+   "en": "Close",
+   "year": "2022",
+   "min": 105,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "5fd3056367c510f57a7fcd84ff89ec32%3AoOgajjDSuV5H20GUN%2BpRdQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/6d0efae46093452a8e1a0eb4865c01a2.png"
   },
   {
    "playTime": "2027-01-08 19:00:00",
@@ -397,7 +654,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "5d6221168d48bcc22580bd66c309fcf3%3AAnjVg7www9IkthY2wUD5ew%3D%3D",
+   "movieId": "a07e66429fb039f2e6c31d02d3e3c640%3AINMAY5fmNIOesvKXrj6vBA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/03/7a722202503171634202597.jpeg"
   },
   {
@@ -411,7 +668,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "7767ce0c05243969024197bd867ce014%3AnZR5uqjkyCzVfAORcgQm3g%3D%3D",
+   "movieId": "804e8bc9a6d903653497900298865545%3Ar46Zep8ffo7%2BMqePiSlT5Q%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/1e53c202507291204325482.jpeg"
   },
   {
@@ -425,8 +682,22 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "1c0e774573fa655fe83b0a4ce2ce8437%3AYQLbiytkt%2FUmzZoYCuSV4w%3D%3D",
+   "movieId": "75466f298433d081af6b80a2dbde0165%3A6H2gib1OzytLmuYjFnRREA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/30dfdcb0e9f940f88de9bd01c474bed0.jpg"
+  },
+  {
+   "playTime": "2027-01-09 11:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "世界的主人",
+   "en": "The World of Love",
+   "year": "2025",
+   "min": 119,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "178621bb3df85c7eb056bd22071fe8ef%3ADTGEirskKbVtA0M1VdwehA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/6687c202611102109294754.jpeg"
   },
   {
    "playTime": "2027-01-09 13:00:00",
@@ -439,8 +710,22 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "11ca4da92e295c88deac10ff1b4e5112%3AUE6r09J6VhKU0GNKO5dNXQ%3D%3D",
+   "movieId": "6accd061b73b2be77f398743920f3892%3AxndvbUmfC1q1kBXiXy%2Bm2w%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/6366c20260805091233822.jpeg"
+  },
+  {
+   "playTime": "2027-01-09 13:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "刘巧儿",
+   "en": "Liu Qiaoer",
+   "year": "1956",
+   "min": 108,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "6d6841baef425ec248b5984884ec0b59%3A8Klf47lszpuxzxseAog7Ug%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/5b59371554124c81970bdf47ec1fae85.webp"
   },
   {
    "playTime": "2027-01-09 13:30:00",
@@ -453,8 +738,22 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b9c76af2fda0dea6e839ac8d38c1023c%3AOQkPuM8wJt8KwkuszgEoPQ%3D%3D",
+   "movieId": "6e7da065aaf7ff6b55b62f68179cffa6%3AS7IEB2u5NCXkdVEyvYRlLw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/0e02e35b42cf44778686f79767419a71.jpg"
+  },
+  {
+   "playTime": "2027-01-09 13:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "勒阿弗尔",
+   "en": "Le Havre",
+   "year": "2011",
+   "min": 93,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "e9b3b8866f944a191c57455d3bd46868%3Aos0o3Hyt6noJVu6XPTVf7g%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b7f25f1e9b244c35b324bc5dbfa812f0.png"
   },
   {
    "playTime": "2027-01-09 13:30:00",
@@ -467,8 +766,22 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "e3f7668cef8beb558a3f02916a033a27%3AZDi%2BvgAnIN0PRDBCnINrRw%3D%3D",
+   "movieId": "e6cf764d1d44006ffb44feed77052b5b%3AHuD%2FuMYYm%2BdI4Pb3RzCYlw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/76482202605071445397899.jpeg"
+  },
+  {
+   "playTime": "2027-01-09 15:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "咖啡公社",
+   "en": "Cafe Society",
+   "year": "2016",
+   "min": 92,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "134267e508d175f2a0e68c371ce29757%3ARQdqUFio2rzJo%2Flsozisdg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f42171bf8d75476891839e16740a7e54.png"
   },
   {
    "playTime": "2027-01-09 15:30:00",
@@ -482,7 +795,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "9cd04cb68ef3101b848ee3435f2c4fdb%3AO9zt7fz1g65nm%2FeDvy789w%3D%3D",
+   "movieId": "5ed16a01692c031bac339384cac314c2%3A8oRqds%2FlDVK6gAOdS9K10A%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
   },
   {
@@ -496,7 +809,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "80562e70e5c3d565ce496bcc0e29762a%3APzWLdl5edfB%2FXdoOj4RQrQ%3D%3D",
+   "movieId": "100727958eb4694394998b76afa779db%3AsUZRq%2BLpK%2Fz1gjMOWmY8Og%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/4981ef897c4743fc8ca3dc58220ae31e.jpg"
   },
   {
@@ -510,7 +823,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "bf2fd9d7ff8108363527a05cca9e4d4a%3Ac4kIA5VT%2FFTOfb7O62%2FaIA%3D%3D",
+   "movieId": "9d27e4aad87983598f8aef40c5eb7e69%3A8YpbecQii%2B4Nz4foReKOwg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/b519e202608071059375462.jpeg"
   },
   {
@@ -524,8 +837,22 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b0119843f2dfd451e674e81b211d1907%3AAM3KRO1EZ26M9ezNvilxUA%3D%3D",
+   "movieId": "fb5c5a2de418f4ca73e0d0eb1beb32c0%3ANzb4N9w6HTY%2BH3sM3czHZg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/258d5202605071503495536.jpeg"
+  },
+  {
+   "playTime": "2027-01-09 17:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "人人都说我爱你",
+   "en": "Everyone Says I Love You",
+   "year": "1996",
+   "min": 96,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "3339aeef392d67838013ccc365260220%3A8hbeyhogMxsSYrf3djG8nA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/395ae202508151930257127.jpeg"
   },
   {
    "playTime": "2027-01-09 18:20:00",
@@ -538,7 +865,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "886a75611d53736f5b8d17b34056a304%3AHy%2F%2BZ26xIPpQUpg%2BvK0EjA%3D%3D",
+   "movieId": "88d51db2a700b88db4df01061f23fbd7%3AV78QHubo9Q7zGF52CfWEpQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/fb370202605071519515964.jpeg"
   },
   {
@@ -552,7 +879,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "de40689070231ad48483686577430d45%3AzDOJixFctsTdo2m3yXe%2BVg%3D%3D",
+   "movieId": "73a8ec42d12c0e5d3847f2f216f8636c%3A19g%2B8u6lX%2FjIsTUvxpvo1g%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/8d117202608100931016075.jpeg"
   },
   {
@@ -567,7 +894,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "114e744c39b86bc010e4dacf475254fa%3AgFa7XwEsxw6ekVdDDGb5Bg%3D%3D",
+   "movieId": "c6a811b7ca9451cc25e06e243508d822%3A9B8INH2xW%2BcUG76GrCSoJQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/de29a202608111125566406.jpeg"
   },
   {
@@ -581,8 +908,37 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "e4cf9afb9111ba07a6f5b3f8bb2ad2b9%3ATsrEdg1En1aD11RfDNP9mQ%3D%3D",
+   "movieId": "ff21cd84ed0d2dd6910b78f1b492d9a0%3At%2FIVLLUXDMAWdNhsQ8GKdg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/cd559202608051436061832.jpeg"
+  },
+  {
+   "playTime": "2027-01-10 11:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "突袭",
+   "en": "The Raid",
+   "year": "2011",
+   "min": 101,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "ac2e9625f2e90ad5440185b10e33aa50%3AD8ZfbAmKdP168VDNp%2FHv6w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/5bc9d202612131524028514.jpeg"
+  },
+  {
+   "playTime": "2027-01-10 13:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "慈母曲",
+   "en": "Song of A Kind Mother",
+   "year": "1937",
+   "min": 117,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "778ad9b3f82c7d1b6872497be6ef384f%3AnxMMkpSybMCeJEN1rZ2CWA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/4b7414a0a3e64151bf8227496b84a686.jpg"
   },
   {
    "playTime": "2027-01-10 13:00:00",
@@ -595,7 +951,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "c5c4fa7dd09241762cd662522a69f998%3AnfCZchgZQU8g9Skahoyx7A%3D%3D",
+   "movieId": "abc9184c94862f05242e3c44d5b16a80%3AZNmAbz864904nqJ2184u9g%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/96ba820250815134525701.jpeg"
   },
   {
@@ -609,7 +965,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "fea53b6cddc9749792beaf1da19435c4%3A6U9gerVZwTK6wvRypXlsbA%3D%3D",
+   "movieId": "048e37ac2b457743c6db6227f7fec4b1%3AtSkwNe5HNwBUqmo%2By8iF0A%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/3042420261110163422722.jpeg"
   },
   {
@@ -624,8 +980,36 @@
     "DCP",
     "4K"
    ],
-   "movieId": "2eed4f06a321223c2a9cf5b28957006e%3A%2FwUbVStof0ZjB7OAiBlBlA%3D%3D",
+   "movieId": "3f3e5610977ce7edeca6761394a71145%3AHaux9i3k%2FxGqGyjdg0gG%2FA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/3d83f202608111047313712.jpeg"
+  },
+  {
+   "playTime": "2027-01-10 13:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "戴珍珠耳环的少女",
+   "en": "Girl with a Pearl Earring",
+   "year": "2003",
+   "min": 96,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "3dabd42941efeaf37f02c0c179ba80b2%3AFNVeE%2Fp8beVjJz4eUqe4jQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/06/01bf7202606120948431053.jpeg"
+  },
+  {
+   "playTime": "2027-01-10 15:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "赛末点",
+   "en": "Match Point",
+   "year": "2005",
+   "min": 124,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "7d517611d2b005d0ea58a33d37b7b0bc%3AaEZv1hGlRzO6%2FBuPZNb%2B2A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/58891202412252001209571.jpeg"
   },
   {
    "playTime": "2027-01-10 15:30:00",
@@ -638,7 +1022,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "10bc4e69d9fb9258de6bd45fc72c7915%3A5nTWIAFJlgDQ1n5rXwgDsQ%3D%3D",
+   "movieId": "6d5169f5ff9b9e1e4301cd88d3489d61%3AXFuut6s%2Fc3Yhb17HpaVNJA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/01/457b5202501141521089424.jpeg"
   },
   {
@@ -652,7 +1036,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "60f26862565c9c9bc4e76de0a6a027ba%3AiulNDbQRapFMyoa%2BaHAJtQ%3D%3D",
+   "movieId": "4d9e55ccb2b370c0f0328c37914fe0b2%3APiitWoONF7xD0M%2B8CNOBTw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b2ac3fddac8b49428360ebc22ce08a06.jpg"
   },
   {
@@ -666,8 +1050,22 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "efa59da14b5c60dba3c44e8f0eecd787%3AJVHdSGO3cX31MPR0656WfA%3D%3D",
+   "movieId": "c2627bae1f0a8256e105bfd442b7cd13%3ATuXTwHX5qx0RJPmGIT2qVQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b76af202612160932288463.jpeg"
+  },
+  {
+   "playTime": "2027-01-10 18:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "独家新闻",
+   "en": "Scoop",
+   "year": "2006",
+   "min": 95,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "2b58f027e26fb683aa65906e2d217802%3A2lY6bR8TK%2B8u53I7%2FFfgnw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/2dd1b202412252023523267.jpeg"
   },
   {
    "playTime": "2027-01-10 18:00:00",
@@ -680,7 +1078,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "ba440042a196e7a2ee6d4ca7c8f4c85e%3Acxm9S2yHhQ7LclvpeCb2yw%3D%3D",
+   "movieId": "1bc4f1347b5fc671ba0c1e4d75726b3f%3ABmNlPVpfiOcRrPYeww2GCA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/ac41820250815120419628.jpeg"
   },
   {
@@ -695,7 +1093,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "ae45e375b4a37e2739284bc4e1399349%3AHHBerSiHK1f0sqqMQNc%2F2A%3D%3D",
+   "movieId": "0891b38f66a58684a03943bcf6702b68%3AOz6e09xxnMRuSvQk00deLw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/cd507202611101546091054.jpeg"
   },
   {
@@ -710,8 +1108,79 @@
     "DCP",
     "4K"
    ],
-   "movieId": "324d8496196c2762cd027ec67c8121c0%3ACNhCURwuYGvz7SAeBkVmBQ%3D%3D",
+   "movieId": "03bf7b4ad4de5e3c17f608c896e16b0a%3AcWkYlyIlgwGLxDKH0rBPKA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/7a1362026081209330821.jpeg"
+  },
+  {
+   "playTime": "2027-01-12 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "方形",
+   "en": "The Square",
+   "year": "2017",
+   "min": 151,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "821cc508674f2d00be2fca06d5c3adf8%3A0b97%2F4KYLCKmMtOpN6xA%2Bw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/79649202508131646409188.jpeg"
+  },
+  {
+   "playTime": "2027-01-12 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "璀璨的灰烬",
+   "en": "Glorious Ashes",
+   "year": "2022",
+   "min": 117,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "a1dfc3f601c134c858a099e61c9cd31e%3A4oXxbxu1o8qADTqkZ3OXcQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b11b3202612092202219411.jpeg"
+  },
+  {
+   "playTime": "2027-01-13 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "莉莉·玛莲",
+   "en": "Lili Marleen",
+   "year": "1981",
+   "min": 117,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "0e82ab6c3aaaa046b8d84f7dd5ae16bd%3AW162ocUp8JBf3PXAfMEqTg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/d3229202604091553211338.jpeg"
+  },
+  {
+   "playTime": "2027-01-13 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "新旧时代",
+   "en": "New And Old Times",
+   "year": "1937",
+   "min": 92,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "e5c4b89be27fe80a72685e8310bd3f38%3A5bNwKZfei1tqDmB3ChtywQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/02/06e47202602041051099682.jpeg"
+  },
+  {
+   "playTime": "2027-01-13 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "《小铃铛》特别放映",
+   "en": "Little Bell",
+   "year": "1963-2026",
+   "min": 110,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "90f5ac60fd5a792e594ca19e6c232df0%3AGq6d5Dlck6Wk%2BaVjAAdEWQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b7402202612101606176390.jpeg"
   },
   {
    "playTime": "2027-01-13 19:00:00",
@@ -724,7 +1193,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "1abde2b544f1c7b37aa4459fe972d56c%3AxNV9MKuPjCa93mzskixO1Q%3D%3D",
+   "movieId": "0a9bbfede412c09ac1eaf19373d7a1b3%3A%2BbxWrLn3jxoJRxOXWV1BqQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/654bcccfde1345fba2dd063743785dd1.jpg"
   },
   {
@@ -738,8 +1207,51 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "5331af9b8e1f31ef23878e2017bbe375%3AsRPQncpcf8vijIEPpvnv3w%3D%3D",
+   "movieId": "8e82d2b0614f2016f1772e47fa6b561f%3AtJIqiEeGungrg66KPfwCaA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/4b7414a0a3e64151bf8227496b84a686.jpg"
+  },
+  {
+   "playTime": "2027-01-14 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "神女",
+   "en": "The Goddess",
+   "year": "1934",
+   "min": 83,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "ca83702e63d959020f36c93d308be381%3AsbGmkcRhgh7fjKAxJMS%2Bqw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/5b004202509241421103460.jpeg"
+  },
+  {
+   "playTime": "2027-01-14 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "天衣无戒：马丁·马吉拉",
+   "en": "Martin Margiela: In His Own Words",
+   "year": "2019",
+   "min": 90,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "1f9337e54db2ca79e6fed0fbc3e5e887%3AAtQ7%2BFPbA7rV%2FzqNZx9tww%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/f6f9a202412261538303584.jpeg"
+  },
+  {
+   "playTime": "2027-01-14 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "迎春阁之风波",
+   "en": "The Fate of Lee Khan",
+   "year": "1973",
+   "min": 105,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "b3071f3180d10945802f1ab4d55ab28b%3A%2B%2F78rMxnepc8Hm8iDivelQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/771a6202603031102112830.jpeg"
   },
   {
    "playTime": "2027-01-14 19:00:00",
@@ -753,7 +1265,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "ba75c27c2aaf625720fc356f4abe9bb1%3ARN5kC2MNYq5cwXGvuz01gA%3D%3D",
+   "movieId": "a4228655e0c62b70694ea60d6a5f4c8a%3AxJLSDvzbY%2F6ZLhZZXbyvcg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/03/7a722202503171634202597.jpeg"
   },
   {
@@ -767,8 +1279,50 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "7d7f3230d1388f2cc5fb4674203ad2e7%3AJ0mlxO2X2rTNtAzXEKZT8A%3D%3D",
+   "movieId": "158dc92eb2096b86fad30488ccd8ea3f%3Az6GXFqWRc6QgYu2lwPezWQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/759852025091116395235.jpeg"
+  },
+  {
+   "playTime": "2027-01-15 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "影迷",
+   "en": "Camera Buff",
+   "year": "1979",
+   "min": 113,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "ec7bf549fb6e922c1af3a4251acd1bc3%3A8%2FkmiZiRxlxp4%2BcAmuXMhg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/11/b9251202511041207584050.jpeg"
+  },
+  {
+   "playTime": "2027-01-15 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "勒阿弗尔",
+   "en": "Le Havre",
+   "year": "2011",
+   "min": 93,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "7a50d7200d8f4599b33df1d9d03295ef%3AksR7G4bs0hiKjK65LHZgkw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b7f25f1e9b244c35b324bc5dbfa812f0.png"
+  },
+  {
+   "playTime": "2027-01-15 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "四个春天",
+   "en": "Four Springs",
+   "year": "2017",
+   "min": 105,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "2004a64536b8a2c2c9929c17f0f0d546%3AtV75A4OmGA9M3BTfkkDrAw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c0b06765d9224fdd80474108b50fc3ac.jpg"
   },
   {
    "playTime": "2027-01-15 19:00:00",
@@ -781,7 +1335,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "5e876ff8c08b62feba3154de6790e457%3AHgd3f%2BYh9GKTbKWEyHZreQ%3D%3D",
+   "movieId": "cfaa12db405ea2656a67032a04835b49%3Af%2Biyf4rk0M5ZaHK63fH5tw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/349af202604021645071973.jpeg"
   },
   {
@@ -795,8 +1349,23 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b7b8d31f9f341d238ec7067656f2df2d%3A6M%2FImClpbL%2FnUnJ8S3rYYg%3D%3D",
+   "movieId": "339950e8b4c4e9f1a24812e000fda877%3AUeycbDAI1gpTRb51Y%2Bembg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/a5b94202509111643146959.jpeg"
+  },
+  {
+   "playTime": "2027-01-16 10:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "指环王三部曲：加长版马拉松展映",
+   "en": "Lord of the Rings Trilogy Extended Editon",
+   "year": "2001-2003",
+   "min": 685,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "78192c77fcc0b1446d26b12e22de59da%3AtSji95PibNcsP0QRRkptRA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/83637202612091549555754.jpeg"
   },
   {
    "playTime": "2027-01-16 10:30:00",
@@ -809,7 +1378,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "25f994819e0bef217099b518ec95405f%3AYaecQ0ptVUbin9cCDG%2FQ2A%3D%3D",
+   "movieId": "3bbca37fe37b8e0f84d7c0e0da013998%3AIGaIYuOhSTEvym1TaI1Eug%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/01/b88cb202501141054301638.jpeg"
   },
   {
@@ -824,8 +1393,36 @@
     "DCP",
     "4K"
    ],
-   "movieId": "63225b52fc97fe9a3d5c125439cea0bf%3A3100%2FK2aR%2FertgAkqeIJVA%3D%3D",
+   "movieId": "311af47f2399079a9aa23481d0e5e8f6%3A3jesJ8RV1BSxGQHE2oMRag%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/f61ee202608060958118506.jpeg"
+  },
+  {
+   "playTime": "2027-01-16 13:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "花为媒",
+   "en": "Rose as a Go-between",
+   "year": "1963",
+   "min": 112,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "079fcd656250de3ef2b7dd802e23d4dd%3A3ZP%2FZjvaBc3LLjKSNLhvBQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/cc0b2d36569544c5b4ee1f00ac2f0217.jpg"
+  },
+  {
+   "playTime": "2027-01-16 13:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "杰出公民",
+   "en": "The Distinguished Citizen",
+   "year": "2016",
+   "min": 113,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "1fcb355e3cb5a3663d8f06c47f681146%3AUH1YCqa17WsZKBvTBbSoNg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/84a24901390c4179a1069170cc6d65ec.webp"
   },
   {
    "playTime": "2027-01-16 13:30:00",
@@ -838,7 +1435,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "a1d5bec2ab677424536531917472fe7e%3AdwgJ8xSO4hs6kt7mP5W4uA%3D%3D",
+   "movieId": "ccbb3a900d1f5d120e4c6cfd19188e25%3AFrB0zNRkWkJhcJeJU%2Biy5w%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/67d2f9a4161b4a31b7e5123c5e37b003.jpg"
   },
   {
@@ -852,7 +1449,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "39d3337a8137c4f78f94922074b737d2%3AbW0%2FIUuKT5K383E7ebBKKw%3D%3D",
+   "movieId": "153376b06daaea8eac3dbb5151e9889e%3AABJGIvWvpSdumGENeVVsEA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/b6ba5202502121702435284.jpeg"
   },
   {
@@ -867,7 +1464,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "c48038049e41b3aaa62048c771110899%3AgM%2FW0dN%2FFaC3zY6QDZOgSA%3D%3D",
+   "movieId": "81bba0309fb30a47562b3f75dc588e8a%3Abs7X0CQDSE93KpnPSlqOhw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/b2dff202608071035197528.jpeg"
   },
   {
@@ -881,8 +1478,23 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d96ef4e6dbdb26002166b9dfaa17cfcd%3AKw5dkCIebVQWJMzf1IV1xw%3D%3D",
+   "movieId": "35ea39f8f2ec98f96cc4853eb42bc14d%3A7jpi0ki6j%2Bmwkb3Lh8ypqQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b76af202612160932288463.jpeg"
+  },
+  {
+   "playTime": "2027-01-16 15:50:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "着魔",
+   "en": "Possession",
+   "year": "1981",
+   "min": 124,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "36f22d122db635b261ff3c762db97ca2%3A%2B588KzIyF0R0OkxQNu7Uag%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/e0bb20a4-6e37-42db-b700-9de80f18fffd.jpeg"
   },
   {
    "playTime": "2027-01-16 17:30:00",
@@ -896,7 +1508,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "3f772ff94ceb43df4c76d7c64508e834%3A%2FPpeBRN70k6xOUwf3V2%2Bmg%3D%3D",
+   "movieId": "9839f157ea2d111f92ad57d4b32383db%3AhOHTtrNrbrBteqTM%2B0gZbQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/2024/09/e0bb20a4-6e37-42db-b700-9de80f18fffd.jpeg"
   },
   {
@@ -911,8 +1523,23 @@
     "DCP",
     "4K"
    ],
-   "movieId": "5b3b4ccf07021332feff7f3d89bde833%3AKvEQVRfQW4VKzHSWHEBYig%3D%3D",
+   "movieId": "f8a0604c4d8954a8998a37929a41dc37%3ALHwp2cmcFsmSWeo2xSijIA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/fc3c4aba5b2c453090d4a7fb15f053c9.webp"
+  },
+  {
+   "playTime": "2027-01-16 18:20:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "内陆帝国",
+   "en": "Inland Empire",
+   "year": "2006",
+   "min": 180,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "e9daf2e58d36047eed69c0b803e98d42%3A2GW7wP0MQZn6Q%2FAQNmHTHg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/f71b8202603061402057660.jpeg"
   },
   {
    "playTime": "2027-01-17 10:30:00",
@@ -925,8 +1552,22 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "1dd6729bfdac9cd2d4cadb6c17e01e7f%3AsF4%2BYmu6Gh%2F4WdwlRtGB0A%3D%3D",
+   "movieId": "87810c7ba77a75490d2152a580f9492a%3AhAAwV4K5BPw0d6DOl7CrGQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/98fff0ccf0904457a5492ce72a6bfba6.jpg"
+  },
+  {
+   "playTime": "2027-01-17 11:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "时空恋旅人",
+   "en": "About Time",
+   "year": "2013",
+   "min": 123,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "3a656cba05314fdbbd5ccc9c87c38486%3AeIXjYO49pmtC0mCePDDL%2Bg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/67b7920261104094347260.jpeg"
   },
   {
    "playTime": "2027-01-17 13:00:00",
@@ -939,7 +1580,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "8ef7445463c14e82d7290e35fef08776%3Awa0sFmpojBn7E87CGw8O3Q%3D%3D",
+   "movieId": "a5e725516414134539a15af483f6203a%3AO09lMDCVVyX1k3UVYPk17g%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/4d4ec202612171538426885.jpeg"
   },
   {
@@ -953,8 +1594,51 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "794cfe436212847c4145e7e498800107%3Asar05RPn2mkDerwG%2F2Y7ZQ%3D%3D",
+   "movieId": "af0b35a7977924947f008c20fb4a9b33%3AcUhOn33ZpRGYIf4SLfZvMg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/5be8bfb7e765451ca5796331113f582f.jpg"
+  },
+  {
+   "playTime": "2027-01-17 13:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "绿光",
+   "en": "The Green Ray",
+   "year": "1986",
+   "min": 98,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "74c11c0807b608a8484c3b0b583d080b%3AE6OHQJD36RrSsizP1SdviA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/27979f13e2394a949924d8657e778140.jpg"
+  },
+  {
+   "playTime": "2027-01-17 13:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "人海遗珠",
+   "en": "The Lost Pearl",
+   "year": "1937",
+   "min": 125,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "35d84605d233a995c1a990fb4cae9a14%3ALS%2Fhy8PthxX0k0lvjY53Dw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/78509202612161100197382.jpeg"
+  },
+  {
+   "playTime": "2027-01-17 13:40:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "土拨鼠之日",
+   "en": "Groundhog Day",
+   "year": "1993",
+   "min": 101,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "838b18c943c60f03a9155b369307fc78%3AZ1Kar79o4orxRixWBq%2BfLA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/8c033bfa-3e3b-42c6-b437-308a522a20f9.jpeg"
   },
   {
    "playTime": "2027-01-17 15:00:00",
@@ -968,7 +1652,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "2b597a8d6645dff3c57df3ed76982f7c%3AYzYJvUQSkPacSKkCT2uTbg%3D%3D",
+   "movieId": "9afbefc027787d9354ee413fe178b027%3A3TvSkKYojbePZfE%2FPp8qjQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
   },
   {
@@ -982,7 +1666,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "fe8fb1d5c4a9a4d5f2cb929117e79a3d%3A6LtPocPXprBhKg%2FmN%2B64tA%3D%3D",
+   "movieId": "6bd5c8623117b59a438d2246ecf5f643%3A7jrc0KNflZHPhyMGHt%2FHEA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/6687c202611102109294754.jpeg"
   },
   {
@@ -996,8 +1680,50 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "52b4c103928933714bbb517f8fc6bc5f%3AEHe49gFhh6b4Tv%2FOU1l7Sw%3D%3D",
+   "movieId": "9d26766413ca74a0cbe10baa4d468c06%3ALw5%2B%2BakO4UXh5mlI7WpnXA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/5ff05454e5894f5f977898608fc11e42.webp"
+  },
+  {
+   "playTime": "2027-01-17 15:40:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "女友的男友",
+   "en": "My Girlfriends Boyfriend",
+   "year": "1987",
+   "min": 103,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "455a84975b069877754c33c266377974%3Ao8Cf0dQYPnbDCI1cFPTOZQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f77ccf45ba1c41e4bed1bafe67302b87.jpg"
+  },
+  {
+   "playTime": "2027-01-17 16:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "世界的主人",
+   "en": "The World of Love",
+   "year": "2025",
+   "min": 119,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "7ad0106414eb28bfededc2ee62a0a79e%3AMSUn4TiChXPtyCO%2BFHrTFg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/6687c202611102109294754.jpeg"
+  },
+  {
+   "playTime": "2027-01-17 17:50:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "双姝奇缘",
+   "en": "Four Adventures of Reinette and Mirabelle",
+   "year": "1987",
+   "min": 99,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "095c2fa783103b126a406008983af68c%3AIu64ijOqb0rWSrPvHcd2rg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/e444ca7798784f7b86ed7231b434529f.jpg"
   },
   {
    "playTime": "2027-01-17 18:00:00",
@@ -1011,7 +1737,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "7cf0e254cc12d251285cb01dce28e14b%3A2q5VQvNFw%2BbUkpQx99kREg%3D%3D",
+   "movieId": "643383a2bcb064a30cdcbe5f1af618a4%3AdzACHLvSKnEn8wBifHhQ3w%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f54cc0e296d144d085a3c0efc86d6fd3.png"
   },
   {
@@ -1025,8 +1751,93 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "120eadb031fb056c75c0c2a2e3fd93fa%3A%2B05fb6qQBcbzr1%2BZu9qNwA%3D%3D",
+   "movieId": "6a79bd44292736fcf65e4e14a3e05186%3AHL5wBBZICpHfpSrGnCAcYw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f035250e3ed54362ba6324ec597c1f93.jpg"
+  },
+  {
+   "playTime": "2027-01-17 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "《敲堡垒的门》特别放映",
+   "en": "Knocking on the Door of a Fortress",
+   "year": "2024",
+   "min": 32,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "78a447c60494bba75660e6f6be17b6af%3ADi8vpi5vhKjkx8pAp5iGhQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/dc632202612131138599008.jpeg"
+  },
+  {
+   "playTime": "2027-01-19 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "戴珍珠耳环的少女",
+   "en": "Girl with a Pearl Earring",
+   "year": "2003",
+   "min": 96,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "20e8d354914bf60eb2818b8442d90089%3ATstY2kt90NpGBPU7p4DJSA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/06/01bf7202606120948431053.jpeg"
+  },
+  {
+   "playTime": "2027-01-19 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "寂静的朋友",
+   "en": "Silent Friend",
+   "year": "2025",
+   "min": 147,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "51c69822edfab97657cf9dd8584dc6bc%3AYzfH%2BmJOptrzzYTjZTCOEA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/598b6202604211516397655.jpeg"
+  },
+  {
+   "playTime": "2027-01-20 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "赛末点",
+   "en": "Match Point",
+   "year": "2005",
+   "min": 124,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "2ed34c263d1125a30a63c23cb794e4e4%3A67C87QUryQ%2FjWVq1PrXS4A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/58891202412252001209571.jpeg"
+  },
+  {
+   "playTime": "2027-01-20 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "返魂香",
+   "en": "Die For loving",
+   "year": "1941",
+   "min": 98,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "2e4e6feb4852359724cd19d1412f87b3%3A5wYSWPMe0PBZTmIwmcGafw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/0559c202502121724511280.jpeg"
+  },
+  {
+   "playTime": "2027-01-20 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "《霹雳贝贝》特别放映",
+   "en": "Wonder Boy",
+   "year": "1988-2026",
+   "min": 113,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "c874a16574009e3b042a87665c8f5157%3AocxxHluAkofh0pWmEEpzmw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/7e9fc202612111633476848.jpeg"
   },
   {
    "playTime": "2027-01-20 19:00:00",
@@ -1039,7 +1850,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d0be245f0408ae015d8ccc79d9763703%3AwfAA7i8s3ek4j329ZGIt%2Fw%3D%3D",
+   "movieId": "9669a35d5da8d62efaa2d7f5e87a0912%3Atagatscvrq%2BPyEKTsD34fg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/02/06e47202602041051099682.jpeg"
   },
   {
@@ -1053,8 +1864,52 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "c3deba9e118a8691a213a9b7b734c494%3As3Ku%2BmTZFUsEdcZ0bCFSdQ%3D%3D",
+   "movieId": "c81ede5a466d30ff2f863c7a80650f66%3ARTaDS7uZ8JVoK1oIh0uMdA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/bfe9e7149c1b4056be486a261e91e710.jpg"
+  },
+  {
+   "playTime": "2027-01-21 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "独家新闻",
+   "en": "Scoop",
+   "year": "2006",
+   "min": 95,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "be814d9e0d144fcf652663c0fb21929b%3AKL9IVeX40u7E5XbejoV8xQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/2dd1b202412252023523267.jpeg"
+  },
+  {
+   "playTime": "2027-01-21 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "着魔",
+   "en": "Possession",
+   "year": "1981",
+   "min": 124,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "7c0f9d05bd5109a2c378cf4f4cef4249%3Ajx8nFB0IZn57gtStKvAjUQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/e0bb20a4-6e37-42db-b700-9de80f18fffd.jpeg"
+  },
+  {
+   "playTime": "2027-01-21 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "穆赫兰道",
+   "en": "Mulholland Drive",
+   "year": "2001",
+   "min": 147,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "a50af9853d82d018fe3cf84696d293ee%3AoL17CCWn9tv7rC4ZIR5RUw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/ec19f2420ecd4edbabba899517cbdbd0.jpg"
   },
   {
    "playTime": "2027-01-21 19:00:00",
@@ -1067,7 +1922,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "2bb815a180acac4c8676d342bef66fb5%3A5CRPI407VGLE54l3OOnghw%3D%3D",
+   "movieId": "20d57c6ecdb2f209cc5fe370f981216d%3AhUMZL8yL%2BdD%2FAiCTDAMOaw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/2024/07/95b295d4873b4ed3b573b5d5a10be3b8.jpg"
   },
   {
@@ -1082,8 +1937,52 @@
     "DCP",
     "4K"
    ],
-   "movieId": "87ff0fa596900ebec5e63290275b26a4%3AGx2ZcifUYt5kveE%2BA%2BLInA%3D%3D",
+   "movieId": "c241d2026cfbddd1c008e90258515d18%3AP6y4qLIJJyIhpiq6gKoFyg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/5b004202509241421103460.jpeg"
+  },
+  {
+   "playTime": "2027-01-22 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "人人都说我爱你",
+   "en": "Everyone Says I Love You",
+   "year": "1996",
+   "min": 96,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "af5143e8d5267224944479ec04a4592d%3AoD7eYNIRTJ%2F9QWOl8nCciw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/395ae202508151930257127.jpeg"
+  },
+  {
+   "playTime": "2027-01-22 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "神女",
+   "en": "The Goddess",
+   "year": "1934",
+   "min": 83,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "750e1c1b24ee6a8c254a75b0941cfd38%3A0EGW4ue%2Bmei5ORs42GVzwg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/5b004202509241421103460.jpeg"
+  },
+  {
+   "playTime": "2027-01-22 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "巨人",
+   "en": "Giant",
+   "year": "2026",
+   "min": 141,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "e6c3dec54704bd20a353ac963a20929a%3Aa6fBDd8NH5H7PfxSYYR8dA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
   },
   {
    "playTime": "2027-01-22 19:00:00",
@@ -1097,7 +1996,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "3f523030bcaff1ae6f65dd72b514ebd2%3AhE3QxJ6iC2BNVzh6kIgu%2Bg%3D%3D",
+   "movieId": "7c46a1d38bd0a92fcfbac65371601eb4%3AiAuDysHy1UYSeMQjZWTD3g%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/2024/07/86d07b9ecbf244c5822a4f0cde846572.jpg"
   },
   {
@@ -1111,7 +2010,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "9df51f1d73d87347c0d4987028de4e70%3ARuQF0AjI%2FfXH6PxnkS5SHQ%3D%3D",
+   "movieId": "0b01fe4b76cd3a4de74ee073caf11f4d%3AzBIXl1yurRIvuMIUpfFZ7Q%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/349af202604021645071973.jpeg"
   },
   {
@@ -1125,8 +2024,51 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "fa48c775c8e428d0ad41bf4c102e4d4b%3A6%2Fbdh%2B76fH2D%2Fegm5bx8pg%3D%3D",
+   "movieId": "3a26be0ee810a64f6773ee8b19bea12f%3At2GWwQCaJJfBXOFYca70eQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/35422e39a19849709dbc639db2023ed6.jpg"
+  },
+  {
+   "playTime": "2027-01-23 11:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "无处安放我的双眼",
+   "en": "Nowhere to Lay My Eyes",
+   "year": "2026",
+   "min": 72,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "349319f6bc464c12d5f1f2603fa63fc1%3A4%2FHZ2ajW%2B4GGDEFIafQfdw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/4ecb2202612101314431501.jpeg"
+  },
+  {
+   "playTime": "2027-01-23 13:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "第三类接触 导演剪辑版",
+   "en": "Close Encounters of the Third Kind Director's cut",
+   "year": "1977",
+   "min": 135,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "d8d09ad968cb8e6cc9eaac8a602bc20b%3AZV2PO3Gt1NHElWlA8BHuRg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/9e9ad20260828115155980.jpeg"
+  },
+  {
+   "playTime": "2027-01-23 13:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "春节大联欢",
+   "en": "The Spring Festival Gala",
+   "year": "1956",
+   "min": 84,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "1cc1ad7cca2fb534885d817e16f528da%3AHfm%2BZsiYzpOHp9mw2N43%2Bg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c43ff56625534c48ac0278de01fd0a9a.webp"
   },
   {
    "playTime": "2027-01-23 13:00:00",
@@ -1140,7 +2082,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "9d2e9c3c41f471beefc46349ec336a4c%3APomhysKs7AVdsk66%2BxaZLA%3D%3D",
+   "movieId": "eadec2a47ce87a7ee14a0524e6857432%3A2xocxs1rGZMS1Fo204hkrQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/54a5d202605111628506945.jpeg"
   },
   {
@@ -1154,8 +2096,37 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "7b52f6dd7221c1e80768961a9e70645f%3A9DEA6toVt%2FvUsyd20Q708A%3D%3D",
+   "movieId": "c667be0f6b42325e785e00a1c992c0a0%3A6LQ13juHI6tvP8%2BOa2pXyA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/22f91202610211546343251.jpeg"
+  },
+  {
+   "playTime": "2027-01-23 13:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "咖啡公社",
+   "en": "Cafe Society",
+   "year": "2016",
+   "min": 92,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "027f8203cfe9fa892a44bb64bd329df5%3A4i3YeLaZdNkICa7EeKEkHQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f42171bf8d75476891839e16740a7e54.png"
+  },
+  {
+   "playTime": "2027-01-23 15:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "中央车站",
+   "en": "Central Station",
+   "year": "1998",
+   "min": 110,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "4c51425083eba4a600b9fc712f4416d1%3A3YQYM6ZYLDadWe3hgLeGGg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/21354aa677c344e7826178269fcefd34.jpg"
   },
   {
    "playTime": "2027-01-23 15:30:00",
@@ -1169,7 +2140,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "fb41f2adeef537284a396b751c248795%3ACl%2F7QmrWNrLI8xn2coIlRQ%3D%3D",
+   "movieId": "78b057efd40a7b8f9035d762cf148879%3Aj13jsJTXBGMZ7IB29Ht%2B5A%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
   },
   {
@@ -1184,7 +2155,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "9321585893e483b9c742891c24428841%3Ad8e2VCz3Y5zTc1bq0uPK5A%3D%3D",
+   "movieId": "b7ab8e478eb32a57ab0fe7d233c64ab0%3ANykVQNj39gugCzi%2BfYM9bQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/44bbc202507030951232530.jpeg"
   },
   {
@@ -1198,8 +2169,37 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "4da5471a03632f152910f6c0588994e4%3AIHyXl0A7f%2BqDT%2F2VDltNPQ%3D%3D",
+   "movieId": "0b27693c2e324c61d64f44b7d6023775%3AkTcyAB0tYorAmCD%2FY1HTdg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/6fbde202611172111087971.jpeg"
+  },
+  {
+   "playTime": "2027-01-23 16:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "E.T.外星人",
+   "en": "E.T. the Extra-Terrestrial",
+   "year": "1982",
+   "min": 114,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "c16c19aeaf30f7e0f0044831ec312b7e%3ApOJZ8zft93dlZkdWffnE1A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/c769f202608281543076821.jpeg"
+  },
+  {
+   "playTime": "2027-01-23 17:50:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "摩托日记",
+   "en": "The Motorcycle Diaries",
+   "year": "2004",
+   "min": 126,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "9d4da6085e7ad12a41f57844225a320e%3AGcIs59M5gkdmBClv5xpk5g%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c123bb32b2f14b1a888ffd96c9f51e99.jpg"
   },
   {
    "playTime": "2027-01-23 18:30:00",
@@ -1212,8 +2212,22 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b37141d45be33ae1850ffa3f790f5d02%3ALcNl7Yl7X24x3%2BCEnG2D0g%3D%3D",
+   "movieId": "ee4044e98f179b0e6bd149ca651f0139%3A8oP4bN4BvwleuS6hmzR3NQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/6687c202611102109294754.jpeg"
+  },
+  {
+   "playTime": "2027-01-23 18:40:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "人工智能",
+   "en": "A.I. Artificial Intelligence",
+   "year": "2001",
+   "min": 146,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "120e3abcd8d644b4def173cb0609c71f%3Aup%2BFkmaszDXBoFBBUw6Q2Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/09/5f860202609041421054073.jpeg"
   },
   {
    "playTime": "2027-01-23 18:40:00",
@@ -1227,7 +2241,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "49ba0f330e43f12014e1763dcc65b4c4%3AYAhgSJEz0V3cyLbCNnS2fw%3D%3D",
+   "movieId": "a431206be4f72ef57b4d53ac8caa50d4%3ASP6lN1dxUGd2VxC4QwjslA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/6c1a5202507031021012776.jpeg"
   },
   {
@@ -1241,8 +2255,38 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "63a50a7b85b8a8a302535de5cf7c4d7d%3AXfZZ%2BgkbGNzIOjrGxsYwrw%3D%3D",
+   "movieId": "16417b31c133042a129c68480b07af4a%3AKsqit%2BRwxXlYnVR0E5tp0g%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/78509202612161100197382.jpeg"
+  },
+  {
+   "playTime": "2027-01-24 11:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "僵尸新娘",
+   "en": "Corpse Bride",
+   "year": "2005",
+   "min": 77,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "72ed9f7d42996ab9cae222df03bc1dc0%3AiM9WanCn1h%2Fg96aNeO9eeA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/07/c443c202607201613296476.jpeg"
+  },
+  {
+   "playTime": "2027-01-24 13:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "猫鼠游戏",
+   "en": "Catch Me If You Can",
+   "year": "2002",
+   "min": 141,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "260c15d017abfea4410c927b1d265006%3AEe9kkURuGh0GtHyaoX4NYQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/09/e44e2202609101557251203.jpeg"
   },
   {
    "playTime": "2027-01-24 13:00:00",
@@ -1256,7 +2300,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "eadb10a87905daed415f6364e16a3f05%3Af2PvhLhVe8INGJL19ybELg%3D%3D",
+   "movieId": "b0c16b860a033770cc50afa705f0a18a%3A05f2T%2FoOpkiwdriCzsIaFw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/0c0ff202605081641339600.jpeg"
   },
   {
@@ -1270,8 +2314,37 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "631f71f976a647c5688365c6fb15ad6b%3AiNThtt4%2BtJlV3tTRxKMXyQ%3D%3D",
+   "movieId": "4387284b2db6f62172cc4d78e9713155%3AI3Z3%2Bv2RvPTi6RWvHGFAYQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/953ff202610211504278856.jpeg"
+  },
+  {
+   "playTime": "2027-01-24 13:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "看得见风景的房间",
+   "en": "A Room with a View",
+   "year": "1985",
+   "min": 117,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "985ea257591947596d1468ae4fd5df50%3ArlGmuKLLpOd8PFERfUOHow%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/07/60afc202607061414514061.jpeg"
+  },
+  {
+   "playTime": "2027-01-24 13:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "清宫秘史",
+   "en": "Sorrows of the Forbidden City",
+   "year": "1948",
+   "min": 95,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "2b27f4ca43bda49bb31ba72ee2b208d1%3AGvh4Hw5hVR0QJGDg57%2FOZA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/a4ce3709b9c94123960033797fef41a8.jpg"
   },
   {
    "playTime": "2027-01-24 15:20:00",
@@ -1285,7 +2358,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "d95512e38792bc700df4d00f6b17166e%3Alebhncu11q%2BylunWii3oYg%3D%3D",
+   "movieId": "eff8ba64bc631d89ed8191a6f131fac9%3AHOjc8SwXNm70FJ60bmB6og%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/ec19f2420ecd4edbabba899517cbdbd0.jpg"
   },
   {
@@ -1299,7 +2372,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "0d451915976173cde46844f9dadd0238%3A56WydDzmHMpCfc2Kje%2FywQ%3D%3D",
+   "movieId": "cec0fa17fee5fd146c96091dbaa006aa%3As1LnvRg1JwQpDArNE0Jb7Q%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b76af202612160932288463.jpeg"
   },
   {
@@ -1314,8 +2387,36 @@
     "DCP",
     "4K"
    ],
-   "movieId": "c999c03473451ff97405d14d11ee3ab4%3ARIYnaUYAwlFDVnXGBAbNYw%3D%3D",
+   "movieId": "5e8a05b288d349043e2cc46748291cf1%3AUPe6IZvFWNyTQqxzk8mHaA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/50f37202610221535299881.jpeg"
+  },
+  {
+   "playTime": "2027-01-24 16:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "霍华德庄园",
+   "en": "Howards End",
+   "year": "1992",
+   "min": 142,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "acbabb6c2492fab1b3b2cd0ac2ffb6b5%3AQPjgD9OvZZPDF2X0A%2BBQPQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f79fb3930d534b06b0908a6b1bcdc0b4.png"
+  },
+  {
+   "playTime": "2027-01-24 16:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "头号玩家",
+   "en": "Ready Player One",
+   "year": "2018",
+   "min": 140,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "c929b6c3b2b32764112d20c67c4dff3a%3ADV1Elut4FDQU2zjDgOs3qg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/09/68917202609101643055747.jpeg"
   },
   {
    "playTime": "2027-01-24 18:15:00",
@@ -1328,7 +2429,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "a2b605273f9f14b588ba72d3592ba65f%3AL4iM3DED4IRYA7yYOG8UWQ%3D%3D",
+   "movieId": "06ca357034086afbe3ba6749dca86c94%3Ax%2FVTRYUhZHE6VFQVFRs9yQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/10/91da9202510141329251544.jpeg"
   },
   {
@@ -1343,8 +2444,93 @@
     "DCP",
     "4K"
    ],
-   "movieId": "658d40763d533010b7295158364ef731%3A9FLeZ5O%2BY3khcc256T8YeA%3D%3D",
+   "movieId": "d620a67fd9b98bc4434ae6b0dffbac95%3AOTE3NLOELCLWysn%2FSafyUA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/f71b8202603061402057660.jpeg"
+  },
+  {
+   "playTime": "2027-01-24 18:50:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "逃走的女人",
+   "en": "The Woman Who Ran",
+   "year": "2020",
+   "min": 77,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "5bf95c37b13ba447c3ee12d1d26e8e48%3A4NKy0BC%2FOAmKXd%2B05atPnQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/dc017fb0f5454850bfdac6c58660315f.jpg"
+  },
+  {
+   "playTime": "2027-01-26 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "杰出公民",
+   "en": "The Distinguished Citizen",
+   "year": "2016",
+   "min": 113,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "7c16bd1c900b366814fcc304aeb4fe58%3A9mTM5VjyEDzfp8Ljpkh97Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/84a24901390c4179a1069170cc6d65ec.webp"
+  },
+  {
+   "playTime": "2027-01-26 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "毕业生",
+   "en": "The Graduate",
+   "year": "1967",
+   "min": 106,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "0995ebf3c9ca00a276e3874e2e533f3c%3AUtHZ8KGc4%2BHm%2BLQ%2FRPE3MA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/11/8dace202511041629427365.jpeg"
+  },
+  {
+   "playTime": "2027-01-27 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "蜂巢幽灵",
+   "en": "The Spirit of the Beehive",
+   "year": "1973",
+   "min": 99,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "4547bdb9bdfef4640f20d9529446b5cc%3AHHg5YuzoxpgGh8gbKVP7zg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/e344920241203145551227.jpeg"
+  },
+  {
+   "playTime": "2027-01-27 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "一年之计",
+   "en": "Year In, Year Out",
+   "year": "1955",
+   "min": 103,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "797a5153f47d230c1b16a1c09a012bb2%3AMbUEHyno0tevEWonWJLuyg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/1b9db8affd884722983ce5287c2a4cb2.jpg"
+  },
+  {
+   "playTime": "2027-01-27 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "《魔表》特别放映",
+   "en": "Magic Watch",
+   "year": "1990-2026",
+   "min": 111,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "3f610a5809dbdb41e0c2edc903fa538a%3A5i4Dq7sP2fCIYJ%2By%2BKlNRg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/79744202612130807388242.jpeg"
   },
   {
    "playTime": "2027-01-27 19:00:00",
@@ -1357,7 +2543,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "f8932c871ef5293942f79ab92a1386ef%3A%2F1RpmOOrdnOVG7ep1ksavg%3D%3D",
+   "movieId": "bf8b42bb84d2a376d09630e726fa5559%3AZxErFJ9Zbx%2B3DZdeyEmfTA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/0559c202502121724511280.jpeg"
   },
   {
@@ -1371,8 +2557,53 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d7c3065dd3665adac54fcfd756b678b4%3A7%2BbV%2BJ%2FKbWz62rvKfFNXqA%3D%3D",
+   "movieId": "fffa51d64d1f48e3ecd49cb2e40f56b1%3A8sagBFgyQnU5mK0c4XqEBA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/76482202605071445397899.jpeg"
+  },
+  {
+   "playTime": "2027-01-28 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "南方",
+   "en": "The South",
+   "year": "1983",
+   "min": 95,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "70e277cc2e61575a12faa0744c16ca7a%3AKbBBJmDlvfqsuOlOg%2FNsvQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/c97c3202412031429163358.jpeg"
+  },
+  {
+   "playTime": "2027-01-28 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "莉莉·玛莲",
+   "en": "Lili Marleen",
+   "year": "1981",
+   "min": 117,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "efa266cc5529e8f1ae057fdf9cb06b49%3AECdvahT5ZNaht%2B%2B4xFUVCg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/d3229202604091553211338.jpeg"
+  },
+  {
+   "playTime": "2027-01-28 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "着魔",
+   "en": "Possession",
+   "year": "1981",
+   "min": 124,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "f7336fddd3d90a9e487440368209177f%3AeTOPE%2F3ZYyK2yHvRvL9A8Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/e0bb20a4-6e37-42db-b700-9de80f18fffd.jpeg"
   },
   {
    "playTime": "2027-01-28 19:00:00",
@@ -1385,7 +2616,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "c5c2b55ce18872682ff716a5500f9a44%3AtzBuaOMaYoRm21gGMzffOw%3D%3D",
+   "movieId": "d4d1cb5d5d13f16f14b5cac1d8e05beb%3ADopdc0JdbLYWq7SFkqq4BQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/96ba820250815134525701.jpeg"
   },
   {
@@ -1399,8 +2630,51 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "4d381dd3016b3425409fe2ad436fa70e%3AOjtn7DxddTJA2wm0TpP4FQ%3D%3D",
+   "movieId": "89cec7c5ef902fb9309b203569c3a598%3APLX0M4L3qNTH%2B%2BpHj0c23w%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/258d5202605071503495536.jpeg"
+  },
+  {
+   "playTime": "2027-01-29 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "闭上眼睛",
+   "en": "Close Your Eyes",
+   "year": "2023",
+   "min": 169,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "590e20a46d81779230d4f32bd81d3643%3AA1grAmoNZxkDsprGbFIkJQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/85199202412091016397388.jpeg"
+  },
+  {
+   "playTime": "2027-01-29 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "年轻气盛",
+   "en": "Youth",
+   "year": "2015",
+   "min": 119,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "c8735655beffc3a7a3890e7e17be1db5%3AKMqiLzOlAK9WQnAgzjAqFQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/07/86d07b9ecbf244c5822a4f0cde846572.jpg"
+  },
+  {
+   "playTime": "2027-01-29 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "恨世者",
+   "en": "National Theatre Live: The Misanthrope",
+   "year": "2026",
+   "min": 103,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "d881af539a80c51095cc46ea6932af2c%3AacPD8RgWpwGxCzhnTaBGXw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b76af202612160932288463.jpeg"
   },
   {
    "playTime": "2027-01-29 19:00:00",
@@ -1413,7 +2687,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "2b0e0e5a3c0d7b0d80d4d738b6b7ba59%3A1TPDydK8pW7RlAm1bhe6gQ%3D%3D",
+   "movieId": "6dd3453b4666afb6ffb454f714c736d4%3AD6%2FEZAHMoSk94VWeCByKpQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2025/01/457b5202501141521089424.jpeg"
   },
   {
@@ -1427,8 +2701,23 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "bab62fe61ad5ae8b7e1b30c562ccaac5%3Aepx4G%2B5NTrpZX6Yv60IEgw%3D%3D",
+   "movieId": "227b3992c9b34a07067b1394103d2480%3As%2BWrJS8gaUJoocgZFKII4Q%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/fb370202605071519515964.jpeg"
+  },
+  {
+   "playTime": "2027-01-30 10:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "指环王1：护戒使者 加长版",
+   "en": "The Lord of the Rings: The Fellowship of the Ring (Extended Edition)",
+   "year": "2001",
+   "min": 208,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "44e979342fccce5c21fd6d1d23e86dae%3ABilWGy2nAjHMs3oh%2FRd7NQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/da531202612091509438976.jpeg"
   },
   {
    "playTime": "2027-01-30 10:30:00",
@@ -1441,7 +2730,7 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b6534bd29905637d86267628ccbafdd8%3AW%2F4njyZQ4891YW9Mrzn8OA%3D%3D",
+   "movieId": "d389d3e03e85ae04ec5d9f847fdbcbb2%3AbRKZsvfKFw58MeUNysVqNw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c43ff56625534c48ac0278de01fd0a9a.webp"
   },
   {
@@ -1456,8 +2745,36 @@
     "DCP",
     "4K"
    ],
-   "movieId": "40166d56015ceadf69ac22d1562f5b8b%3AIHwxNORIbYBYzVO31Y2zcg%3D%3D",
+   "movieId": "5080564cf30eab95a71ce0bf473bbc25%3AwERpbrQUE29c0Q6A9yQNbQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/d963a20261013210931816.jpeg"
+  },
+  {
+   "playTime": "2027-01-30 13:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "刘巧儿",
+   "en": "Liu Qiaoer",
+   "year": "1956",
+   "min": 108,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "50c453a22902d021e57d81b656456b39%3Akfiw7zKV%2F7dyPKfx%2BQrM5w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/5b59371554124c81970bdf47ec1fae85.webp"
+  },
+  {
+   "playTime": "2027-01-30 13:30:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "小妈妈",
+   "en": "Little Mom",
+   "year": "2021",
+   "min": 72,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "68f8d8faf1784eae38720e6a5abc8613%3A1GdsetiVGHP6Jj8107GJIQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/2763ff92c41b40738f22112a2c308826.png"
   },
   {
    "playTime": "2027-01-30 13:30:00",
@@ -1470,8 +2787,23 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d3927320f709d3cf24dbd0ea6d6c138c%3AY28fnwqOnNiXo4l2UIBO%2Bg%3D%3D",
+   "movieId": "7d86ef4c52355c8bbc03359a390f87b0%3AO2uXUclMwmAWAF%2BONoLptQ%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b2f935a246cb419b947191f996fe63ea.jpg"
+  },
+  {
+   "playTime": "2027-01-30 14:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "指环王2：双塔奇兵 加长版",
+   "en": "The Lord of the Rings: The Two Towers (Extended Edition)",
+   "year": "2002",
+   "min": 224,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "1a06062197c71581845a2e473ee98078%3AEHZ0%2BwQQ%2BmpsJmt4CP4f1A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/2001d202612091510291611.jpeg"
   },
   {
    "playTime": "2027-01-30 14:00:00",
@@ -1484,8 +2816,37 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "e786a2128b36fc5157fd33529d0e094c%3AYJ2AC8zGvlFChBSMLzU5ag%3D%3D",
+   "movieId": "5a9d946b872472a2d4ea23527a567103%3Aqv6INoDutsLv7UbmfZFRKg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/a4ce3709b9c94123960033797fef41a8.jpg"
+  },
+  {
+   "playTime": "2027-01-30 15:10:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "穆赫兰道",
+   "en": "Mulholland Drive",
+   "year": "2001",
+   "min": 147,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "1823e36f31b683fe89c31a3d06c3556a%3AWM5ZJi881hYllnNP3BPqzw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/ec19f2420ecd4edbabba899517cbdbd0.jpg"
+  },
+  {
+   "playTime": "2027-01-30 15:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "苍山",
+   "en": "Like Winds, Like Weeds",
+   "year": "2025",
+   "min": 109,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "99e7879c0ffb87054dc949e71167bdae%3ANujvkS63SIiROE9CjvnXXQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/04/deffa202504091546404245.jpeg"
   },
   {
    "playTime": "2027-01-30 15:45:00",
@@ -1499,7 +2860,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "cb9252b6da63ed9c9ed8ecd8f07c5d34%3ADLSgfx8AIEMNxdkkbReLjg%3D%3D",
+   "movieId": "9528bbab45a16f200e71d20c11744f33%3AEWy6l%2FaHnhEBVyNlNylR1Q%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/5bc9d202612131524028514.jpeg"
   },
   {
@@ -1514,7 +2875,7 @@
     "DCP",
     "4K"
    ],
-   "movieId": "a356ca7584fc9ea98fb6d6f2f39bc8d6%3A15ut9m9n36Rl6gkQryUpfQ%3D%3D",
+   "movieId": "1a181ce3c2065cbdeb63118e69276637%3AXFRQrxjUfUYyHr8eeKzZaA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
   },
   {
@@ -1528,8 +2889,23 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "2e74ad45ab597578d8c5139c906135da%3A3V9m%2F1Xf0SO422mXl1FwvA%3D%3D",
+   "movieId": "66f345ca1bd2b227efb03cb5802a8cc4%3AERx5lgWDml0LuGlGz8on8g%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/2024/09/aeb088f0-f3e2-4805-9c2e-bb853ea44ca8.jpeg"
+  },
+  {
+   "playTime": "2027-01-30 18:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "内陆帝国",
+   "en": "Inland Empire",
+   "year": "2006",
+   "min": 180,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "d927a3d0142fecd97649456edc6d3f50%3A5rzky3u05hxQI38A6KksIQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/f71b8202603061402057660.jpeg"
   },
   {
    "playTime": "2027-01-30 18:30:00",
@@ -1543,8 +2919,23 @@
     "DCP",
     "4K"
    ],
-   "movieId": "18696f32138f2b6a3202f486c1c25f5c%3AEchUOM7gueaLsCW5pUBHtg%3D%3D",
+   "movieId": "7aed90a65e3bd7c4f5b05f27e3c1d47c%3ACdJXPSh29KCFPG0z7Dl1lA%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/2024/09/e0bb20a4-6e37-42db-b700-9de80f18fffd.jpeg"
+  },
+  {
+   "playTime": "2027-01-30 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "指环王3：王者无敌 加长版",
+   "en": "The Lord of the Rings: The Return of the King (Extended Edition)",
+   "year": "2003",
+   "min": 253,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "08f9b5e379d121b79aec8000a8aab12a%3AqSgAZfHz0kckjQZwTDzwaQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/702a5202612091511411848.jpeg"
   },
   {
    "playTime": "2027-01-30 19:00:00",
@@ -1557,8 +2948,22 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "bb8325da2b88216a7e18b5ee1e330eed%3AAGJR5rmxQ2%2B3wJOh3LDdUA%3D%3D",
+   "movieId": "7249d0103a49e4425140ea3459c7fe3d%3A%2FdUn68RqpIBvbcx8m9kLNg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/5d721202605291130139196.jpeg"
+  },
+  {
+   "playTime": "2027-01-31 18:30:00",
+   "cinema": "小西天艺术影院",
+   "hall": "2号厅",
+   "name": "水火之间",
+   "en": "Between Fire and Water",
+   "year": "1955",
+   "min": 91,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "8703ca66192ff3daec385822e2b485e3%3A67lNy8CwRO%2BPdaHz1YVXzA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/ac434997a8dd426389d18bbf1968042c.jpg"
   },
   {
    "playTime": "2027-01-31 19:00:00",
@@ -1572,8 +2977,37 @@
     "DCP",
     "4K"
    ],
-   "movieId": "9f59e2cc05ebeddba177a4419b11b647%3Ayg4wn5za9%2FKYLKLaYt7AUQ%3D%3D",
+   "movieId": "c4ea077cec44f617462799d37d25f6b3%3A9%2BFbLUfIwR6f6vFzNxnqHg%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f54cc0e296d144d085a3c0efc86d6fd3.png"
+  },
+  {
+   "playTime": "2027-01-31 19:00:00",
+   "cinema": "百子湾艺术影院",
+   "hall": "1号厅",
+   "name": "鸟类变形记",
+   "en": "The Metamorphosis of Birds",
+   "year": "2020",
+   "min": 101,
+   "formats": [
+    "DCP"
+   ],
+   "movieId": "98015a73d3a4d781308d74acdf255440%3AQ2oattuNkQyUyW4mVxDP7g%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/097ab42d480b4126a87f571fe879b127.jpg"
+  },
+  {
+   "playTime": "2027-01-31 19:00:00",
+   "cinema": "小西天艺术影院",
+   "hall": "1号厅",
+   "name": "花样年华",
+   "en": "In the Mood for Love",
+   "year": "2000",
+   "min": 104,
+   "formats": [
+    "DCP",
+    "4K"
+   ],
+   "movieId": "2c30bf0babec447aa584e2033e092227%3As%2FEcsiAe%2FG2LBSjGK6hisQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/04/45caf202504010937444525.jpeg"
   },
   {
    "playTime": "2027-01-31 19:30:00",
@@ -1587,9 +3021,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "1435bb83af5faeb3353826d061fb4cd8%3A4QbMA3Y4uE36zbzbClgaCw%3D%3D",
+   "movieId": "2ec903f86aacf8bd11a2d001be54052a%3AwN%2BcvvHw3U1bp48ssS0Ljw%3D%3D",
    "poster": "https://oss.guoyingjiaying.cn/2024/07/86d07b9ecbf244c5822a4f0cde846572.jpg"
   }
  ],
- "generatedAt": "2026-12-24T21:46:19.118Z"
+ "generatedAt": "2026-12-25T21:47:21.858Z"
 }
