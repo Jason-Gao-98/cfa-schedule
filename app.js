@@ -883,15 +883,20 @@ function hallRank(h) {
 
 /** 构造影片海报区：优先本地缓存的豆瓣海报（构建期已下载，避开 ORB/防盗链），整体包裹为可点击跳转豆瓣 */
 function posterBlock(mi, db, dbUrl) {
-  var orig = mi.pictureBig ? mi.pictureBig.replace(/^http:/, 'https:') : '';
+  // 资料馆接口提供两种图：pictureBig 常为 16:9 横版宣传图（放进 2:3 框只剩中间一条），
+  // pictureCentre 才是 3:4 竖版海报；回退时优先用竖版，横版仅作最后兜底
+  var origBig = mi.pictureBig ? mi.pictureBig.replace(/^http:/, 'https:') : '';
+  var origCentre = mi.pictureCentre ? mi.pictureCentre.replace(/^http:/, 'https:') : '';
+  var orig = origCentre || origBig;
   var doub = (db && db.p) ? db.p : '';
-  // 本地副本 assets/posters/<id>.jpg 存在时优先；失败逐级回退：豆瓣 CDN -> 资料馆
+  // 本地副本 assets/posters/<id>.jpg 存在时优先；失败逐级回退：豆瓣 CDN -> 资料馆竖版图
   // ?v= 版本号防止浏览器缓存旧图/旧 404（新增海报后 bump 一次即可）
-  var local = (db && db.i) ? ('assets/posters/' + db.i + '.jpg?v=20261128') : '';
+  var local = (db && db.i) ? ('assets/posters/' + db.i + '.jpg?v=20261227') : '';
   var primary = local || doub || orig;
   var fb = [];
   if (local && doub && doub !== local) fb.push(doub);
   if (primary && orig && orig !== primary) fb.push(orig);
+  if (origCentre && origBig && origBig !== origCentre && origBig !== primary && fb.indexOf(origBig) < 0) fb.push(origBig);
 
   var inner;
   if (primary) {
