@@ -126,7 +126,7 @@ function norm(r) {
     min: Number(mi.movieMinute) || 0,
     formats: r.node || [],
     movieId: mi.movieId || r.movieId || '',
-    poster: mi.pictureBig || '',
+    poster: mi.pictureCentre || mi.pictureBig || '',   // 优先 3:4 竖版海报（pictureBig 常为横版宣传图）
     ...(p || {}),
     ...(r.extra ? { extra: true, note: mi.note || '' } : {})
   };
