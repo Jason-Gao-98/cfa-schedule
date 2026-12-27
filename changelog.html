@@ -40,9 +40,20 @@
 
       <article class="cl-item">
         <div class="cl-head">
+          <span class="cl-ver">v1.9.39</span>
+          <span class="cl-date">2026-12-27</span>
+          <span class="cl-badge">最新</span>
+        </div>
+        <ul class="cl-list">
+          <li><b>修复部分新片海报只显示中间一条</b>：1 月新片（如《绝美之城》《年轻气盛》《奇迹男孩》《巨人》等）此前没有豆瓣海报映射，回退到资料馆接口的 16:9 横版宣传图，在 2:3 海报框里只剩中间一条。现已补齐 1 月新片的豆瓣竖版海报映射（含加长版、特别放映等别名条目），共新增 87 张本地海报。</li>
+          <li><b>资料馆兜底图改用竖版</b>：无豆瓣条目的影片回退资料馆图片时改为优先取 3:4 竖版图（pictureCentre），横版图仅在竖版缺失时使用；每日存档同样改为保存竖版图。</li>
+        </ul>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-head">
           <span class="cl-ver">v1.9.38</span>
           <span class="cl-date">2026-12-13</span>
-          <span class="cl-badge">最新</span>
         </div>
         <ul class="cl-list">
           <li><b>修复存档里的补充场次未升级为官方记录</b>：每日存档合并时方向写反了，同一场次先按公众号补充数据入库后，等官方接口上架也不再更新，导致存档长期缺少官方条目编号，前端拼不出「影片详情」（如 12 月 13 日《宇宙探索编辑部》《希望之旅》）。现改为官方记录可覆盖补充记录并补齐编号、海报、制式；同时回填了 12 月存档中这两场的数据。</li>
