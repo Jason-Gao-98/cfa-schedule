@@ -14,8 +14,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "7335224488e2debba0a76101f32982f8%3AzcOk9usHtlap58t%2BEkBx9A%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/d963a20261013210931816.jpeg"
+   "movieId": "a89f0e21def2a9a5e5d56075eda918bc%3AoAN47LUkF9s7uxtNpABfhw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/a25ed202610132109169985.jpeg",
+   "price": 70
   },
   {
    "playTime": "2027-01-01 13:30:00",
@@ -28,8 +29,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "35dffaf468ffba642d13a6cd53ef7044%3AF1oQbHKtOyNXROUzqsPm4g%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/bfe9e7149c1b4056be486a261e91e710.jpg"
+   "movieId": "675502ec041cd075c2b69e574bfe37e7%3AAbg1U5MwJEhCZJB4v8KWpg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/a7c291313ff84e808f6f087425dad8ff.jpg",
+   "price": 40
   },
   {
    "playTime": "2027-01-01 14:30:00",
@@ -42,8 +44,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "7dd67b5f1eb5b8576521d81a00631248%3A5GQlIzYH6GH8XOuqowG7Zg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/a8c20202612081644499497.jpeg"
+   "movieId": "e313a2276b3d8dd527ce1322ac5d2d4d%3AhrDyWbp7lAr88JQCJ1o7QQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/ec6e3202612081644338059.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-01 15:30:00",
@@ -57,8 +60,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "21a4fba5937546e85cfe328cb38b52a3%3AAGv%2Fc5pBjYnaa0e0%2Bv4yGw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/54a5d202605111628506945.jpeg"
+   "movieId": "a52c96d26e1267ac29d95440b807e91e%3ADgPohq4zOWSzjsG1JZ4afw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/b66ec202605111628388743.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-01 15:40:00",
@@ -71,8 +75,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "38927be4e90b89c841b1b50ff61d16e7%3A2LaJCtgBgbFQJ6ewfAnXdw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/07/95b295d4873b4ed3b573b5d5a10be3b8.jpg"
+   "movieId": "38c35c33ee9152e7f94d5ce0ebe24c19%3Ayr2QuHUJArHon99UyNXc4w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/07/8cbf02cbc240478485b233492a021e22.jpg",
+   "price": 50
   },
   {
    "playTime": "2027-01-01 18:10:00",
@@ -86,8 +91,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "2874e27b16985be57fb0837b99bc51e5%3AEo%2FJBWCrdS1Ty0D9kXdmhg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/44bbc202507030951232530.jpeg"
+   "movieId": "6f1678fbaead9e9d40c16433f6987b24%3AJLv7Cd63s68o60I0Ibakxw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/c6f8e202507030951081648.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-01 18:40:00",
@@ -101,8 +107,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "1e4da650ce1986cd7a46525b48863e4c%3AjSeBThTU4dKh5r6rShDEWA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/07/86d07b9ecbf244c5822a4f0cde846572.jpg"
+   "movieId": "186f256ab0ab802714a7a73a772b3521%3AmDsuN9q8PP2dril2MYNeWw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/07/70f96e3d696d4206aa06d56c9b1ac75c.jpg",
+   "price": 50
   },
   {
    "playTime": "2027-01-02 12:30:00",
@@ -115,8 +122,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "7cc079a4ecb7907fca1270a223af5772%3Azx6JudW9ZH%2FyKoDqtlCmHQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/3042420261110163422722.jpeg",
+   "movieId": "2a15ab890795b3e28ab97a685777fead%3A%2FjDfYkSK%2FboN%2FFG6pWuAnA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/b49d3202611101634125970.jpeg",
    "price": 60
   },
   {
@@ -131,8 +138,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "2bf29aff70fa6b7531b092ae80c89145%3Au5BAG3ozGuF048VVyUNILA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/3c927202507021702577210.jpeg"
+   "movieId": "49e95309548e54052a67434f8f6c0c68%3AcAk6QlLhd0GTucUR%2F33MVw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/b45a4202507021702181109.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-02 15:00:00",
@@ -145,8 +153,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "e895de835f1075e0a3ab195a90fcb186%3Ap3GZ%2Ba%2FaczmOrmdWXFlmug%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/0e02e35b42cf44778686f79767419a71.jpg",
+   "movieId": "1ba0d0082ca0700d146deb0278504bab%3AD5AfGL%2BDLDcLo8SWEl7rHA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/33c58514536245cabb8b46bce274eca4.jpg",
    "price": 60
   },
   {
@@ -161,8 +169,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "31c53fb602d84c10a3f00769c200d82e%3AiW8onsu1KVkdf4RZT9zBhg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/6c1a5202507031021012776.jpeg"
+   "movieId": "048dbfa39aa3afdafd4271baf7ac8296%3AcUFAT6FyPL%2FzhjKt0VHigg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/7c87b202507031019395303.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-02 15:30:00",
@@ -175,8 +184,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "3b5929db7676665e4f3e5a7b87514014%3A%2Ba%2BLMx6CfYXDY7%2FRr8vZMQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b76af202612160932288463.jpeg"
+   "movieId": "f301726dd9bb686602b0e165f9a4aea2%3A3l4DF%2FM%2FNwSFH%2FOdXAthjA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/49bc5202612160932178405.jpeg",
+   "price": 120
   },
   {
    "playTime": "2027-01-02 17:30:00",
@@ -190,8 +200,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "9a1e1a0c05e6ee9168583056df393a09%3ATf4h2Vr019Z60IUQ%2Bctr5g%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/cd507202611101546091054.jpeg"
+   "movieId": "5099b345ea877fd51d80c98a1615fbbf%3A2CvupqQbJzGWDptzLiP07Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/2a580202611101545546148.jpeg",
+   "price": 80
   },
   {
    "playTime": "2027-01-02 18:10:00",
@@ -205,8 +216,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "68f6f2844c3b174fd4795713c29e6a29%3Auitp1a91NhyGhdKdkKWJtg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/0c0ff202605081641339600.jpeg"
+   "movieId": "d2da9f72f0acf175a9036eb835e85826%3AOl9rGM8jLnKMKDopSIImow%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/b918a202605081641203253.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-03 11:00:00",
@@ -220,8 +232,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "c58820fd2e887ffa1d63c73dcb9b37f3%3A%2Bgn5QMJqS6lr0OK4R%2FR9PA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/07/60afc202607061414514061.jpeg"
+   "movieId": "1a41758087369f09abd8ff9bcd00880a%3AbG82FrYjPeMOWxiMh2qISA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/07/04195202607061414347572.jpeg"
   },
   {
    "playTime": "2027-01-03 12:30:00",
@@ -234,8 +246,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "ea8dbe64e6aaa15657a83e1b3b94eca0%3At837xAhJUOn1EOlGPxGOQg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/4981ef897c4743fc8ca3dc58220ae31e.jpg",
+   "movieId": "654eb62ae6f1e20f91e2c504040442c6%3AxWU13Iv4U%2Bx76RlzqPfMcg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/2a65b01f25c94c4cbf0c5e700780db4a.jpg",
    "price": 80
   },
   {
@@ -249,8 +261,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "21056e68e69645e714ee7482e736474f%3AXq08q00YKYOVofVR%2BpzeOg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/1043d62ac86c451583f5c078b4c8c303.jpg"
+   "movieId": "9ae70b2876debbdadf6178e1ded1d836%3AcwsET8JK7%2Bs8S3y3Us5oAg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/31c1528305054a78adaa66b3e8ad5db5.jpg",
+   "price": 40
   },
   {
    "playTime": "2027-01-03 13:30:00",
@@ -263,8 +276,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "588c222a287d16d48c627530f875f90a%3ATPLhbCV2Z8BBw1HwueiSNA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/12/d0681202512161839531527.jpeg"
+   "movieId": "71b135237dc0d982cfaf3424ce7311fa%3AxAH2ccMsYV5momE9cck%2B5Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/12/c5e83202512161839233867.jpeg"
   },
   {
    "playTime": "2027-01-03 13:30:00",
@@ -278,8 +291,8 @@
     "DCP",
     "残片"
    ],
-   "movieId": "e4e6f41f0b103a2a0729f0a1f9c8c7fc%3AKvizQDjzc5fiqeoYkg7ldQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/05/4c3d9dfb2d3a4df59feecc08a13d1cc8.jpg"
+   "movieId": "14bb2a1b7911f8567e2a8e00eea97e02%3AKXpYAc5dx%2FV8MpUogmNyQw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/05/8e401e0337dd4fcead2d0e0059368099.jpg"
   },
   {
    "playTime": "2027-01-03 13:40:00",
@@ -292,8 +305,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d1808216eb155617c346c9741ba88a44%3AU7DrJf8UVRe1f09H8HHkkw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/7f98759ccf164abe8c72c903cd8853fc.webp"
+   "movieId": "59e10f14427219d9c7a5411335ed4a53%3A%2FyptcoBs1zF2IjSQwVjXEw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/e69765b770124e86a7ff9c554b9c964b.jpg"
   },
   {
    "playTime": "2027-01-03 15:20:00",
@@ -307,8 +320,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "b41d1dc162d346d0c78e17437bd2c4cd%3AcBqoqbr9ckFu6S5Hl0eduw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/ec19f2420ecd4edbabba899517cbdbd0.jpg"
+   "movieId": "74890e14ee1fb66ca9f7081918a8d4d5%3AHZB6V9FhzIZ2uYRyD07vCQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/e2741658af5d40d2a66f8f5e7f69d132.jpg",
+   "price": 60
   },
   {
    "playTime": "2027-01-03 15:30:00",
@@ -321,8 +335,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "821a4ac045e2b1cd20f4e9df0f461085%3ACeTLWg3VJkQLLr1ZbLZM0Q%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/6d0efae46093452a8e1a0eb4865c01a2.png"
+   "movieId": "87e039dc66b0e768866a87eb145196d6%3A%2B36H1izKtfEC1aQODhtLpA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/d248b4a472ca4425b8385ad018d9c67f.png"
   },
   {
    "playTime": "2027-01-03 15:30:00",
@@ -336,8 +350,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "cf808a478611ed1cf0492763bf75b3e6%3AhK0eJ1MJGdJRstoEcbxIVA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
+   "movieId": "819c2604c7b658297513216f122b3f2a%3AJvmnFJ1VWO0WBltMFEyeyg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/5920d202612151130158546.jpeg",
+   "price": 120
   },
   {
    "playTime": "2027-01-03 15:45:00",
@@ -350,8 +365,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "59acca2d8a13f41fbe8811cea428df0c%3AD8cmBJa3L3YNQoC28WJWZQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b2ac3fddac8b49428360ebc22ce08a06.jpg",
+   "movieId": "006e99acc435566851ced8e030572293%3AIeTVtcIZwAhjkXMA2JkPLQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/3e85fd9b7636452fb988798b89b130cc.jpg",
    "price": 70
   },
   {
@@ -365,8 +380,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "92ebf77bae1c8f45494a84c87c6a6e28%3AESA5PGlIv%2BPtSTxINBYM3Q%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/4ecb2202612101314431501.jpeg"
+   "movieId": "c9d6a9ce2646cf7bede6829aa2930565%3A%2FEKFV66tCkba10pHkRpHOQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/3f894202612101310478489.jpeg"
   },
   {
    "playTime": "2027-01-03 17:40:00",
@@ -380,8 +395,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "12bb57a9bba454dd3a62cc77633b2356%3AEdkYDZhScVoSMFbxXuaaaA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/1cefce3d896a4781b53ae618409e2434.png"
+   "movieId": "17491e38c62ca41d0f886372873878ce%3Akk1aXI1lIswSHgFzqZXFIA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f9efa736544d429ca6362c82be04ce71.png"
   },
   {
    "playTime": "2027-01-03 18:10:00",
@@ -394,8 +409,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "732085e8f57e2e4ac69992f1f5d9739c%3A7pbryLsotVgot0SMJ9tZbw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/8d117202608100931016075.jpeg",
+   "movieId": "c7ed894f67e15fe5525a898b17735be3%3AduLpyKkBmIYy%2B6UIMWcc6Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/e9295202608100930468348.jpeg",
    "price": 80
   },
   {
@@ -410,8 +425,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "6eb40b64c98cd706544921bb49b2483b%3AFclBCFtY5E7P3Y7ZS1VMjQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/07/86d07b9ecbf244c5822a4f0cde846572.jpg"
+   "movieId": "5c7883e216c6937815c768518ab1d7eb%3ATxO6N%2B3bWg3izbUXNPCOLg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/07/70f96e3d696d4206aa06d56c9b1ac75c.jpg"
   },
   {
    "playTime": "2027-01-03 18:30:00",
@@ -425,8 +440,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "fc68cdd03aa5026c61a6e5cb7abf8c50%3AhtQwB6X2%2FLo8p4a6%2F0csVg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/f71b8202603061402057660.jpeg"
+   "movieId": "c7620e4f4b9f26923d3b8729fd078b3e%3AjY5pWtLsV5Jqzj2eNq4KFw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/34b3d20260306140108654.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-05 18:30:00",
@@ -439,8 +455,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "3e12bbcc16d628633d6d7c8936efa44c%3AJDLR4U5RIViBd5WWAeIjrQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/f3b05202612142009046284.jpeg"
+   "movieId": "262735830d0f6857b35dba5c32b30623%3ARvqkyw2%2BZdBGpnp1lzSCkg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/c3cb3202612142008399044.jpeg"
   },
   {
    "playTime": "2027-01-05 19:00:00",
@@ -453,8 +469,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d22a5a8fa9a29bdc927f011e77bbcfbf%3ADjpXcHX7T6XSL%2BWDcEd%2Bmw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2024/11/d1df3202411041136593621.jpeg"
+   "movieId": "7d705137bfbd6c388cdcbe6c14727a32%3AxRz%2BKCWTSk4f4txdN393Bw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/05/a0c38202505221020252656.jpeg"
   },
   {
    "playTime": "2027-01-06 18:30:00",
@@ -467,8 +483,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "a68086eed880113cf5f3b993b36957a7%3AnLcZUXfiZXwot6Y122VLaw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/9a246202612150940517929.jpeg"
+   "movieId": "deef5b01c209ece756f33b3766e00bdc%3AHi12wl2v%2BWyHhOfaV4ayfw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/33a40202612150940379611.jpeg"
   },
   {
    "playTime": "2027-01-06 19:00:00",
@@ -481,8 +497,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "9aed93ecc83aabced71e980cba138c1f%3AzyEV2devKv4OKUYwQhW18w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/cd559202608051436061832.jpeg"
+   "movieId": "9f31f5112505dc7c2b25eba656172190%3Aunzlu5NyJlj47yLV21iINA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/5f495202608051435475712.jpeg"
   },
   {
    "playTime": "2027-01-06 19:00:00",
@@ -495,8 +511,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "474cd8566964c80e508531d59b2aa2af%3ALGWXp27XowZ5NeDecXN0tg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/fbd32202612130842365836.jpeg"
+   "movieId": "17f4a6dfa10f537a6672ab9fbce88e97%3ACkYAl66lhuTHhqxw0Fw4GQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/2275e2026122421270310.jpeg"
   },
   {
    "playTime": "2027-01-06 19:00:00",
@@ -510,8 +526,9 @@
     "DCP",
     "残片"
    ],
-   "movieId": "f70bfb52c86f4e0347ccd9cc7f5c08ec%3ANgvR4E6qWMV%2B4OQSR2mFVw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/05/4c3d9dfb2d3a4df59feecc08a13d1cc8.jpg"
+   "movieId": "d376e2abd5a64d6ec52b1114a14ea5e6%3A0t0UPuAfJ0fvnHeOOLlNmg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/05/8e401e0337dd4fcead2d0e0059368099.jpg",
+   "price": 10
   },
   {
    "playTime": "2027-01-06 19:30:00",
@@ -524,8 +541,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "86f12bcd6f82bc78ed98691754f5de51%3Ag7R2I3pXpmFOuql0Cj5L8A%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/4d4ec202612171538426885.jpeg"
+   "movieId": "8882cb6f581928448cfdc05c427ea9cd%3AO3kPqzs3bZzwBrWj1kSeXQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/31fd2202612171538297705.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-07 18:30:00",
@@ -538,8 +556,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "1cae417ff87a5bfb11753939a8939c9d%3AkmYokNZbuHHm63sQXerBgA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/35360202612151056079758.jpeg"
+   "movieId": "5fc957bdf3f2b5bfa9ec50c8d1c1d9da%3AmFFAWlyv2ZjzRv8l2iNkog%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/9d081202612151055535296.jpeg"
   },
   {
    "playTime": "2027-01-07 19:00:00",
@@ -552,8 +570,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "e8d44171429d1eea68b567a32a853ab6%3A6Y2Ldm2bNnrtS%2F7KEuMHSg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/11/b9251202511041207584050.jpeg"
+   "movieId": "5328f0484b9a184e38f58354030d219b%3AcCc4FELMvGKQl9wOIMxFxw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/11/166b4202511041207434425.jpeg"
   },
   {
    "playTime": "2027-01-07 19:00:00",
@@ -567,8 +585,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "ca79c979161a4d04cefe7091b5a0870c%3ALfeIwkz7ugGTqYVfZamGdA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/846e02872e8b425c9ca753406731b60b.jpg"
+   "movieId": "7e0596ffec05271ce9d847aca8b31ef7%3AfUlOgtKaLPhsb3KT2e8Www%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/fe7857600dd34ee09402fe48f4f7431c.jpg"
   },
   {
    "playTime": "2027-01-07 19:00:00",
@@ -581,8 +599,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "464030e4f89393ae5e553ca5b99b080a%3AKulhpixGgGxip7hKvbhS9Q%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/654bcccfde1345fba2dd063743785dd1.jpg"
+   "movieId": "b4b31aed05bec5d8ec32ba3779fb9fb1%3AVX7IL0m5fzwoRFddK2T9Wg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/0268a46aa4e4436799d3c195e0e249ee.jpg",
+   "price": 50
   },
   {
    "playTime": "2027-01-07 19:30:00",
@@ -596,8 +615,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "71076d4f44e28affeb792d114bbc44c1%3AYvfMEBihm%2FOMQuzOSmAtZw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/54861202507291103478778.jpeg"
+   "movieId": "4cff12082f4635ac79bc5b17aa0895d7%3AUVFoohoUuV0h4cbiQyKThQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/d1b5d202507291103343068.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-08 18:30:00",
@@ -610,8 +630,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "40a45d2a607087dd40e7edc3f14f43b2%3AomFtYE00lIOcwqI4ppo77A%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f79fb3930d534b06b0908a6b1bcdc0b4.png"
+   "movieId": "f19a996757f7f9b5328ad98e1ae64c2c%3AWb%2FXj6SmeeE3tb3rooFodg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b77b5acea467496eaa9b470b65d4c416.jpg"
   },
   {
    "playTime": "2027-01-08 19:00:00",
@@ -625,8 +645,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "990af476d9700de10f5a4bcffbafced2%3Aflun%2FwBsi%2FZSCw2atvRpsg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c9327dac4abd4f17a6ca18bd6b52d06b.jpg"
+   "movieId": "865f2cefce0e5d75b0adb80b2762d30c%3ALyLJ8%2BFO9aLF76swq7Xjcg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/34ede706345241fd962b08ebbd9e8ecd.jpg"
   },
   {
    "playTime": "2027-01-08 19:00:00",
@@ -639,8 +659,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "1b117c35e416f0e4758c2e643fea8a3d%3Ar4pEFvF8GEnocq1Ngg%2Bcag%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/6d0efae46093452a8e1a0eb4865c01a2.png"
+   "movieId": "5c52b2f56d8b76ed9d59d0d837c2bcf7%3AYRbbXamgroDjLjx2mLgolA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/d248b4a472ca4425b8385ad018d9c67f.png"
   },
   {
    "playTime": "2027-01-08 19:00:00",
@@ -654,8 +674,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "f6e906f5dbd407e478741cd51182b696%3AQkVRoHw%2FOSc9KYmip7y4QA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/03/7a722202503171634202597.jpeg"
+   "movieId": "3c440650b948d0d7baca491a51e87a90%3AuSecSu%2B2oqpMF%2FkekoAmuw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/03/08408202503171633424808.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-08 19:30:00",
@@ -668,8 +689,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d89553065a969907b141cbd36db72ea8%3AqfyoSmCR7ixfx%2B5FkvGeMg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/1e53c202507291204325482.jpeg"
+   "movieId": "215a7712bab0270db199eecd1c85c998%3A%2Fe1icOx47KS5iWzKDux2Ag%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/793df202507291204177454.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-09 10:30:00",
@@ -682,8 +704,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "6c6c0766966f8d3a8be9ab8dec685a56%3AGCPZ3mRaDdUslY7rp896kA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/30dfdcb0e9f940f88de9bd01c474bed0.jpg"
+   "movieId": "2682bf2af743e4dd77874611f57b2eaf%3A5QD%2FAOASEhV5yapsBYHNZw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/59502e21c53940919026f5b01361b118.jpg",
+   "price": 20
   },
   {
    "playTime": "2027-01-09 11:00:00",
@@ -696,8 +719,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "4c013c5401112352e8e0656fdc80a560%3AHBY%2BwvEfuNIAXoD7G9%2BWuQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/6687c202611102109294754.jpeg"
+   "movieId": "6d50bee45835756f3afaadf798bcfa8a%3A27gyoZ%2BFZCPRFuFddz%2Fbfw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/ca280202611102109185512.jpeg"
   },
   {
    "playTime": "2027-01-09 13:00:00",
@@ -710,8 +733,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "ed52a9fab4ee2dad9a924a6999a191ca%3A8c6Gy3LnsAyudUWtgA2J7g%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/6366c20260805091233822.jpeg"
+   "movieId": "aee7d91ed659e1f46e4ffcb968e0509d%3AxD2a%2B8NoJUwxP1mXqhGxiA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/48b7b202608050912187998.jpeg",
+   "price": 70
   },
   {
    "playTime": "2027-01-09 13:00:00",
@@ -724,8 +748,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "6284e097854fa86112ef57c2b36c0bc3%3AnPmO1694UscZ%2FJvicplolQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/5b59371554124c81970bdf47ec1fae85.webp"
+   "movieId": "6d13ce9201811718b646693dd38cb31a%3AtRLdcsQsI86d0e2hHRMYpA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/37687c32ac54409a95cbb984d656608b.webp"
   },
   {
    "playTime": "2027-01-09 13:30:00",
@@ -738,8 +762,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b4db15d54a59141b1bbbe34ed2381b01%3AMYS17y%2BGKbRQGmarAXvE%2Fg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/0e02e35b42cf44778686f79767419a71.jpg"
+   "movieId": "ce05bd3cb33d15d8c1faecf180abb404%3AKx1OKy%2BlE%2FYVDa7rpgO55g%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/33c58514536245cabb8b46bce274eca4.jpg"
   },
   {
    "playTime": "2027-01-09 13:30:00",
@@ -752,8 +776,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "eac9fd9e7ac03f5c9d5210c6c17e784e%3A7%2FP3iczM5avdzyTB6bDtew%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b7f25f1e9b244c35b324bc5dbfa812f0.png"
+   "movieId": "2f44c5ec75ee06e00ac792f2c32ef5c8%3AojG1Z0E7ud9zxnt4VTlnzw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/971a79da54504d6c92fcc23a169fb0bf.jpg"
   },
   {
    "playTime": "2027-01-09 13:30:00",
@@ -766,8 +790,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "2b32fb42be38a01787d38183bc5af833%3A3Wtw6Cx4F7%2Fk5%2FUbjl2lrw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/76482202605071445397899.jpeg"
+   "movieId": "8877fc2c154f4d16555c40856be92a75%3ASDufEFxa%2Fdvtl4suU2sRyQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/4f973202605071445275904.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-09 15:30:00",
@@ -780,8 +805,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "aabef2eb928c59c75e07dddcc023f1db%3AZD0XWmSG3T%2FC2%2BgWvlXRrQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f42171bf8d75476891839e16740a7e54.png"
+   "movieId": "e054fa6eaf6a30424fedd444f22ed164%3A8gBn21zLJp52AoGJf5Rvdg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/23ec2c772c074a56a879cfc5b995006d.jpg"
   },
   {
    "playTime": "2027-01-09 15:30:00",
@@ -795,8 +820,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "bf57bee5994155c232ce3bcf779eb2cf%3AR0b6Gkn6qRUZJ8pVoXFfuw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
+   "movieId": "b864e7b80feed9e1909cb889231ccc46%3AOg5X6OLQ6GSt0laDgHUuVQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/5920d202612151130158546.jpeg",
+   "price": 120
   },
   {
    "playTime": "2027-01-09 15:40:00",
@@ -809,8 +835,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "8e839269e103afcd50e302deceae00cb%3A89dMc5Xgf9ybfjXNRQcKzg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/4981ef897c4743fc8ca3dc58220ae31e.jpg"
+   "movieId": "3551a911b6cebc78a5332e8d0083f068%3ATCaiDPm2I5rJ9rofuX8LXA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/2a65b01f25c94c4cbf0c5e700780db4a.jpg"
   },
   {
    "playTime": "2027-01-09 15:40:00",
@@ -823,8 +849,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "9273c2fdb2293b584de9a43e53ffaad4%3A8tlPGzXgb%2FS%2FzJW8wOhIzQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/b519e202608071059375462.jpeg"
+   "movieId": "5cf2a6ae14dabb5b6d9cdf2b32bb1321%3A8CTE9v8jjpxfSB3tLMKPlg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/86527202608071059161574.jpeg",
+   "price": 70
   },
   {
    "playTime": "2027-01-09 15:45:00",
@@ -837,8 +864,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "68123248543b3f6a3ec4f5822ac8e0a3%3A9AZCAHDv%2FRktm3nm1yqQ%2Bw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/258d5202605071503495536.jpeg"
+   "movieId": "225139d41dd33f6411c5ae6bcf09da34%3A8MJ%2B%2FJAPSuygChxAmRt8nA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/bf3e4202605071503335998.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-09 17:30:00",
@@ -851,8 +879,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "f98f087dc758a78726236c51696e93a6%3AYSAi6XfH%2FW1s1ouKqlPSEQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/395ae202508151930257127.jpeg"
+   "movieId": "8b21eaf78b5601511c580015838172f5%3Ajhba1RqoEFHPhfHWoY2wsQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/a039c202508151929526703.jpeg"
   },
   {
    "playTime": "2027-01-09 18:20:00",
@@ -865,8 +893,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "832fa36d988d979e491b82c3169d992a%3AQ3hSdBLpiAK6C7ebbbVcmw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/fb370202605071519515964.jpeg"
+   "movieId": "d27f3187db107f1015a1b3e3f213b762%3A%2BrobYQ8MPhhYu%2FA1NEsmwQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/3b590202605071519352067.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-09 19:00:00",
@@ -879,8 +908,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "4cc7073a03ff2187351e29f4e4e479d3%3AJXAh0Rcrtq1E7jAWQtD%2B8Q%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/8d117202608100931016075.jpeg"
+   "movieId": "81d0666ce6395695c5dd8610df7a6092%3AiewxbWOlo6Pa8DVASXaQIA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/e9295202608100930468348.jpeg"
   },
   {
    "playTime": "2027-01-09 19:00:00",
@@ -894,8 +923,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "54d8b8172499d7dcbc92b679fb307d6f%3AixBU01JturtnWMTFGc5QCQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/de29a202608111125566406.jpeg"
+   "movieId": "fa06a15cc7b048b8c96ff63d542f3abe%3Aa%2FoEgkQZiDXcvtvXblOK3A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/f3c1d202608111125382143.jpeg",
+   "price": 70
   },
   {
    "playTime": "2027-01-10 10:30:00",
@@ -908,8 +938,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "8dfdd98466e8bdc1ee0ddc158123a34a%3A1GSE89AMaIlHFPHwLsxAbQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/cd559202608051436061832.jpeg"
+   "movieId": "17f6a1fb56fc9029c9bec98c2742c799%3AxyU%2BGHHF8cmeqWE%2BP1V4qA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/5f495202608051435475712.jpeg",
+   "price": 10
   },
   {
    "playTime": "2027-01-10 11:00:00",
@@ -923,8 +954,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "a8a85a6a4ff3bb7ee307c3709a36259d%3AP2tZQeAOq3Co3AQ%2FYNWstg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/5bc9d202612131524028514.jpeg"
+   "movieId": "8cd76fa0c8331c92d0343fc5ebfcbad7%3An%2B3LrzEFFqOouJiBTb89lw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b582a202612131523469690.jpeg"
   },
   {
    "playTime": "2027-01-10 13:00:00",
@@ -937,8 +968,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "7d4efc862cea82625adcd596a998e52b%3AlNWzbZ3GCzE0SBthLmmYOA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/4b7414a0a3e64151bf8227496b84a686.jpg"
+   "movieId": "73d94fe11cadc4673b6c90cea2269ff9%3AYfJ69QvT6J9gE6KuO%2BcOpQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f161e151c1aa4df3ac07095e0ff6dfc6.jpg"
   },
   {
    "playTime": "2027-01-10 13:00:00",
@@ -951,8 +982,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "770ecf63b0476fffa9870a27426f7be2%3AiFAHD5nemhv5C9oM52ACtA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/96ba820250815134525701.jpeg"
+   "movieId": "b55f8072f5a457785a8035cbbdb59ace%3AiyHpKqwgPUwre2z4bK7SoQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/20f5c202508151342155557.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-10 13:30:00",
@@ -965,8 +997,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "db734b2d50d8e8e4c426856fb405f55c%3Av3tsyL6S08jpJLMNxsTRqA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/3042420261110163422722.jpeg"
+   "movieId": "f81223422e7ea85b1ddb349a569a77f6%3A6tyXMmozLlcmbu1gfnGztw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/b49d3202611101634125970.jpeg"
   },
   {
    "playTime": "2027-01-10 13:30:00",
@@ -980,8 +1012,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "3bf90c22af70fccc5f6f8fcdee1457a7%3A9AMGd06o2X4vDTWqMc5Shg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/3d83f202608111047313712.jpeg"
+   "movieId": "3d57d2e18ebb5d7c097b75f53771e9e8%3AjlpQ8enk1SVWV3yxPIRNGg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/513b7202608111047096394.jpeg",
+   "price": 120
   },
   {
    "playTime": "2027-01-10 13:30:00",
@@ -994,8 +1027,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "2b0912b090fca058c7dff42a5d45a5e0%3A%2BXr0wj1mBQhbTbXZF4cqPA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/06/01bf7202606120948431053.jpeg"
+   "movieId": "a460001241bcf56a2d600aaf52638a51%3AKhJtlkI9v5Gxzfg5TSpYew%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/06/4a752202606120948244504.jpeg"
   },
   {
    "playTime": "2027-01-10 15:30:00",
@@ -1008,8 +1041,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "c2d733db115af37e2933c6544ee38e26%3Al%2FYg63bOzyddB5Xw3XBi8w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/58891202412252001209571.jpeg"
+   "movieId": "b821b6f61b63265c2055db7678a17dd9%3AgAA5fDp42jxg7Z8nLRMT4A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/f1f7a202412252001054747.jpeg"
   },
   {
    "playTime": "2027-01-10 15:30:00",
@@ -1022,8 +1055,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "6a1169fde28ab59f7f59c03556925e60%3AH3ZxntVPN20b82WLmt8aWg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/01/457b5202501141521089424.jpeg"
+   "movieId": "4fb87537deb8602def2d7542742fcb35%3AqLk9NASzPzLkyDrj9JxqiQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/42477202502211840194637.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-10 16:00:00",
@@ -1036,8 +1070,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "89d5720f0c108af6374f8f9bb8539dbc%3A85Xcdoh06BBzgA24XleFbQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b2ac3fddac8b49428360ebc22ce08a06.jpg"
+   "movieId": "5471823034a55cd4c434f684bb7898e1%3AOmlV2hcE1Ifpf%2B9KTHLGLQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/3e85fd9b7636452fb988798b89b130cc.jpg"
   },
   {
    "playTime": "2027-01-10 16:00:00",
@@ -1050,8 +1084,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "a4033861dc7b4cdc1fb59ff70affa9ab%3AmiIETpIEZD4giW7zdgPw7w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b76af202612160932288463.jpeg"
+   "movieId": "7c504917e9886fe8d0f6ab87caa69b24%3AcMKs7TFhBfWhcAJCQ7KH8w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/49bc5202612160932178405.jpeg",
+   "price": 120
   },
   {
    "playTime": "2027-01-10 18:00:00",
@@ -1064,8 +1099,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "67df7905f8e8fae58893683cb4369de7%3A4K5paNh8SHXQpGty27wZMQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/2dd1b202412252023523267.jpeg"
+   "movieId": "03f07bf115fea5fcb25f85fe7669f868%3AgU9GFyIm3T3A0PmHQ9YHhA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/7293d202412252012378341.jpeg"
   },
   {
    "playTime": "2027-01-10 18:00:00",
@@ -1078,8 +1113,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "28e902faf52ca3144b3f04d1bce21c2f%3AZVmohMU1%2FLPK7jR6wUYWEA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/ac41820250815120419628.jpeg"
+   "movieId": "9553c39ad463783579c766e14f274fe4%3Ad%2FX8Ke%2BA30tF%2B5QXnefYgw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/75d92202508151203495639.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-10 18:30:00",
@@ -1093,8 +1129,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "464ffcebcaf317e0b63d595774f9e576%3AXhKgFOpy01QnURuAlXQzXw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/cd507202611101546091054.jpeg"
+   "movieId": "3bad805e82fd4f5517ee800427c8df9f%3AN%2BAp4IifIAMt4f9u1%2BTwag%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/2a580202611101545546148.jpeg"
   },
   {
    "playTime": "2027-01-10 18:30:00",
@@ -1108,8 +1144,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "fe7488c6799e9b5c3cba7c6d1fab704b%3AepSIeGqsbWwWb1%2FOcoKpig%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/7a1362026081209330821.jpeg"
+   "movieId": "ac124bb4a91ea926832dcc766aee9b31%3A1yiCy4BzdLIsCJzgCCPEKw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/8ea04202608120932547923.jpeg",
+   "price": 70
   },
   {
    "playTime": "2027-01-12 18:30:00",
@@ -1122,8 +1159,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "3deafaca5826e48e0f41a997ad83c480%3AnrqGCUHnA69d3WV3EHGVLw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/79649202508131646409188.jpeg"
+   "movieId": "dcef1350cfdf45ecb1e62b7ccf4934d8%3APY%2BuPSo0IaIsZ8bEPFiV4Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/b6bfb202508131646246104.jpeg"
   },
   {
    "playTime": "2027-01-12 19:00:00",
@@ -1136,8 +1173,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b0583e198d53dc1d52f1ef31c898babd%3AlO%2FOOU79gxxW1awEzR9tbw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b11b3202612092202219411.jpeg"
+   "movieId": "d5c57f51101cf5bdd48ba6eb2ae706af%3AIerCzZ%2FIb4vFopRVIrwN7w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/c6a02202612092202095619.jpeg"
   },
   {
    "playTime": "2027-01-13 18:30:00",
@@ -1151,8 +1188,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "7a3389891b8aea94094aff79d4e86a14%3AMEsqoUie8MY8UV5vGEXhaQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/d3229202604091553211338.jpeg"
+   "movieId": "4120581738fb85685f7fa6a55cdc19ee%3AO8DZQfScOw%2FkKvgfCLEx1w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/c020a202604091553089370.jpeg"
   },
   {
    "playTime": "2027-01-13 19:00:00",
@@ -1165,8 +1202,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "8ed823f7b26e9a02a8eb34dd8fc451c8%3Ak5g%2FcLjJCVcoqC52gTKpVg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/02/06e47202602041051099682.jpeg"
+   "movieId": "dc23d374c3d4ca6478b69ff7773fb50e%3AeEMQb%2BGkEeK1Dd1MKwFgKA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/02/23386202602041050544631.jpeg"
   },
   {
    "playTime": "2027-01-13 19:00:00",
@@ -1179,8 +1216,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "6d15ef88feb53f2a171664c1685896a7%3AmoCe%2FgJ4AuFX7vHblv%2B32Q%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b7402202612101606176390.jpeg"
+   "movieId": "f3e6f6d20c621721ac66bb1542edf90d%3ASdNB3imsukPQe8d9CNGQHA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/58a64202612242108029489.jpeg"
   },
   {
    "playTime": "2027-01-13 19:00:00",
@@ -1193,8 +1230,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "f1090300332a04df2c09976a4a3b66e3%3AjFw2bFTrJUaah%2BTCYoNCGw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/654bcccfde1345fba2dd063743785dd1.jpg"
+   "movieId": "85c15033e5b91aebf740defc71575d28%3A7v%2BDZp%2FJuvM5HA7vJEWdog%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/0268a46aa4e4436799d3c195e0e249ee.jpg",
+   "price": 50
   },
   {
    "playTime": "2027-01-13 19:30:00",
@@ -1207,8 +1245,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "4301bbf84e6363a1c1e2cb085deede87%3A8wFosqQzU%2BapnY0qdttaXQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/4b7414a0a3e64151bf8227496b84a686.jpg"
+   "movieId": "5dd89af5dbe602b2ff425f775d052831%3ASOKUyrPlcPkmNB%2BstH0qpw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f161e151c1aa4df3ac07095e0ff6dfc6.jpg",
+   "price": 10
   },
   {
    "playTime": "2027-01-14 18:30:00",
@@ -1222,8 +1261,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "1f936cc285469d25fdb0fbf946505a5e%3AZgVh%2Fw5JVOF3mB1kAFV6Ng%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/5b004202509241421103460.jpeg"
+   "movieId": "191c03d0273ad3ea3527a7d5e5c1c8ce%3A8%2FQ6vcWZ9IDrjJ6q4L%2B8UA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/16c5d202509241421011038.jpeg"
   },
   {
    "playTime": "2027-01-14 19:00:00",
@@ -1236,8 +1275,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "9cf76d1ca3b7532b8b7e5d57c822b340%3AvOsdPXfkDFqtVwzdbECMBg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/f6f9a202412261538303584.jpeg"
+   "movieId": "662ac6526f2d6f62d1f110ff9b00dccf%3ASSvcjCeBPEMU3wwAqBKwug%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/c202b202412261538129142.jpeg"
   },
   {
    "playTime": "2027-01-14 19:00:00",
@@ -1250,8 +1289,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "4fbe8aceb958ea84846bad111622f0ce%3Aq6dH4SkXD37h%2FZUzWFmprA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/771a6202603031102112830.jpeg"
+   "movieId": "f03c9e8802c9fe9ae2a62ad76a75c6f3%3A8xfz9ucGKyWPWBDEIXyVyw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/533f92026030311015044.jpeg"
   },
   {
    "playTime": "2027-01-14 19:00:00",
@@ -1265,8 +1304,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "1804b28de4e3921ef2858bd21f103364%3AYd7uZf%2BMzQG%2BSZNX%2F0d6Tw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/03/7a722202503171634202597.jpeg"
+   "movieId": "0357529f9fa689c88eafa7b82f404f44%3AcWdSksUJcI0Q3iKxTTVHgA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/03/08408202503171633424808.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-14 19:30:00",
@@ -1279,8 +1319,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d4d7a4e6ddbe10f663a66e52aeade645%3A%2BzRDaJsJL%2F3FxQHYbI9SCg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/759852025091116395235.jpeg"
+   "movieId": "1d4b69814cc3cd19b4197c58a4095f03%3An7LzOS9fTebCXVyEoTkvcA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/d44cd202509111639292486.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-15 18:30:00",
@@ -1293,8 +1334,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "6824a7f70a75ed435249ffd2a2496bd0%3AK1pFk4y4r1xwea%2FW%2F1%2F3gw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/11/b9251202511041207584050.jpeg"
+   "movieId": "eb3804ee1ed53d1f942027e94a3bf309%3AdHFhC3iK3AYCkkcaRmak6w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/11/166b4202511041207434425.jpeg"
   },
   {
    "playTime": "2027-01-15 19:00:00",
@@ -1307,8 +1348,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "61b0083ee56bb5a99e875a67f0730940%3Aq55lAlxrYDKJYGJ0tYmTUg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b7f25f1e9b244c35b324bc5dbfa812f0.png"
+   "movieId": "5c8210f540f7b5d05e3e8f36607ba39c%3AVFSYl6NxTUiYhXNgygi3XQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/971a79da54504d6c92fcc23a169fb0bf.jpg"
   },
   {
    "playTime": "2027-01-15 19:00:00",
@@ -1321,8 +1362,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "c8849eeb82b600370ea993bc3f7b32e4%3AYuShPXWfvGtMmhVrEzc0Fw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c0b06765d9224fdd80474108b50fc3ac.jpg"
+   "movieId": "4902577ccdb39779c60dd10b6cea0dcb%3AeHDl9aJaGS5aBcPRz7yNxw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/a86edd7ebbbb4d0f9e6d87b5eb9ef895.jpg"
   },
   {
    "playTime": "2027-01-15 19:00:00",
@@ -1335,8 +1376,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "8870c96dae60f871787e2997c2a4b4e2%3AF3PbxpjhqpGUOKYlGdKPBA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/349af202604021645071973.jpeg"
+   "movieId": "38225a96e569eb848623f40863da4b34%3ANQpt1ThLLGCqHohnJjEdXg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/ca99d202604021644531131.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-15 19:30:00",
@@ -1349,8 +1391,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "0d09331964fbbab2f2c716f18b820da7%3A2Kx3R6r45zU9TGn1K%2Bq18g%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/a5b94202509111643146959.jpeg"
+   "movieId": "c5e6ad5d3e6d1e0fd409c4b602e1403e%3A1Ts0GhBzvVj0qPnOF2LN6A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/31e27202509111642479369.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-16 10:00:00",
@@ -1364,8 +1407,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "68abc439d89b9d4cbeee150b005f5021%3ACiyi1fOVEzanpQ%2BdMfgxnQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/83637202612091549555754.jpeg"
+   "movieId": "b899f90175851cd8c814bd8934be9e8b%3AsG06F6QxX8IcmpNpT9gB%2BA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/13054202612091549187575.jpeg"
   },
   {
    "playTime": "2027-01-16 10:30:00",
@@ -1378,8 +1421,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "835423500f31ed3b8f7a52dec0df5e5b%3ARdK1gXK7bEHmOMBrXuzE9w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/01/b88cb202501141054301638.jpeg"
+   "movieId": "8c70e09621816b5aeaa71249aa5dc2b7%3AMVdJRrfZGPF1wul5HQwHCQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/01/fd306202501141054219573.jpeg",
+   "price": 20
   },
   {
    "playTime": "2027-01-16 13:00:00",
@@ -1393,8 +1437,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "82c4c9e81f171b6a17dcbf4d6a699d38%3A2LJPjSgP43iFaO07VPQXFg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/f61ee202608060958118506.jpeg"
+   "movieId": "389cc5107a155cc0e607ac01a5f421c6%3A35JoiQpGNEmeCF7cyw%2FgMA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/75dbf202608060958013612.jpeg",
+   "price": 70
   },
   {
    "playTime": "2027-01-16 13:00:00",
@@ -1407,8 +1452,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "31d15ae013d14424b0256bafb6823899%3AyYgHhp40%2B9Dg2SmamrrnjQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/cc0b2d36569544c5b4ee1f00ac2f0217.jpg"
+   "movieId": "155ebd60bf292013b4af5ff260f69a72%3AoJBBD6acT7xw8%2BebHhs2pA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/bf1d7af18b1f4fdc8160f53d77881559.jpg"
   },
   {
    "playTime": "2027-01-16 13:30:00",
@@ -1421,8 +1466,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "48514f8ac8d608991ea55f484b82b26c%3A7z%2BS5J4gJ7YoC9a%2BvPfksQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/84a24901390c4179a1069170cc6d65ec.webp"
+   "movieId": "e2cb7aaa6388e0b6a8f8115cc116e58c%3A7xUlgTkRbVmeUmuoKHKTrw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/7b97bb89435f49db9e9ebb7baa59aa78.webp"
   },
   {
    "playTime": "2027-01-16 13:30:00",
@@ -1435,8 +1480,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d09f10a0dcf294d57d868fe32f9e3997%3Azvp5RZhMSAmnan5GOgkCwQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/67d2f9a4161b4a31b7e5123c5e37b003.jpg"
+   "movieId": "3069ec30cf4e102a9c0d99f3327cb3db%3A%2BfAnEsNil1JGEtHlePOfOw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/9950ecb5f9644d10bfc7fa3509cc63ee.jpg",
+   "price": 30
   },
   {
    "playTime": "2027-01-16 15:00:00",
@@ -1449,8 +1495,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "2c08efd44e47b61f02e2411b81bc58e8%3ANUNZxja%2FjvcWPVWlalMCiQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/b6ba5202502121702435284.jpeg"
+   "movieId": "38cd2c620943c1f2617c4c4fca872868%3AW9aFZykJd6q33BKHyP6sBg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/2f764202502121702067972.jpeg",
+   "price": 20
   },
   {
    "playTime": "2027-01-16 15:15:00",
@@ -1464,8 +1511,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "75bcf64ff7a6be946737d8db607369ad%3AK%2F%2F3Nq7xz4iJsn1PB9Vs1A%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/b2dff202608071035197528.jpeg"
+   "movieId": "216552c8ac7367d17f47a1269c7d1509%3AOrQYoFk5fJrLBFelV4BjKw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/c45a3202608071035027112.jpeg",
+   "price": 70
   },
   {
    "playTime": "2027-01-16 15:30:00",
@@ -1478,8 +1526,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b52dc502eb2b885e6975d7905a1a6c1b%3AK3WlzymA4%2BzGg2v7w50%2Fxw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b76af202612160932288463.jpeg"
+   "movieId": "49e820373ab70a00a306d0f7be8ba62a%3A1KqiMXHnSfB9qDXAb38dbw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/49bc5202612160932178405.jpeg",
+   "price": 120
   },
   {
    "playTime": "2027-01-16 15:50:00",
@@ -1493,8 +1542,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "e72650b2fcdca20494b37f57b835eb63%3A178Y9vUErrnvRkOCvan%2Fng%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/09/e0bb20a4-6e37-42db-b700-9de80f18fffd.jpeg"
+   "movieId": "666676560afd1788880cac7840941452%3AOahEfjFZjY3mYe%2B7aG%2FQhw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/cbe9bcbd-d691-465d-a33d-2459923e1633.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-16 17:30:00",
@@ -1508,8 +1558,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "1767b68d50e39875d1b66acd222d1b91%3ARiIqtXykZkVhZ07PbkC7NA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/09/e0bb20a4-6e37-42db-b700-9de80f18fffd.jpeg"
+   "movieId": "1e4e819a2b76fbbd81da460389c8e7bb%3A58fKiZ1U9xT2X37qih5z6g%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/cbe9bcbd-d691-465d-a33d-2459923e1633.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-16 18:00:00",
@@ -1523,8 +1574,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "8c89715cbc0714a54f757ff474d5b0e0%3A1i1W86GCnWqenRD%2F%2BF1iBQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/fc3c4aba5b2c453090d4a7fb15f053c9.webp"
+   "movieId": "58d2fbc931d411e52097009713cb802b%3ANl2zmQMBw9mlB53yxqE8ug%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/2a962b1a3b9549ae91d8b7f6740ebf1a.webp",
+   "price": 60
   },
   {
    "playTime": "2027-01-16 18:20:00",
@@ -1538,8 +1590,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "a6125f902fb07772046b6692dec76a60%3Av1A1mfnzDGKC0v7NjJowEw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/f71b8202603061402057660.jpeg"
+   "movieId": "80be71c692c6a28c212004f55bb62347%3A51FWD22DL9167j1x30VfwQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/34b3d20260306140108654.jpeg"
   },
   {
    "playTime": "2027-01-17 10:30:00",
@@ -1552,8 +1604,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "86b869fe4204fddff9689e4e8ac209dc%3AdNhCBeoCgAAVAkuc08Sv%2FQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/98fff0ccf0904457a5492ce72a6bfba6.jpg"
+   "movieId": "154f0cbd5564469257a4e0172f26969c%3AMP1DkoBwyADAjZGMxS%2B4NA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/226d6c99290347abbc6e19c353b633cc.jpg",
+   "price": 10
   },
   {
    "playTime": "2027-01-17 11:00:00",
@@ -1566,8 +1619,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "e13996769dbadffb3a618be6bebc7d4c%3AETFkMUmMy%2FpfnvQibvNMFQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/67b7920261104094347260.jpeg"
+   "movieId": "82161e65f65eddaa92161e0b6ce55be6%3AaPDRbYhmTWOYhmO%2Boej4hg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/dcf3c202611040943242569.jpeg"
   },
   {
    "playTime": "2027-01-17 13:00:00",
@@ -1580,8 +1633,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "f6529216a5bd6492453631d67ac6bf98%3Ay5HbZ4D6cDkx%2Fp5eAui0Cw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/4d4ec202612171538426885.jpeg"
+   "movieId": "b7d3b6be101b8a33a583a62513573ba0%3A7M%2BnMcZG8IK6WnCqATaDGQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/31fd2202612171538297705.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-17 13:10:00",
@@ -1594,8 +1648,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "fa42919dc8744b56bbbde9dfc92a45aa%3AmiqQQ6GfiyHNf6YA5aDz5Q%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/5be8bfb7e765451ca5796331113f582f.jpg"
+   "movieId": "625199dc7af2b1c4efc05502c2104a20%3AY4jo6S%2Bww7kO3YBDraI%2FzA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/210ba522173b4ae5b822537aeb2947b4.jpg",
+   "price": 20
   },
   {
    "playTime": "2027-01-17 13:30:00",
@@ -1608,8 +1663,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "69ab8eeb617729049d9386b36ebe18fb%3AU2tjZBMLl1OJb9d6Loq2Mg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/27979f13e2394a949924d8657e778140.jpg"
+   "movieId": "ec52915b932eeb7fb9f43b2b7b992cfd%3ARld00zJpBSdobOJ4FJqEmg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/01d8a325e7fb444b895c4c2cd168ade8.jpg"
   },
   {
    "playTime": "2027-01-17 13:30:00",
@@ -1622,8 +1677,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "50589e9fb173ed227a4847921b8d0b30%3A9eDIUOFNzBadoMQec00w4Q%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/78509202612161100197382.jpeg"
+   "movieId": "4ad124f0ac9e83d4c97bc42dddedbf6d%3AYQlqsMoVimP59Fnyi7FCOA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d39c0202612161100124690.jpeg"
   },
   {
    "playTime": "2027-01-17 13:40:00",
@@ -1637,8 +1692,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "094a533d39bc12677cb99f8066dd96ba%3Ar7XDx8ki%2BU4KrM5%2FzdyVLg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/09/8c033bfa-3e3b-42c6-b437-308a522a20f9.jpeg"
+   "movieId": "7fc38ee67fe582351ef7aab960c592ec%3Aje12R8AMvw%2BQbXb5q425xg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/5e9c78a0-03a7-4c4a-927d-2911c97b1ca8.jpeg"
   },
   {
    "playTime": "2027-01-17 15:00:00",
@@ -1652,8 +1707,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "920b00a7335bbcac4ca8027c5e75ffa3%3Ar9gkpZunLfMHtcj24lgVRg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
+   "movieId": "11a1d2f12828e0ee43e583cd5f9ab1c0%3AkxzZVL7pwuqcfCv1TNFGVA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/5920d202612151130158546.jpeg",
+   "price": 120
   },
   {
    "playTime": "2027-01-17 15:20:00",
@@ -1666,8 +1722,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "97855dda71d7e719567de3f948315888%3AXVMyP8Ths%2BQuAS2fvBCL3w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/6687c202611102109294754.jpeg"
+   "movieId": "b30a470431d56f920a16d8f9bd434084%3AvuRvlpZaGoAi2VVUJHxI%2BA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/ca280202611102109185512.jpeg",
+   "price": 80
   },
   {
    "playTime": "2027-01-17 15:30:00",
@@ -1680,8 +1737,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "f1bf63c671dc52502106ce51e2e368a4%3A%2FXE7l65W8SZXHNvJ%2B%2BgJjw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/5ff05454e5894f5f977898608fc11e42.webp"
+   "movieId": "b16ed65820c6adbd268d7e55e0797965%3AFVjlcDPu6t4PY%2FmEdTVx0w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/2e3cdd5c2407431d89816431c58ca3c2.webp",
+   "price": 30
   },
   {
    "playTime": "2027-01-17 15:40:00",
@@ -1694,8 +1752,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "e854c3923ab45ba7a12013b40e073aab%3AOY3jKvefkCkHYxo9ibKBbQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f77ccf45ba1c41e4bed1bafe67302b87.jpg"
+   "movieId": "6226f67ccf5c9b5e354583170f7d675c%3AfDY8ACxpqZVlkBtoEUaM2w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/987db071414a46d2a394a6c49a573c68.jpg"
   },
   {
    "playTime": "2027-01-17 16:00:00",
@@ -1708,8 +1766,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "0b04011588618c97c033662bca4f8eb3%3AL3wnKhl78PohVmqnXw9NiA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/6687c202611102109294754.jpeg"
+   "movieId": "099fce3743ab802463fa111be8b99f93%3AtJmelseR4HtZ7aWMl%2BFqPA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/ca280202611102109185512.jpeg",
+   "price": 80
   },
   {
    "playTime": "2027-01-17 17:50:00",
@@ -1722,8 +1781,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "9dca739e4d8610f5cdb9638b56faca7b%3AWedooHzK0aak5hlA22tF6Q%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/e444ca7798784f7b86ed7231b434529f.jpg"
+   "movieId": "f0eb0f587f48cd142ee76305459ca983%3AUTLyiQcUw7%2BvpbGYOMCPWg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/2715224da10748169915a83c4b47f6bd.jpg"
   },
   {
    "playTime": "2027-01-17 18:00:00",
@@ -1737,8 +1796,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "d279a3fc3db3d583929155bf7c8478c0%3A4IskzrW7hbB8yon9TZcI0A%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f54cc0e296d144d085a3c0efc86d6fd3.png"
+   "movieId": "9168bd16738ddd80f3ebf78be7a4592d%3AHGgs4uIN%2FbkU6wgdDD7nKg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c6df5c6b61db41ea9462ee2d4ee3f1a3.png",
+   "price": 60
   },
   {
    "playTime": "2027-01-17 18:10:00",
@@ -1751,8 +1811,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "1a4be2496e540622ce00dbe0cf29a6f9%3AHRNXo5x93AGH3FRhBBQXlA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f035250e3ed54362ba6324ec597c1f93.jpg"
+   "movieId": "c610c620b3dfe8ddb8c4f306e03a008f%3ASHZBqcl5GBldgrgS6Bl4QQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/a9a33d5d13df472e842e51b9281ca3e5.jpg",
+   "price": 50
   },
   {
    "playTime": "2027-01-17 19:00:00",
@@ -1766,8 +1827,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "e8e2fcc3c8f191d0b6bb414bd4181bff%3AAdRKwAxIPjorn2fNcwiA5g%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/dc632202612131138599008.jpeg"
+   "movieId": "e338b63b3e09d717978c96e9176cfe15%3ARE%2Bm%2FuyIkK5EBov9MXc7gg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/f6cc8202612131138136503.jpeg"
   },
   {
    "playTime": "2027-01-19 18:30:00",
@@ -1780,8 +1841,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "5dea9f8118ed108398e3caf66e2d35db%3AVkSZ4qkvFh777wNfuRUWXg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/06/01bf7202606120948431053.jpeg"
+   "movieId": "d2f48162ebeaa629227a5f6b35b1e5c0%3A2lb5D723556k2jkLAHernA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/06/4a752202606120948244504.jpeg"
   },
   {
    "playTime": "2027-01-19 19:00:00",
@@ -1794,8 +1855,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d209f5216d78b5cd5136fbddf986053d%3AUSDkGLxmGhaSO3CosWDQEA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/598b6202604211516397655.jpeg"
+   "movieId": "9723d8a70d384f82b35b6c534db4acb7%3AoNzZXArFm0l%2FWapwXNFLjg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/1ab0a202604211516309331.jpeg"
   },
   {
    "playTime": "2027-01-20 18:30:00",
@@ -1808,8 +1869,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "50852ea6a73e09f4f3e692d23cf6f84c%3Akhq2tekgR1mBDRf8TJZpdg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/58891202412252001209571.jpeg"
+   "movieId": "39fbcf45bf753c3471a772e6d391184f%3AAIqfYxqsI%2FKlwxyOPgAK7A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/f1f7a202412252001054747.jpeg"
   },
   {
    "playTime": "2027-01-20 19:00:00",
@@ -1822,8 +1883,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "31fe5522eac7e43bb7963e9adf2d14c0%3APHPD60ugHtd2kdow%2BsDjDg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/0559c202502121724511280.jpeg"
+   "movieId": "cf1158831559b32c125b5f1b4369b362%3A1NYTpW%2F6Iaja6RAc%2F81B%2BQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/c461a202502121724434781.jpeg"
   },
   {
    "playTime": "2027-01-20 19:00:00",
@@ -1836,8 +1897,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "200286e50ec3e4d63f12fea628543b0c%3AYBykXw6qxr%2F6MC9gsc5e9A%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/7e9fc202612111633476848.jpeg"
+   "movieId": "e20c2e378035d0fd94c55b6a7a9a5873%3AcqL5BKckVRda6e8vyPR4Iw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d1113202612242109165191.jpeg"
   },
   {
    "playTime": "2027-01-20 19:00:00",
@@ -1850,8 +1911,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "58bca0e9ca572475ddc2a163f82e2023%3A1VPvlnPw8BZM24y4yj0ZLw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/02/06e47202602041051099682.jpeg"
+   "movieId": "3bf6ce9b5e6b530eaf3871d5bc6aa992%3AiGx7IRkWH6D7gT%2Fg7dnzog%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/02/23386202602041050544631.jpeg",
+   "price": 10
   },
   {
    "playTime": "2027-01-20 19:30:00",
@@ -1864,8 +1926,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "3b0489d24ee598ddcea4fc514e5d935b%3AQKyaF7gmKHSf5TwN87pgOw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/bfe9e7149c1b4056be486a261e91e710.jpg"
+   "movieId": "a5bcc1d4aeaf9004a644a4fa660b1b09%3AoDWcXZ5wMAujQFjJImu9fg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/a7c291313ff84e808f6f087425dad8ff.jpg",
+   "price": 40
   },
   {
    "playTime": "2027-01-21 18:30:00",
@@ -1878,8 +1941,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "2dc928c4d22b923ce7742e40b5ca1605%3A1dAPuA%2FFtVABa7ng4AM6Pg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/2dd1b202412252023523267.jpeg"
+   "movieId": "7cc1be53a7f4b40fea4e6b3aff90997f%3ABBxtpAgMUzQ8CJ6OxQ1Pmw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/7293d202412252012378341.jpeg"
   },
   {
    "playTime": "2027-01-21 19:00:00",
@@ -1893,8 +1956,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "24030627740535f3952c006ed47061cd%3AodG4EE7xmo0DYlsM4unjUg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/09/e0bb20a4-6e37-42db-b700-9de80f18fffd.jpeg"
+   "movieId": "0f0b00376884cf1aaf15d2687340a924%3AibEjx3XvAdSXx7XvmYgQbQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/cbe9bcbd-d691-465d-a33d-2459923e1633.jpeg"
   },
   {
    "playTime": "2027-01-21 19:00:00",
@@ -1908,8 +1971,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "6791563ed588c01f11f508de837db3fa%3AJtmioYmQhtQbDd06CGYrkg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/ec19f2420ecd4edbabba899517cbdbd0.jpg"
+   "movieId": "b6fe3b70264d9407b87c9e34e2bb1381%3AgiMmhW8sxNFWCYDQ7%2F503Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/e2741658af5d40d2a66f8f5e7f69d132.jpg"
   },
   {
    "playTime": "2027-01-21 19:00:00",
@@ -1922,8 +1985,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b27022fe2d2a6398c0e09d18ba963bb2%3AinqWGq1mb9krGsPmVqijtw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/07/95b295d4873b4ed3b573b5d5a10be3b8.jpg"
+   "movieId": "45089039ad1d5270dee0659cf74553e5%3AfZw9l48egcL1Ebu6zP6Xnw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/07/8cbf02cbc240478485b233492a021e22.jpg",
+   "price": 50
   },
   {
    "playTime": "2027-01-21 19:30:00",
@@ -1937,8 +2001,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "28f5d760d22e67450bef47e7e91af21f%3AjKON6kaB%2BUzZXRKG6dfLkw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/5b004202509241421103460.jpeg"
+   "movieId": "e70144feda14212b3792ce954bfb12f3%3AVQ6xvrGTKUzy5rpLfsFkeQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/16c5d202509241421011038.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-22 18:30:00",
@@ -1951,8 +2016,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "57d3598b21e1e32f122c839984441c76%3AMBQzv8YSBG05erJRlwtZqQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/395ae202508151930257127.jpeg"
+   "movieId": "5d1b6fd32a7c9b80d811d231a54bfe89%3AKPNu7ObrtD%2FvFLXMJYhSCA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/a039c202508151929526703.jpeg"
   },
   {
    "playTime": "2027-01-22 19:00:00",
@@ -1966,8 +2031,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "1c3f8e20bf2058a8d3dbc0a1fb59f885%3AsHXf2ZDKMZK3SEwQtcrsaw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/5b004202509241421103460.jpeg"
+   "movieId": "97c33dd9bb42fd57a9800be4502a12be%3A7H49Ojk0zUX9NfHw1v9CkQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/09/16c5d202509241421011038.jpeg"
   },
   {
    "playTime": "2027-01-22 19:00:00",
@@ -1981,8 +2046,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "378a96df5fa417c742e511ba8b3f0068%3ARmWc8dT6Bqadjvu1jO%2F9pA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
+   "movieId": "17dad9539bfc3a5672e73df7056745aa%3AywDDFp%2F3SrMKCW0MajueLg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/5920d202612151130158546.jpeg"
   },
   {
    "playTime": "2027-01-22 19:00:00",
@@ -1996,8 +2061,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "559f656dc6b3f79c7fa4509d1ada8ee0%3A0mCo%2BnlwLtwfDQiKxb6Trw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/07/86d07b9ecbf244c5822a4f0cde846572.jpg"
+   "movieId": "16eae25b3679e9d6c98a0fa63a78ba33%3AjHHL6%2FsVqWkbBXyvL04j3w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/07/70f96e3d696d4206aa06d56c9b1ac75c.jpg",
+   "price": 50
   },
   {
    "playTime": "2027-01-22 19:30:00",
@@ -2010,8 +2076,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "cd4d299e71769264029f03a70bb8ff18%3ATNbr5bFrvD8o1k4rqaT%2Bmg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/349af202604021645071973.jpeg"
+   "movieId": "1eb1a09c4422dc4f106724782e0675fb%3AM%2F2RXfGilttchqMFUHZr6Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/ca99d202604021644531131.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-23 10:30:00",
@@ -2024,8 +2091,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "c65c3a68acf3b3b87817516d262d23e7%3A10RSQypC0iaPeHnJwJRLsw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/35422e39a19849709dbc639db2023ed6.jpg"
+   "movieId": "85251cb6a7c392882752e9631ac689b6%3ARUOrAc8i02%2BxAfebJKd31Q%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/412064380df448b9b25e784aed8e26bb.jpg",
+   "price": 20
   },
   {
    "playTime": "2027-01-23 11:00:00",
@@ -2038,8 +2106,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b227ac1b3986097c3c40c197e153c9f8%3A5Pl8Uthp8FbKYe56j1uR7w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/4ecb2202612101314431501.jpeg"
+   "movieId": "9b0d426eea4ea7656e85cde80bb5cb70%3AGFVpoleFHzWTlHqbzqQrhQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/3f894202612101310478489.jpeg"
   },
   {
    "playTime": "2027-01-23 13:00:00",
@@ -2053,8 +2121,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "b60e03a487dabb1d2f4d69dbad3b8fd0%3AzOtacs%2B%2BxxPDKsJp18fW0Q%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/9e9ad20260828115155980.jpeg"
+   "movieId": "62532d8029b1b0f2079606bfbf203e68%3AY%2BkIBK%2FFRWMMLZrnGbL95w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/6190a202608281151384140.jpeg"
   },
   {
    "playTime": "2027-01-23 13:00:00",
@@ -2067,8 +2135,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "fb9ab839c3f82586b0daba5740b283d5%3A5EPvpKpQM%2FWbY%2Fz26Bwcdw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c43ff56625534c48ac0278de01fd0a9a.webp"
+   "movieId": "0575310ce1a611a80f9840f18f1d8915%3AwLPjCGR7GFIY%2BLM6uJ68Kw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/45769f6f6e824a3ab06ee452a43697e3.webp"
   },
   {
    "playTime": "2027-01-23 13:00:00",
@@ -2082,8 +2150,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "6381a2a8e1f083f7ad0367b64924b37f%3AL8ChYrJC5QsERby36E%2Fs0A%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/54a5d202605111628506945.jpeg"
+   "movieId": "f2015dce9cb76fc7254d430d8c5b83eb%3AzcELENSOI2RZWtYbNUwdPQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/b66ec202605111628388743.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-23 13:30:00",
@@ -2096,8 +2165,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "3e3403b3c774afa8650f4f51e8a94cff%3ATBqn%2F7oEzmpPizvEyaTlbA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/22f91202610211546343251.jpeg"
+   "movieId": "ce95bc15e6f2ea08746bdfc9cc98a8bd%3AzMQ0CcX%2FDf5X7F0b7RZYEQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/455ea202610211546012257.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-23 13:30:00",
@@ -2110,8 +2180,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "109e52f8e4a4293a46f9694b65634fc0%3A9cz7%2FTBrHTb9Xu5F%2F%2BsLMA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f42171bf8d75476891839e16740a7e54.png"
+   "movieId": "e5848cdb1420dd9814506b69bcb98592%3AODPX8GypcZ1pJvMA%2FQoLKQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/23ec2c772c074a56a879cfc5b995006d.jpg"
   },
   {
    "playTime": "2027-01-23 15:30:00",
@@ -2125,8 +2195,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "345e04934618ef07d86daf062b05760a%3A%2Ft1cUZWd6YA1OZZDP%2BUmiw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/21354aa677c344e7826178269fcefd34.jpg"
+   "movieId": "25fe2c4770367462added96be8a3b0bf%3A5UGYTwXNyavce07NyW4sUw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/bfddfc746ae9495ab20b52697b9dc5e5.jpg"
   },
   {
    "playTime": "2027-01-23 15:30:00",
@@ -2140,8 +2210,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "750f85fd5ee51a476440614a584bcc6b%3AFkLD6IFbdBFJSOewX6IRHg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
+   "movieId": "56dca95fdaf05f954220ad5528739908%3A6F6wWD%2FXvQm4GF1l9iPbXA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/5920d202612151130158546.jpeg",
+   "price": 120
   },
   {
    "playTime": "2027-01-23 15:40:00",
@@ -2155,8 +2226,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "dd6f6e3cded18e8f4f074fa6e38e7570%3APElEP1I9QWvBE4VX%2BjtDbQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/44bbc202507030951232530.jpeg"
+   "movieId": "d941041b7e51386c199d5c58f00bf502%3APx0Lx8o35PKGgm8dXzas2g%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/c6f8e202507030951081648.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-23 16:00:00",
@@ -2169,8 +2241,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "f217f73ee69f145dbc08763d62a86f52%3AL9fw4sWgsfT02DceVJ%2FyQw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/6fbde202611172111087971.jpeg"
+   "movieId": "7dd6573150e7c0fcbd0f204335add2ba%3AjvB138%2BpZO5VJ9gSjvo1HA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/b566f202611172110523731.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-23 16:00:00",
@@ -2184,8 +2257,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "4ae8feb423f034e28b353e0532e26a9c%3AgRd9je0UNQxnJwTmvXbgKA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/c769f202608281543076821.jpeg"
+   "movieId": "af05a9cdac6ee4b65f9bf3d0505923bd%3AVugwOth9E56QyGRgw4AOVQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/08/6455d202608281542562116.jpeg"
   },
   {
    "playTime": "2027-01-23 17:50:00",
@@ -2198,8 +2271,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "61a760d0d5bc05543fc0052aee3e7465%3A%2FqxoAX%2F0IpY%2FY5CtF0ayJg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c123bb32b2f14b1a888ffd96c9f51e99.jpg"
+   "movieId": "9003a7bce7fa6b95a47b74af1e1d865f%3AGRKGuLCTVqQPNEUGO802aA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/67b27d22c2e64af6b57bb66bb908d085.jpg"
   },
   {
    "playTime": "2027-01-23 18:30:00",
@@ -2212,8 +2285,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "b63ef5f47c2e0382890c164ee079617d%3AtJP0WjVayJfvIqeRbJSGnw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/6687c202611102109294754.jpeg"
+   "movieId": "1edd01ef53f300d51a812433615e42ed%3Amv4fCKmuE7uPdn2U%2Ba8dhA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/11/ca280202611102109185512.jpeg",
+   "price": 80
   },
   {
    "playTime": "2027-01-23 18:40:00",
@@ -2226,8 +2300,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d0152b7739f341bffe980839303ea11a%3ATZawF9KxMwZhGWB8gUq3VA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/09/5f860202609041421054073.jpeg"
+   "movieId": "b561fff6c52b439f900451a17a4de6ce%3A%2Bqhyr3eU%2B1XHgsj6%2F2DzDg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/09/d0eb6202609041420501723.jpeg"
   },
   {
    "playTime": "2027-01-23 18:40:00",
@@ -2241,8 +2315,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "17d6d2f7640c8e3a9ecab1571e398465%3Au23FtXaxJ2X8Va4AEmIBMg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/6c1a5202507031021012776.jpeg"
+   "movieId": "225ad1903b801d789ff3e7d60d82c3ae%3AhYzCwsTXthwtTWzBomGVVg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/07/7c87b202507031019395303.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-24 10:30:00",
@@ -2255,8 +2330,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "e20c31f8fac63b331a5e1248401199fa%3Aec%2FVJaEyWoJdMWD7P1YPkA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/78509202612161100197382.jpeg"
+   "movieId": "8bd46e34dc330f5f0838bd371d29ac70%3AUFfIC99hNpcxK7CnSf0iIg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d39c0202612161100124690.jpeg",
+   "price": 10
   },
   {
    "playTime": "2027-01-24 11:00:00",
@@ -2270,8 +2346,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "13aab47818e9d98b4842e1d307ed70a9%3A8fIOsR%2FFvaSnH5gMY8kC5g%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/07/c443c202607201613296476.jpeg"
+   "movieId": "0de4be0ae0942b07f7e638f1ea1cc7fe%3AJEtVLpSRulCGQH1azuwJNw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/07/3b704202607201613158594.jpeg"
   },
   {
    "playTime": "2027-01-24 13:00:00",
@@ -2285,8 +2361,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "70d83c33586947033d00d7418d68a782%3A8EMFv4qgsf7cqMQlInLSAg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/09/e44e2202609101557251203.jpeg"
+   "movieId": "79573a917b153df86add2f0afd299bbc%3AnFXLqHi26JWRciBZRRaxVw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/09/ec01020260910155700823.jpeg"
   },
   {
    "playTime": "2027-01-24 13:00:00",
@@ -2300,8 +2376,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "dd77d78fdae9c35ff5f397dac52d3501%3Acpd0N61sV9smS7w33cBY3w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/0c0ff202605081641339600.jpeg"
+   "movieId": "b693fa0fd6ef26bdcadc5b8df9cc35c9%3AIkXDkbNKZO%2FXGIBiQD4gYA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/b918a202605081641203253.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-24 13:30:00",
@@ -2314,8 +2391,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "63ddda9fe6e937bdeace4a0a7271aaf9%3A%2B9sKnDa8DGWROFf3jR9usQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/953ff202610211504278856.jpeg"
+   "movieId": "08a4b4de364eff4f052afaa865bbf742%3AssGtwJYIy2zRIWyS7EU%2FaA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/569c9202610211504122814.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-24 13:30:00",
@@ -2329,8 +2407,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "f7cfa7b892004f5821ea29f7efb20284%3A8anUEl2HvdrDpf2mJ4loLA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/07/60afc202607061414514061.jpeg"
+   "movieId": "db04419ac3c83d53a70a39a0f3a48a88%3ARKuWxhpHIY0jkuvNM%2Fo9bQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/07/04195202607061414347572.jpeg"
   },
   {
    "playTime": "2027-01-24 13:30:00",
@@ -2343,8 +2421,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "ab7867784d0e275b873f4e7f6d2903b3%3AruJN1JLUBKU3tE0qceWv5w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/a4ce3709b9c94123960033797fef41a8.jpg"
+   "movieId": "4d66853da0482c6424720248ad81de16%3ACeh%2BAOchbB2ezCrL%2FS6PUA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/93295fe1274446ad95cbbf88f92464f6.jpg"
   },
   {
    "playTime": "2027-01-24 15:20:00",
@@ -2358,8 +2436,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "f4a208b4a69a17f44ba58788bf65ebcf%3AOw%2B9%2F%2ByWfrnsLTDccpHBBA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/ec19f2420ecd4edbabba899517cbdbd0.jpg"
+   "movieId": "382c51401c6e3a5cf5744f85e770abbc%3AtJV%2FHVXNdtTB0S4RJV0iZQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/e2741658af5d40d2a66f8f5e7f69d132.jpg",
+   "price": 60
   },
   {
    "playTime": "2027-01-24 15:30:00",
@@ -2372,8 +2451,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "14ff9ce8ce99112e353b932feac99b7b%3AztpKDnoji6V4atGqSA%2Fx4w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b76af202612160932288463.jpeg"
+   "movieId": "1c145fb456834dbd77fac89f48ce1434%3A2Dv%2BcqU3UBu8G%2FgeYen0SQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/49bc5202612160932178405.jpeg",
+   "price": 120
   },
   {
    "playTime": "2027-01-24 15:40:00",
@@ -2387,8 +2467,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "268f9cc45063824a611b33e6781d6c16%3A05ej%2B6dkyN%2Bi000M5lyJLw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/50f37202610221535299881.jpeg"
+   "movieId": "035a5c3c12da7d20b589e10ef02d1a61%3A%2Fo4yy8ilIJsG%2BCanIC%2FSMw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/592d0202610221535206535.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-24 16:00:00",
@@ -2401,8 +2482,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "af1b0bc6241f62a6b54a3bf3e23ba948%3AxOVNhO6fidOmmEFFliJPGw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f79fb3930d534b06b0908a6b1bcdc0b4.png"
+   "movieId": "3a7ff0286f635dac6107949699438b78%3AwhNoSJLqqaf0HeQ%2FYvBBmQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b77b5acea467496eaa9b470b65d4c416.jpg"
   },
   {
    "playTime": "2027-01-24 16:00:00",
@@ -2415,8 +2496,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "bae0b1b63e59b529b3001b7ea3e73078%3AI1U4UlZHfsGF5jH22uDuUQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/09/68917202609101643055747.jpeg"
+   "movieId": "7012b2e82d93b0de6acee9336a93552a%3Aqnb520tQ%2F0JGbraiWbDkTQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/09/c049c202609101642476374.jpeg"
   },
   {
    "playTime": "2027-01-24 18:15:00",
@@ -2429,8 +2510,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "eeb85f3c4905ccd3276e3a58b6ad2798%3Aclf6JLP%2Bc53yopYNQiHVyw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/10/91da9202510141329251544.jpeg"
+   "movieId": "1cc735b110bf898f0b0f143b24a475a2%3AhX6TFYQ7tCU35qDxm65H%2FQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/10/a05e6202510141328418126.jpeg",
+   "price": 70
   },
   {
    "playTime": "2027-01-24 18:30:00",
@@ -2444,8 +2526,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "e1de5a3b072a63bedc654634d25cba69%3AYC5zcX84kr4NfosbiHn9hg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/f71b8202603061402057660.jpeg"
+   "movieId": "ae8899dfd1bd13cf96c21e3f81eb03df%3AD6qROJkYI7%2FHU9R5HwZyDg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/34b3d20260306140108654.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-24 18:50:00",
@@ -2458,8 +2541,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "4bb669c4226165ef134f342a090bb58f%3A4bFnl%2FF3VRzBRWsj2RlVtQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/dc017fb0f5454850bfdac6c58660315f.jpg"
+   "movieId": "9c4a87c655464aac43ad7099b13a983f%3ArTTqyf23Hk%2B2yXrT28Zk4A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/95748eb41c2e4a5fa6bd0074ed2f3e37.jpg"
   },
   {
    "playTime": "2027-01-26 18:30:00",
@@ -2472,8 +2555,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "f0c85905c26a92082933beaab8ad3ce5%3AJc8X771IVfR8cif6vdAAbg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/84a24901390c4179a1069170cc6d65ec.webp"
+   "movieId": "92eda472c3b6b5b1228dcd0798297487%3ADPtsvB%2Fgcmh%2BmgciA4T0FA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/7b97bb89435f49db9e9ebb7baa59aa78.webp"
   },
   {
    "playTime": "2027-01-26 19:00:00",
@@ -2487,8 +2570,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "aadf6d0680a300d1bafd11c6023f56fa%3AgCiMS4hgEZDpgiqY0QC%2B1Q%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/11/8dace202511041629427365.jpeg"
+   "movieId": "0986c52e619c45ffd8a5b9cd3dfc6ae7%3AuuIO%2FDwziO3%2FgKgeaevUsA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/11/33e8b202511041632551670.jpeg"
   },
   {
    "playTime": "2027-01-27 18:30:00",
@@ -2501,8 +2584,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "593f86a9e8b9dbacb12d9c14cb995203%3AAESvmhed%2B7QvHuKNH3iTPg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/e344920241203145551227.jpeg"
+   "movieId": "836651ae928b76f2ce2afde61207731f%3An%2FmxtVjJKzHu%2BFjUQhRKcw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/f92a3202412031455387014.jpeg"
   },
   {
    "playTime": "2027-01-27 19:00:00",
@@ -2515,8 +2598,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "f3243659fb6866eaf7d4d940c3b5840c%3AkUzzKOgm1rztupTSQOQLhA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/1b9db8affd884722983ce5287c2a4cb2.jpg"
+   "movieId": "e7257ffada1411e282c8e53fb6cc6fe6%3AgJHeMlOKlIb5Hk1PzM4QKg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/36f8a902336545c6b3cdffa8bac2dbe8.jpg"
   },
   {
    "playTime": "2027-01-27 19:00:00",
@@ -2529,8 +2612,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d4a95ad9c6954f7f94e2bb23dd48cb7c%3Ace0y2x1GKa%2FsBOOptXDJBQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/79744202612130807388242.jpeg"
+   "movieId": "c8a42ddcdadcb1a9839047f786eca5cc%3ArEy17E7TD3ta6zri9ungGg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d112c202612130807246865.jpeg"
   },
   {
    "playTime": "2027-01-27 19:00:00",
@@ -2543,8 +2626,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "459c35d24dc839a24ecc077491a7097a%3AEQsFVLVYjP346ft5yl0wIA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/0559c202502121724511280.jpeg"
+   "movieId": "aba8433348969056b558fdb80c3d1216%3ATzgfHGdNYkOjKU2dV34flQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/c461a202502121724434781.jpeg",
+   "price": 10
   },
   {
    "playTime": "2027-01-27 19:30:00",
@@ -2557,8 +2641,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "05831bb363d7c10c95748ed8db714fc6%3AXx6RF4PZ66YhOf37WVaz7A%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/76482202605071445397899.jpeg"
+   "movieId": "1ac5293608264aab64ed38225ea0476e%3ALGWC6Dxu%2FXvoML03cRrFWg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/4f973202605071445275904.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-28 18:30:00",
@@ -2572,8 +2657,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "06760cfcbbfc2a37e76db5ac893b1fd9%3AQ%2BozLSkOIoEAV459beRGQg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/c97c3202412031429163358.jpeg"
+   "movieId": "d0b3b853324e7d48a1ceddddaab69c4d%3A4ntNzuhsihgOTCRJLqUpqQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/5a707202412031429023686.jpeg"
   },
   {
    "playTime": "2027-01-28 19:00:00",
@@ -2587,8 +2672,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "74e33433fda93b9a91dfc1bcf6f24a15%3AKJbZpywiNWRhMOO1amSn4g%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/d3229202604091553211338.jpeg"
+   "movieId": "bec24f53881ba4d97169f56092e3df33%3AZoVRu4q4Q7SMvjxKik581g%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/04/c020a202604091553089370.jpeg"
   },
   {
    "playTime": "2027-01-28 19:00:00",
@@ -2602,8 +2687,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "c7675f48e167336fd26770b0db730ce3%3AW0WipjcMVL%2B0PYjCSYZMiA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/09/e0bb20a4-6e37-42db-b700-9de80f18fffd.jpeg"
+   "movieId": "5bd05d0bf035e97dec343d62862a27d9%3A8zW%2BjztkAve3uOxqTTrOtA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/cbe9bcbd-d691-465d-a33d-2459923e1633.jpeg"
   },
   {
    "playTime": "2027-01-28 19:00:00",
@@ -2616,8 +2701,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "3df8a7bd3c1d5cbb3c86da66e4be428a%3AvU2%2BrEVLvTty8uxfp1zBNA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/96ba820250815134525701.jpeg"
+   "movieId": "8c4bc34834b225cc9ae96b4cb327e327%3AoDUzU3KSe9kPR%2BpkdAGNtA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/08/20f5c202508151342155557.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-28 19:30:00",
@@ -2630,8 +2716,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "882cf7b0b0f72e8793eb9e9fc039336b%3AxrxJP%2B6iP%2BNOD36XPW%2BLSA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/258d5202605071503495536.jpeg"
+   "movieId": "d0bc29fa65a3c2157df4fe4eb5fc0b71%3Aj4jAM1GY4Yknb%2BK8FL8cWA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/bf3e4202605071503335998.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-29 18:30:00",
@@ -2644,8 +2731,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "e5133552f2856addd4dd1d54dd7ca320%3Aj5rjCxLCKKRZsaDAU20BaA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/85199202412091016397388.jpeg"
+   "movieId": "20c19f4251707255b662683e03c6dc66%3AOr69LazyZLZtvgql6e4xrQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2024/12/71c32202412091016249369.jpeg"
   },
   {
    "playTime": "2027-01-29 19:00:00",
@@ -2659,8 +2746,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "bee3f8928c2800630a30a5118ddfec90%3AoSCr7Hq%2FsNGJB0gzaHa%2Fcg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/07/86d07b9ecbf244c5822a4f0cde846572.jpg"
+   "movieId": "6fdbbddfcc9f697be5ee14757b6cbd2f%3AwKPz58EvEvCKlcJ4BgWOBQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/07/70f96e3d696d4206aa06d56c9b1ac75c.jpg"
   },
   {
    "playTime": "2027-01-29 19:00:00",
@@ -2673,8 +2760,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "c994b444d9c8fe41a152af884fe780e4%3Af%2BHOS5YAYq8Bi33jXuSvwQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b76af202612160932288463.jpeg"
+   "movieId": "ee6023c6d4cf609bb5ac8a1d99c79ff8%3AaV%2Fref67F%2B9p8Z8L9A8qMg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/49bc5202612160932178405.jpeg"
   },
   {
    "playTime": "2027-01-29 19:00:00",
@@ -2687,8 +2774,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "1808d80d5749a957974bedd42a99df7e%3Ag4rs0hWpiiYOMXLZuEk6cg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/01/457b5202501141521089424.jpeg"
+   "movieId": "793481eddb9b874be28721714e8f6fb5%3AwA1I0jq4f7am%2B1LfkrhNew%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/02/42477202502211840194637.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-29 19:30:00",
@@ -2701,8 +2789,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "483081afaaa8350a6cf8576e7b026ca2%3AcPoHARfhByNutVip%2BYiXOw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/fb370202605071519515964.jpeg"
+   "movieId": "7fe12bd557411eabcf89f6c7f150e96d%3ABRxXNi5tPdDD6D%2BscC%2FI5w%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/3b590202605071519352067.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-30 10:00:00",
@@ -2716,8 +2805,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "be80cae8be776e35690c3c1c17cb7d7b%3Ag%2F1MqHr4vw9WssXL31G8hQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/da531202612091509438976.jpeg"
+   "movieId": "ccfc08f92b5580447c2e0b7166bc13dd%3Akhj%2BtD3O5YiKFf7ExeT2XQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/a3c2b202612091509302248.jpeg"
   },
   {
    "playTime": "2027-01-30 10:30:00",
@@ -2730,8 +2819,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "8ea7c581722aec57cb9f84cbec006725%3AJGaDJ6FedGFLGP4bFgu3tw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c43ff56625534c48ac0278de01fd0a9a.webp"
+   "movieId": "5a893c6d0482385be12445a26193fa47%3Adku5hefK0nNhwoIOSLVobg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/45769f6f6e824a3ab06ee452a43697e3.webp",
+   "price": 20
   },
   {
    "playTime": "2027-01-30 13:00:00",
@@ -2745,8 +2835,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "586899318b033e0c3833b5701359ddef%3AUS%2BUyaR4%2FjO3XiSaiBWS8A%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/d963a20261013210931816.jpeg"
+   "movieId": "451ad92d8098e010c194c35b37b11b27%3AM9p6Lz2Lh%2FtGmVMTdzbkjQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/10/a25ed202610132109169985.jpeg",
+   "price": 70
   },
   {
    "playTime": "2027-01-30 13:00:00",
@@ -2759,8 +2850,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "907ea98c9144e7f172bf8f1b647198e7%3ACu91kyZgYNtuqkbssZW8uA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/5b59371554124c81970bdf47ec1fae85.webp"
+   "movieId": "256032e8c2fabc95cf1f1204d4bab41d%3A7i1%2BQvr4PRvB6HKInRFaAw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/37687c32ac54409a95cbb984d656608b.webp"
   },
   {
    "playTime": "2027-01-30 13:30:00",
@@ -2773,8 +2864,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "5a82d895ed02946728b8254422f20cca%3A%2FW%2Ff9hYoClc2AHadcP9mYQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/2763ff92c41b40738f22112a2c308826.png"
+   "movieId": "887b7b231bf303723345cbd3dc42af50%3AZyuJEdnmwShlpIg1hUSZ6A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/004968ee11cb42d1a5c8413ebaa8c002.jpg"
   },
   {
    "playTime": "2027-01-30 13:30:00",
@@ -2787,8 +2878,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "9e7eab34344650f32b6ae8d8fe9b519c%3ATv8JFPbfAKE0KVb%2B3FAcww%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/b2f935a246cb419b947191f996fe63ea.jpg"
+   "movieId": "e7181971b1083b0d4a65af30b70ba54d%3AVpBLR9e%2FAIGds%2Fdlc0tx0A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/403b3e71e5994cb5b38f822ccce88a19.jpg",
+   "price": 50
   },
   {
    "playTime": "2027-01-30 14:00:00",
@@ -2802,8 +2894,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "19273207a5adbbb2a49fb7557330b202%3AH9uGNqSRl0KrilU35ceO5w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/2001d202612091510291611.jpeg"
+   "movieId": "1c9a938ddbe4286ae978c35e45dce390%3AqC6qYz5yP7rJ%2BGDWrdckrg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/f211c202612091510165722.jpeg"
   },
   {
    "playTime": "2027-01-30 14:00:00",
@@ -2816,8 +2908,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "53eda4535f44d04b9de489926e03ca17%3A9Uzad6tM7mpBFwRSt8KABA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/a4ce3709b9c94123960033797fef41a8.jpg"
+   "movieId": "584bd354df7f78f429daead19c057256%3AwZnzGE59lr32Mvi2%2FbYa9g%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/93295fe1274446ad95cbbf88f92464f6.jpg",
+   "price": 10
   },
   {
    "playTime": "2027-01-30 15:10:00",
@@ -2831,8 +2924,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "f3323e02331ae46c03c72927f200731d%3AOh3PdR6567mz19m6mrsIAQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/ec19f2420ecd4edbabba899517cbdbd0.jpg"
+   "movieId": "1f9fd6beb16b42395a17f21729567344%3AiQcc48jbw1LpJ5qzXbayaA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/e2741658af5d40d2a66f8f5e7f69d132.jpg"
   },
   {
    "playTime": "2027-01-30 15:30:00",
@@ -2845,8 +2938,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "22569c47b91621f2986722560d39e83b%3AZPI6JcXxH%2BQRnArry%2Bd6sQ%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/04/deffa202504091546404245.jpeg"
+   "movieId": "5ef4cc70b6b46e56efcc07e306984215%3Ay55xHVx6qepygThwIR7YmA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/04/90cc020250409154720863.jpeg"
   },
   {
    "playTime": "2027-01-30 15:45:00",
@@ -2860,8 +2953,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "47aba71a667762da103bf3be9f649824%3AAhoFyrdY6GS7xn9DcuS3gw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/5bc9d202612131524028514.jpeg"
+   "movieId": "4116c8d2bc39bd86e921c8ca6583c4a8%3AGjVhQ%2FU3MEdy2rTaqaIy8A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/b582a202612131523469690.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-30 16:00:00",
@@ -2875,8 +2969,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "cabbfec77c55aa679d23441b02f3832a%3A7epCtoWjEvqKXslthXJ9FA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/d8b23202612151130325484.jpeg"
+   "movieId": "685a86da9916c74503705a74f89d8d4d%3A7aot3PDGldQbDbVPkUS5wQ%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/5920d202612151130158546.jpeg",
+   "price": 120
   },
   {
    "playTime": "2027-01-30 16:10:00",
@@ -2889,8 +2984,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "d99441588b9b49d6a5fbafcc72ddc631%3A6K3dsc%2FdPB8nuOocbKc%2BDA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/09/aeb088f0-f3e2-4805-9c2e-bb853ea44ca8.jpeg"
+   "movieId": "98cc5dab389657350f0658b8e7e85bc1%3ALYGRcN%2BOoHyuy0p8ZZ1Sbg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/054f7f7c-c70f-45ca-960e-a5110db408f1.jpeg",
+   "price": 50
   },
   {
    "playTime": "2027-01-30 18:00:00",
@@ -2904,8 +3000,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "5a30418c3fe43ce47eff8c766cef8edb%3AU2rFDXhJFURUvESRbQ42Tg%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/f71b8202603061402057660.jpeg"
+   "movieId": "c33a34eb8a0abd1e77b4e7bad6b84101%3AHqGUYi4Y2eNyrx54RAevwA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/03/34b3d20260306140108654.jpeg"
   },
   {
    "playTime": "2027-01-30 18:30:00",
@@ -2919,8 +3015,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "3133f6d670faa2489094e86570b6a068%3AkR%2BfVi3l0eAGqWhPNLX4yw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/09/e0bb20a4-6e37-42db-b700-9de80f18fffd.jpeg"
+   "movieId": "ebd32ceb8eea30c6b0ac69c9d824de3f%3A8a5%2BVY3hE%2BVU70qIDxg6Ow%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/09/cbe9bcbd-d691-465d-a33d-2459923e1633.jpeg",
+   "price": 60
   },
   {
    "playTime": "2027-01-30 18:30:00",
@@ -2934,8 +3031,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "b941e570db3e4d7ae586e3d22cab2fe3%3Ajo4PVXeN%2FuPOfnQcNsKj1w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/702a5202612091511411848.jpeg"
+   "movieId": "c4595c28f94e8e735fb0630569c217f4%3A6Hnh0Lu50cAIyTijPptK%2Bw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/12/52476202612091511145296.jpeg"
   },
   {
    "playTime": "2027-01-30 19:00:00",
@@ -2948,8 +3045,9 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "74033a4ce2e06b45af7630645556f13d%3Ab0E%2BrI0D5w9XcdHx4K74JA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/5d721202605291130139196.jpeg"
+   "movieId": "f735bf11379891042c1d6642262a905b%3AI2moWUN5SFdnbimQ%2BH8Vqg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2026/05/fe6af202605291129586162.jpeg",
+   "price": 40
   },
   {
    "playTime": "2027-01-31 18:30:00",
@@ -2962,8 +3060,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "51aae567df058f63a6b374abbf593a76%3AHyeqsKj4WktBJD7aWRrmbw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/ac434997a8dd426389d18bbf1968042c.jpg"
+   "movieId": "d0389b63c86e363c9e9c764dff164088%3AwvHwQ9j2IdS%2FGR1XTLchnA%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/db9b625c0e314869948902e1bee3e476.jpg"
   },
   {
    "playTime": "2027-01-31 19:00:00",
@@ -2977,8 +3075,9 @@
     "DCP",
     "4K"
    ],
-   "movieId": "247a896550adbe4cbe087cb8d476f6c5%3A6phiHeI%2FAUUsb6I0Zq1RKA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/f54cc0e296d144d085a3c0efc86d6fd3.png"
+   "movieId": "93cd6069be3f40aa54d108d6fc8bcbc0%3ARLTki8bWyJ7wM8dpahzhkw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/c6df5c6b61db41ea9462ee2d4ee3f1a3.png",
+   "price": 60
   },
   {
    "playTime": "2027-01-31 19:00:00",
@@ -2991,8 +3090,8 @@
    "formats": [
     "DCP"
    ],
-   "movieId": "44a948275ec0f3895aef672ddb8b064b%3AYYZA0w9Comvg38jAGLmxsw%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/097ab42d480b4126a87f571fe879b127.jpg"
+   "movieId": "8e7b5c71fea0a7c59417876208d7cc7f%3Aig5GwwEJ5oCmYIet8H3x5A%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/picture/dypc/2023/12/31/2c72b1049376421482b2bed4c775d578.jpg"
   },
   {
    "playTime": "2027-01-31 19:00:00",
@@ -3006,8 +3105,8 @@
     "DCP",
     "4K"
    ],
-   "movieId": "d5dbd7cdfa7222a9d23bb5eed5607b64%3AqhMdxNMYG%2BaCj2JV4Wqa6w%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/movie/2025/04/45caf202504010937444525.jpeg"
+   "movieId": "074b0784f8bfc05bf1e1822376ec76cf%3AHz%2FiHixlF8R0aO%2B1nKRATg%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/movie/2025/04/90203202504010937259804.jpeg"
   },
   {
    "playTime": "2027-01-31 19:30:00",
@@ -3021,9 +3120,10 @@
     "DCP",
     "4K"
    ],
-   "movieId": "c3a644a2ef3f6f3ede91aaedd2f5a85f%3AAGF%2FU02quHCy5naegXsoWA%3D%3D",
-   "poster": "https://oss.guoyingjiaying.cn/2024/07/86d07b9ecbf244c5822a4f0cde846572.jpg"
+   "movieId": "e454d9ac13a5a6dbe8dd2de0268436a3%3A7eIfslqT8GXTF6f%2BxZPCOw%3D%3D",
+   "poster": "https://oss.guoyingjiaying.cn/2024/07/70f96e3d696d4206aa06d56c9b1ac75c.jpg",
+   "price": 50
   }
  ],
- "generatedAt": "2026-12-26T20:36:14.398Z"
+ "generatedAt": "2026-12-27T21:13:43.635Z"
 }
