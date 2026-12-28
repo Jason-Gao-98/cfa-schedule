@@ -1514,9 +1514,13 @@ function nextScreeningDate(fromDs) {
  * 加载「当日」排片（默认视图）。
  * 只请求所选日期一天的明细，首屏最快；若该日无场次（放映已结束/未排片），
  * 自动前向查找最近一个有排片的日期并提示。接口失败时由存档兜底。
+ * 手动点「上一天/下一天」时（state.dayManual）不触发前向兜底：空日就停在空日，
+ * 避免想看的日期被自动带回，仅首次进入/回到今天保留兜底。
  */
 function loadDay(force) {
   var ds = state.day || todayStr();
+  var manualNav = !!state.dayManual;   // 同步消费：本次加载由手动切换触发
+  state.dayManual = false;
   setDay(ds);
   var d = Number(ds.slice(8, 10));
   var cache = monthCache(state.year, state.month);
@@ -1544,6 +1548,8 @@ function loadDay(force) {
       return;
     }
     if (res.failed > 0) throw new Error('接口暂时不可用');   // 失败且存档也没有
+    // 手动切换到空日：停在该日，由列表空态提示「这一天没有排片记录」
+    if (manualNav) return;
     // 当天无场次：找最近的前向日期
     return nextScreeningDate(ds).then(function (target) {
       if (!target) { state.allEmpty = true; return; }
@@ -2811,8 +2817,8 @@ function goDayTo(ds) {
   load(false);
 }
 
-$('prevDay').addEventListener('click', function () { goDayTo(addDays(state.day || todayStr(), -1)); });
-$('nextDay').addEventListener('click', function () { goDayTo(addDays(state.day || todayStr(), 1)); });
+$('prevDay').addEventListener('click', function () { state.dayManual = true; goDayTo(addDays(state.day || todayStr(), -1)); });
+$('nextDay').addEventListener('click', function () { state.dayManual = true; goDayTo(addDays(state.day || todayStr(), 1)); });
 $('backToday').addEventListener('click', function () { goDayTo(todayStr()); });
 
 $('prevMonth').addEventListener('click', function () { goMonth(-1); });
@@ -2860,6 +2866,7 @@ if (brandHomeEl) {
 
 $('refreshBtn').addEventListener('click', function () {
   session.at = 0;
+  state.dayManual = true;   // 刷新停留在当前日期，不因空日跳走
   load(true);
 });
 
