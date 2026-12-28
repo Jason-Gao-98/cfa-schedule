@@ -4487,6 +4487,16 @@
     },
     {
       "date": "2027-01-03",
+      "time": "11:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "看得见风景的房间",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-03",
       "time": "12:30",
       "cinema": "江南分馆影院",
       "hall": "1号厅",
@@ -4507,12 +4517,52 @@
     },
     {
       "date": "2027-01-03",
+      "time": "13:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "我们假期做了什么",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "13:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "归来",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "13:40",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "幸福的拉扎罗",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-03",
       "time": "15:20",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
       "name": "穆赫兰道",
       "price": 60,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "15:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "亲密",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4537,6 +4587,26 @@
     },
     {
       "date": "2027-01-03",
+      "time": "16:30",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "无处安放我的双眼",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-03",
+      "time": "17:40",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "地下",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-03",
       "time": "18:10",
       "cinema": "江南分馆影院",
       "hall": "1号厅",
@@ -4556,6 +4626,56 @@
       "verifiedAt": "2026-12-28"
     },
     {
+      "date": "2027-01-03",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "年轻气盛",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "莎剧演员",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-05",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "李米的猜想",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "公主自传",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "国风",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
       "date": "2027-01-06",
       "time": "19:00",
       "cinema": "江南分馆影院",
@@ -4563,6 +4683,16 @@
       "name": "归来",
       "price": 10,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-06",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "《十三陵水库畅想曲》特别放映",
+      "price": 30,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4577,12 +4707,42 @@
     },
     {
       "date": "2027-01-07",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "热与尘",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "影迷",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-07",
       "time": "19:00",
       "cinema": "江南分馆影院",
       "hall": "3号厅",
       "name": "白丝带",
       "price": 50,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-07",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "诗",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4597,12 +4757,42 @@
     },
     {
       "date": "2027-01-08",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "霍华德庄园",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "亲密",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-08",
       "time": "19:00",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
       "name": "帝国的毁灭",
       "price": 50,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "乡愁",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4627,6 +4817,16 @@
     },
     {
       "date": "2027-01-09",
+      "time": "11:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "世界的主人",
+      "price": 80,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-09",
       "time": "13:00",
       "cinema": "江南分馆影院",
       "hall": "1号厅",
@@ -4637,12 +4837,52 @@
     },
     {
       "date": "2027-01-09",
+      "time": "13:00",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "刘巧儿",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "13:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "勒阿弗尔",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-09",
       "time": "13:30",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
       "name": "茜茜公主",
       "price": 40,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "13:30",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "伊万的童年",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "15:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "咖啡公社",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4667,12 +4907,32 @@
     },
     {
       "date": "2027-01-09",
+      "time": "15:40",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "飞向太空",
+      "price": 80,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-09",
       "time": "15:45",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
       "name": "茜茜公主2：年轻的皇后",
       "price": 40,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-09",
+      "time": "17:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "人人都说我爱你",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4696,6 +4956,16 @@
       "verifiedAt": "2026-12-28"
     },
     {
+      "date": "2027-01-09",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "潜行者",
+      "price": 80,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
       "date": "2027-01-10",
       "time": "10:30",
       "cinema": "江南分馆影院",
@@ -4703,6 +4973,16 @@
       "name": "国风",
       "price": 10,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "11:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "突袭",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4717,12 +4997,52 @@
     },
     {
       "date": "2027-01-10",
+      "time": "13:00",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "慈母曲",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "13:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "戴珍珠耳环的少女",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-10",
       "time": "13:30",
       "cinema": "江南分馆影院",
       "hall": "1号厅",
       "name": "路德维希",
       "price": 120,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "13:30",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "安德烈·塔可夫斯基短片集",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "15:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "赛末点",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4747,6 +5067,26 @@
     },
     {
       "date": "2027-01-10",
+      "time": "16:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "镜子",
+      "price": 70,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-10",
+      "time": "18:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "独家新闻",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-10",
       "time": "18:00",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
@@ -4766,6 +5106,56 @@
       "verifiedAt": "2026-12-28"
     },
     {
+      "date": "2027-01-10",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "安德烈·卢布廖夫 加长版",
+      "price": 80,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "方形",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-12",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "璀璨的灰烬",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "莉莉·玛莲",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "新旧时代",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
       "date": "2027-01-13",
       "time": "19:00",
       "cinema": "江南分馆影院",
@@ -4773,6 +5163,16 @@
       "name": "白丝带",
       "price": 50,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-13",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "《小铃铛》特别放映",
+      "price": 30,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4787,12 +5187,42 @@
     },
     {
       "date": "2027-01-14",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "神女",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-14",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "天衣无戒：马丁·马吉拉",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-14",
       "time": "19:00",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
       "name": "帝国的毁灭",
       "price": 50,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-14",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "迎春阁之风波",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4807,6 +5237,26 @@
     },
     {
       "date": "2027-01-15",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "影迷",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-15",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "勒阿弗尔",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-15",
       "time": "19:00",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
@@ -4817,12 +5267,32 @@
     },
     {
       "date": "2027-01-15",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "《四个春天》特别放映",
+      "price": 70,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-15",
       "time": "19:30",
       "cinema": "江南分馆影院",
       "hall": "3号厅",
       "name": "游览意大利",
       "price": 40,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "10:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "指环王三部曲：加长版马拉松展映",
+      "price": 400,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4843,6 +5313,26 @@
       "name": "白夜",
       "price": 70,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "13:00",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "花为媒",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-16",
+      "time": "13:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "杰出公民",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4887,6 +5377,16 @@
     },
     {
       "date": "2027-01-16",
+      "time": "15:50",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "着魔",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-16",
       "time": "17:30",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
@@ -4906,6 +5406,16 @@
       "verifiedAt": "2026-12-28"
     },
     {
+      "date": "2027-01-16",
+      "time": "18:20",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "内陆帝国",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
       "date": "2027-01-17",
       "time": "10:30",
       "cinema": "江南分馆影院",
@@ -4913,6 +5423,16 @@
       "name": "前台与后台",
       "price": 10,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "11:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "时空恋旅人",
+      "price": 70,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4933,6 +5453,36 @@
       "name": "江湖儿女",
       "price": 20,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "13:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "绿光",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "13:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "人海遗珠",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "13:40",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "土拨鼠之日",
+      "price": 70,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -4967,6 +5517,36 @@
     },
     {
       "date": "2027-01-17",
+      "time": "15:40",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "女友的男友",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "16:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "世界的主人",
+      "price": 80,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-17",
+      "time": "17:50",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "双姝奇缘",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-17",
       "time": "18:00",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
@@ -4986,6 +5566,56 @@
       "verifiedAt": "2026-12-28"
     },
     {
+      "date": "2027-01-17",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "《敲堡垒的门》特别放映",
+      "price": 80,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "戴珍珠耳环的少女",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-19",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "寂静的朋友",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "赛末点",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "返魂香",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
       "date": "2027-01-20",
       "time": "19:00",
       "cinema": "江南分馆影院",
@@ -4993,6 +5623,16 @@
       "name": "新旧时代",
       "price": 10,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-20",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "《霹雳贝贝》特别放映",
+      "price": 30,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5007,12 +5647,42 @@
     },
     {
       "date": "2027-01-21",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "独家新闻",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "着魔",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-21",
       "time": "19:00",
       "cinema": "江南分馆影院",
       "hall": "3号厅",
       "name": "绝美之城",
       "price": 50,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-21",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "穆赫兰道",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5027,12 +5697,42 @@
     },
     {
       "date": "2027-01-22",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "人人都说我爱你",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "神女",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-22",
       "time": "19:00",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
       "name": "年轻气盛",
       "price": 50,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-22",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "巨人",
+      "price": 120,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5057,6 +5757,16 @@
     },
     {
       "date": "2027-01-23",
+      "time": "11:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "无处安放我的双眼",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-23",
       "time": "13:00",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
@@ -5067,12 +5777,52 @@
     },
     {
       "date": "2027-01-23",
+      "time": "13:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "第三类接触 导演剪辑版",
+      "price": 70,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "13:00",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "春节大联欢",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "13:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "咖啡公社",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-23",
       "time": "13:30",
       "cinema": "江南分馆影院",
       "hall": "1号厅",
       "name": "油麻菜籽",
       "price": 60,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "15:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "中央车站",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5107,6 +5857,26 @@
     },
     {
       "date": "2027-01-23",
+      "time": "16:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "E.T.外星人",
+      "price": 70,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-23",
+      "time": "17:50",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "摩托日记",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-23",
       "time": "18:30",
       "cinema": "江南分馆影院",
       "hall": "1号厅",
@@ -5126,6 +5896,16 @@
       "verifiedAt": "2026-12-28"
     },
     {
+      "date": "2027-01-23",
+      "time": "18:40",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "人工智能",
+      "price": 70,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
       "date": "2027-01-24",
       "time": "10:30",
       "cinema": "江南分馆影院",
@@ -5133,6 +5913,16 @@
       "name": "人海遗珠",
       "price": 10,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "11:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "僵尸新娘",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5147,12 +5937,42 @@
     },
     {
       "date": "2027-01-24",
+      "time": "13:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "猫鼠游戏",
+      "price": 70,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "13:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "看得见风景的房间",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-24",
       "time": "13:30",
       "cinema": "江南分馆影院",
       "hall": "1号厅",
       "name": "搭错车",
       "price": 60,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "13:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "清宫秘史",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5187,6 +6007,26 @@
     },
     {
       "date": "2027-01-24",
+      "time": "16:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "霍华德庄园",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-24",
+      "time": "16:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "头号玩家",
+      "price": 70,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-24",
       "time": "18:15",
       "cinema": "江南分馆影院",
       "hall": "1号厅",
@@ -5206,6 +6046,56 @@
       "verifiedAt": "2026-12-28"
     },
     {
+      "date": "2027-01-24",
+      "time": "18:50",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "逃走的女人",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "杰出公民",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-26",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "毕业生",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "蜂巢幽灵",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "一年之计",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
       "date": "2027-01-27",
       "time": "19:00",
       "cinema": "江南分馆影院",
@@ -5213,6 +6103,16 @@
       "name": "返魂香",
       "price": 10,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-27",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "《魔表》特别放映",
+      "price": 30,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5227,12 +6127,42 @@
     },
     {
       "date": "2027-01-28",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "南方",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "莉莉·玛莲",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-28",
       "time": "19:00",
       "cinema": "江南分馆影院",
       "hall": "3号厅",
       "name": "天涯沦落女",
       "price": 50,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-28",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "着魔",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5247,6 +6177,26 @@
     },
     {
       "date": "2027-01-29",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "闭上眼睛",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-29",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "年轻气盛",
+      "price": 50,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-29",
       "time": "19:00",
       "cinema": "江南分馆影院",
       "hall": "3号厅",
@@ -5257,12 +6207,32 @@
     },
     {
       "date": "2027-01-29",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "恨世者",
+      "price": 120,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-29",
       "time": "19:30",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
       "name": "茜茜公主3：皇后的命运",
       "price": 40,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "10:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "指环王1：护戒使者 加长版",
+      "price": 140,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5287,6 +6257,26 @@
     },
     {
       "date": "2027-01-30",
+      "time": "13:00",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "刘巧儿",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "13:30",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "小妈妈",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-30",
       "time": "13:30",
       "cinema": "江南分馆影院",
       "hall": "4号厅",
@@ -5303,6 +6293,36 @@
       "name": "清宫秘史",
       "price": 10,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "14:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "指环王2：双塔奇兵 加长版",
+      "price": 140,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "15:10",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "穆赫兰道",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "15:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "苍山",
+      "price": 30,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5337,12 +6357,32 @@
     },
     {
       "date": "2027-01-30",
+      "time": "18:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "内陆帝国",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-30",
       "time": "18:30",
       "cinema": "江南分馆影院",
       "hall": "1号厅",
       "name": "着魔",
       "price": 60,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "指环王3：王者无敌 加长版",
+      "price": 140,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
@@ -5357,12 +6397,42 @@
     },
     {
       "date": "2027-01-31",
+      "time": "18:30",
+      "cinema": "小西天艺术影院",
+      "hall": "2号厅",
+      "name": "水火之间",
+      "price": 10,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "19:00",
+      "cinema": "百子湾艺术影院",
+      "hall": "1号厅",
+      "name": "鸟类变形记",
+      "price": 40,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-31",
       "time": "19:00",
       "cinema": "江南分馆影院",
       "hall": "1号厅",
       "name": "绿洲",
       "price": 60,
       "source": "微信公众号「中国电影资料馆江南分馆」2027年1月学术放映观影日历长图（存档 scripts/sources/2027-01-jiangnan/calendar-2027-01-jiangnan.jpg，用户提供原图）",
+      "verifiedAt": "2026-12-28"
+    },
+    {
+      "date": "2027-01-31",
+      "time": "19:00",
+      "cinema": "小西天艺术影院",
+      "hall": "1号厅",
+      "name": "花样年华",
+      "price": 60,
+      "source": "微信公众号「中国电影资料馆」2026-12-25《放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现》2027年1-2月学术放映观影日历长图（存档 scripts/sources/2027-01-beijing/calendar-2027-01-beijing.jpg，原文 https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A）",
       "verifiedAt": "2026-12-28"
     },
     {
