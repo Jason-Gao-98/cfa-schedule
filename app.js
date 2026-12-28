@@ -2053,30 +2053,44 @@ function screensFromCandidate(rec, cand) {
   });
 }
 
-/** 官网排片的 movieId 形如「hex:签名」的复合标识（同一影片不同场次也会变），
- *  很可能就是票务系统的节目标识。票务检索库缺条目时用它作 program_id 兜底。 */
-function programIdsOf(rec) {
-  var mi = rec.movieInfo || {};
-  var raw = String(mi.movieId || rec.movieId || '');
-  if (!raw) return [];
-  var dec = raw;
-  try { dec = decodeURIComponent(raw); } catch (e) { dec = raw; }
-  var out = [];
-  function add(v) {
-    v = String(v || '');
-    if (v && out.indexOf(v) < 0) out.push(v);
-  }
-  add(dec);
-  add(raw);
-  var head = dec.split(':')[0];
-  if (/^[0-9a-f]{16,64}$/i.test(head)) add(head);
-  return out.slice(0, 3);
+/** 按场次日期取「观影日历」里该日的节目标识（program_id）。
+ *  票务影片检索库缺条目时的兜底来源：日历与检索是两套数据，日历里有排期的影片
+ *  检索库未必有同名条目。官网排片的 movieId 是「hex:签名」另一套 id 空间，
+ *  实测会被票务接口拒绝（影片ID必须传有效加密ID），不能当 program_id 用。
+ *  参数与字段按官方 sharing H5（pages-tickets-tickets）的用法：
+ *  getCalendar({year, month, cinema_code}) → data.list[{day, screen[]}]，
+ *  program_colle === "SINGLE" 时取 program_ids，否则取 program_id。 */
+function calendarProgramIds(rec) {
+  var t = String(rec.playTime || '');
+  if (t.length < 10) return Promise.resolve([]);
+  return appPost('v3/movie/getCalendar', {
+    year: t.slice(0, 4),
+    month: t.slice(5, 7),
+    cinema_code: ''
+  }).then(function (j) {
+    if (authExpired(j)) { var e = new Error('登录已失效'); e.auth = true; throw e; }
+    var list = (j && j.data && j.data.list) || [];
+    var day = Number(t.slice(8, 10));
+    var ids = [];
+    list.forEach(function (d) {
+      if (!d) return;
+      var dnum = Number(d.day);
+      if (isNaN(dnum)) dnum = Number(String(d.day).slice(-2));   // 兼容 "2027-01-01" 之类写法
+      if (dnum !== day) return;
+      (d.screen || []).forEach(function (s) {
+        var raw = String((s && s.program_colle) || '') === 'SINGLE'
+          ? (s && s.program_ids) : (s && s.program_id);
+        String(raw || '').split(/[,，\s]+/).forEach(function (id) {
+          if (id && ids.indexOf(id) < 0) ids.push(id);
+        });
+      });
+    });
+    return ids;
+  });
 }
 
-/** 用官网排片的 movieId 直接取节目明细（不依赖票务的影片检索） */
-function screensFromProgramIds(rec) {
-  var ids = programIdsOf(rec);
-  if (!ids.length) return Promise.resolve([]);
+/** 用观影日历给出的 program_id 取节目明细（复用 collectScreens：任一场次能对上即提前停止） */
+function screensFromCalendar(rec) {
   var mi = rec.movieInfo || {};
   var gid = mi.movieId || rec.movieId || mi.movieName || '';
   var merged = [], seen = {};
@@ -2090,10 +2104,16 @@ function screensFromProgramIds(rec) {
       if (!seen[k]) { seen[k] = 1; merged.push(s); }
     });
   }
-  var cands = ids.map(function (pid) { return { id: pid }; });
-  return collectScreens([rec], cands, merge, merged).then(function () {
-    if (gid) progCache[gid] = merged;
-    return merged;
+  return calendarProgramIds(rec)['catch'](function (err) {
+    if (err && err.auth) throw err;
+    return [];   // 日历接口异常不阻断，继续走检索兜底
+  }).then(function (ids) {
+    if (!ids.length) return merged;
+    var cands = ids.map(function (pid) { return { id: pid }; });
+    return collectScreens([rec], cands, merge, merged).then(function () {
+      if (gid) progCache[gid] = merged;
+      return merged;
+    });
   });
 }
 
@@ -2737,11 +2757,11 @@ function openSeat(r) {
         if (films) {
           return { nomatch: true, films: films, tried: (out && out.tried) || [], chain: prev || null };
         }
-        // 票务影片检索为空：先用官网排片的 movieId 直接取节目明细
-        // （APP 观影日历能看到的场次，票务检索库未必有同名条目，这条链路不经过片名检索）
-        return screensFromProgramIds(r).then(function (pidScreens) {
-          var byPid = matchScreen(r, pidScreens);
-          if (byPid) return fetchSeatOf(byPid);
+        // 票务影片检索为空：改用登录态的「观影日历」按月取该日排期，拿真正的 program_id 兜底
+        // （日历与检索是两套数据；这条链路不经过片名检索，也不用官网排片的 movieId）
+        return screensFromCalendar(r).then(function (calScreens) {
+          var byCal = matchScreen(r, calScreens);
+          if (byCal) return fetchSeatOf(byCal);
           return probeSearchAlive().then(function (alive) {
             if (!alive) {
               return { nomatch: true, films: 0, alive: false, tried: (out && out.tried) || [], chain: prev || null };
