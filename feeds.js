@@ -51,6 +51,12 @@ window.FEEDS = {
       searchHint: '中国电影资料馆',
       articles: [
         {
+          title: '放映预告 | 银幕新章，向光而来，2027开年片单精彩呈现',
+          date: '2026-12-25',
+          url: 'https://mp.weixin.qq.com/s/2w6bwwMcPgUzh3hyaV9n6A',
+          summary: '北京 2027 年 1 月月度片单，含朱石麟作品回顾、新凤霞百年诞辰、穿越半个世纪的中国科幻、德国电影史选映、指环王三部曲加长版特别放映、斯皮尔伯格作品精选等专题'
+        },
+        {
           title: '放映预告｜年末精彩呈现，12月片单来啦',
           date: '2026-11-25',
           url: 'https://mp.weixin.qq.com/s/5jJXjhWr6KF0VfgtFxhCHw',
@@ -78,6 +84,12 @@ window.FEEDS = {
       desc: '苏州 · 月度片单',
       searchHint: '中国电影资料馆江南分馆',
       articles: [
+        {
+          title: '江南分馆1月片单｜开年巨献 传奇登场',
+          date: '2026-12-24',
+          url: 'https://mp.weixin.qq.com/s/gFfhj9KVBEmD3yruXeRyuQ',
+          summary: '江南分馆 2027 年 1 月月度片单，含费穆诞辰120周年与朱石麟回顾、港台电影精粹、维斯康蒂诞辰120周年、塔可夫斯基逝世40周年专题与《奇迹男孩》超前特别放映'
+        },
         {
           title: '江南分馆12月片单｜年度重磅好戏 压轴登场',
           date: '2026-11-24',
