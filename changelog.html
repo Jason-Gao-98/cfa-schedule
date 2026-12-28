@@ -40,9 +40,19 @@
 
       <article class="cl-item">
         <div class="cl-head">
+          <span class="cl-ver">v1.9.43</span>
+          <span class="cl-date">2026-12-29</span>
+          <span class="cl-badge">最新</span>
+        </div>
+        <ul class="cl-list">
+          <li><b>修复部分场次查不到上座率</b>：票务系统的影片检索库里没有条目的影片（如 1 月 1 日江南分馆 3 号厅 14:30《奇迹男孩》），点「上座率」一直只显示「票务系统的影片检索入口搜不到这个片名」，查不到座位；现在检索为空时会改按 APP「观影日历」取该日排期的节目标识再查座位，这类场次也能正常显示上座率与座位图。</li>
+        </ul>
+      </article>
+
+      <article class="cl-item">
+        <div class="cl-head">
           <span class="cl-ver">v1.9.42</span>
           <span class="cl-date">2026-12-28</span>
-          <span class="cl-badge">最新</span>
         </div>
         <ul class="cl-list">
           <li><b>手动切换日期不再被自动带回</b>：点「上一天 / 下一天」遇到没有排片的空日（如 1 月 4 日休馆）时，此前会自动跳到最近有排片的日期（如 1 月 5 日），想看的空日始终看不了；现在手动切换会停在所选日期，显示「这一天没有排片记录」。首次进入页面与「回到今天」仍保留自动前向兜底；「刷新数据」同样停留在当前日期。</li>
